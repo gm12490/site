@@ -1,7 +1,8 @@
 ---
 import { ECOSYSTEM_LINKS, SITE } from '../data/site';
-import { withBase } from '../lib/env';
-import { getAllCourses, getAllEvents, getAllMeetings, yearListHref } from '../lib/events';
+import { IS_STAGING, withBase } from '../lib/env';
+import { formatDateRange, getAllCourses, getAllEvents, getAllMeetings, statusLabel, yearListHref } from '../lib/events';
+import { getActiveSyndicatedEvents } from '../lib/syndicatedEvents';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import EventCard from '../components/EventCard.astro';
 import Icon from '../components/Icon.astro';
@@ -12,15 +13,25 @@ const [courses, meetings, allEvents] = await Promise.all([
   getAllEvents(),
 ]);
 
-const upcomingEvents = allEvents
-  .filter((e) => e.status === 'open' || e.status === 'ongoing' || e.status === 'upcoming')
+const syndicatedEvents = getActiveSyndicatedEvents(allEvents);
+const syndicatedSlugs = new Set(
+  syndicatedEvents.map((item) => item.matchedEvent?.data.urlSlug).filter(Boolean),
+);
+const missingFromSyndication = allEvents
+  .filter(
+    (e) =>
+      (e.status === 'open' || e.status === 'ongoing' || e.status === 'upcoming') &&
+      !syndicatedSlugs.has(e.data.urlSlug),
+  )
   .sort((a, b) => a.data.startDate.localeCompare(b.data.startDate));
 
 const recentEvents = allEvents
   .filter((e) => e.status === 'closed')
   .slice(0, 3);
 
-const openCount = upcomingEvents.length;
+const openCount = allEvents.filter(
+  (e) => e.status === 'open' || e.status === 'ongoing' || e.status === 'upcoming',
+).length;
 const totalEvents = allEvents.length;
 const totalCourses = courses.length;
 const totalMeetings = meetings.length;
@@ -113,7 +124,7 @@ const yearsSpan = SITE.currentYear - 2017;
           <span class="section-eyebrow">What&rsquo;s next</span>
           <h2 id="upcoming-heading">Open &amp; Upcoming Training</h2>
           <p class="section-subtitle">
-            Scheduled courses and workshops currently accepting applications or opening soon.
+            Featured courses and workshops currently announced and synced with the ELIXIR-IT portal.
           </p>
         </div>
         <a href={withBase('/training_courses')} class="btn btn-outline btn-sm">
@@ -122,16 +133,69 @@ const yearsSpan = SITE.currentYear - 2017;
         </a>
       </div>
 
-      {upcomingEvents.length > 0 ? (
+      {syndicatedEvents.length > 0 ? (
         <div class="grid-2">
-          {upcomingEvents.map((ev) => <EventCard event={ev} />)}
+          {syndicatedEvents.map((item) =>
+            item.matchedEvent ? (
+              <EventCard event={item.matchedEvent} />
+            ) : (
+              <article class="card card-interactive ext-event-card">
+                <div class="ext-event-top">
+                  <span class={`badge badge-${item.status}`}>{statusLabel(item.status)}</span>
+                  <span class="ext-event-type">Featured event</span>
+                </div>
+                <h3 class="ext-event-title">
+                  {item.externalUrl ? (
+                    <a href={item.externalUrl} target="_blank" rel="noopener noreferrer" class="stretched-link">
+                      {item.name}
+                    </a>
+                  ) : (
+                    item.name
+                  )}
+                </h3>
+                <div class="ext-event-meta">
+                  <span class="ext-meta-item">
+                    <Icon name="calendar" size={15} />
+                    <span>{formatDateRange(item.startDate, item.endDate)}</span>
+                  </span>
+                  {item.location && (
+                    <span class="ext-meta-item">
+                      <Icon name={item.location.toLowerCase() === 'online' ? 'globe' : 'map-pin'} size={15} />
+                      <span>{item.location}</span>
+                    </span>
+                  )}
+                </div>
+                {item.descriptionText && <p class="ext-event-desc">{item.descriptionText}</p>}
+                {item.externalUrl && (
+                  <div class="ext-event-footer">
+                    <span class="ext-event-cta">
+                      {item.externalLabel || 'More info'}
+                      <Icon name="external" size={15} />
+                    </span>
+                  </div>
+                )}
+              </article>
+            ),
+          )}
         </div>
       ) : (
         <div class="empty-state">
           <div class="empty-state-icon"><Icon name="calendar" size={24} /></div>
-          <h3>No open courses at the moment</h3>
-          <p>New training editions will be announced here shortly. Explore our recent archive or reach out to the team.</p>
+          <h3>No featured events announced at the moment</h3>
+          <p>New training editions will appear here as soon as they are published. Explore our recent archive or reach out to the team.</p>
           <a href={withBase('/training_courses_2026')} class="btn btn-primary btn-sm">Browse 2026 archive</a>
+        </div>
+      )}
+
+      {IS_STAGING && missingFromSyndication.length > 0 && (
+        <div class="staging-reminder" role="note">
+          <strong>Staging reminder:</strong> {missingFromSyndication.length} open/upcoming event{missingFromSyndication.length === 1 ? ' is' : 's are'} not yet listed in <code>_data/events.yml</code> (so not shown above or sent to <code>elixir-italy.org</code>):{' '}
+          {missingFromSyndication.map((ev, i) => (
+            <>
+              {i > 0 && ', '}
+              <a href={withBase(ev.href)}>{ev.data.title}</a> ({ev.data.startDate})
+            </>
+          ))}.
         </div>
       )}
     </div>
@@ -522,5 +586,81 @@ const yearsSpan = SITE.currentYear - 2017;
   .eco-desc {
     font-size: 0.78rem;
     color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .ext-event-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.35rem;
+    height: 100%;
+  }
+  .ext-event-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  .ext-event-type {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+  .ext-event-title {
+    margin: 0;
+    font-size: clamp(1.02rem, 0.96rem + 0.25vw, 1.16rem);
+    line-height: 1.32;
+  }
+  .ext-event-title a {
+    color: var(--md-sys-color-on-surface);
+    text-decoration: none;
+  }
+  .ext-event-card:hover .ext-event-title a {
+    color: var(--md-sys-color-primary);
+  }
+  .ext-event-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.95rem;
+    font-size: 0.86rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+  .ext-meta-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .ext-event-desc {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+  .ext-event-footer {
+    margin-top: auto;
+    padding-top: 0.5rem;
+    display: flex;
+    justify-content: flex-end;
+  }
+  .ext-event-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.86rem;
+    color: var(--md-sys-color-primary);
+  }
+  .staging-reminder {
+    margin-top: 1.25rem;
+    padding: 0.85rem 1.1rem;
+    border-radius: var(--radius-md);
+    background: var(--md-sys-color-tertiary-container);
+    color: var(--md-sys-color-on-tertiary-container);
+    font-size: 0.86rem;
+    border: 1px solid var(--md-sys-color-brand-orange);
+  }
+  .staging-reminder a {
+    color: inherit;
+    font-weight: 700;
   }
 </style>

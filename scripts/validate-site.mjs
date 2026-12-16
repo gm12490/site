@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { parse as parseYaml } from 'yaml';
 
 const DIST = path.resolve('dist');
 const SITE_ENV = process.env.SITE_ENV || 'staging';
@@ -64,12 +65,34 @@ const eventsYmlPath = path.resolve('_data/events.yml');
 if (!fs.existsSync(eventsYmlPath)) {
   errors.push('Missing _data/events.yml (required by the main elixir-italy.org aggregator!).');
 } else {
-  const evText = fs.readFileSync(eventsYmlPath, 'utf8');
-  const ids = [...evText.matchAll(/^\s*eventID:\s*(\S+)/gm)].map((m) => m[1]);
-  const seenIds = new Set();
-  for (const id of ids) {
-    if (seenIds.has(id)) errors.push(`Duplicate eventID ${id} in _data/events.yml`);
-    seenIds.add(id);
+  try {
+    const parsedEv = parseYaml(fs.readFileSync(eventsYmlPath, 'utf8'));
+    if (parsedEv !== null && !Array.isArray(parsedEv)) {
+      errors.push('_data/events.yml must be a YAML list (or empty).');
+    } else if (Array.isArray(parsedEv)) {
+      const seenIds = new Set();
+      parsedEv.forEach((entry, idx) => {
+        if (!entry || typeof entry !== 'object') {
+          errors.push(`_data/events.yml entry #${idx + 1} is not an object.`);
+          return;
+        }
+        if (entry.eventID === undefined || entry.eventID === null || String(entry.eventID).trim() === '') {
+          errors.push(`_data/events.yml entry #${idx + 1} is missing eventID.`);
+        } else {
+          const id = String(entry.eventID).trim();
+          if (seenIds.has(id)) errors.push(`Duplicate eventID ${id} in _data/events.yml`);
+          seenIds.add(id);
+        }
+        if (!entry.name || !String(entry.name).trim()) {
+          errors.push(`_data/events.yml entry #${idx + 1} is missing name.`);
+        }
+        if (!entry.startDate) {
+          errors.push(`_data/events.yml entry #${idx + 1} is missing startDate.`);
+        }
+      });
+    }
+  } catch (e) {
+    errors.push(`Invalid YAML syntax in _data/events.yml: ${e.message}`);
   }
 }
 

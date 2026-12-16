@@ -19,10 +19,10 @@ You can add a new event directly from your browser on GitHub:
 2. **Or open a guided GitHub Issue:**
    - Go to **Issues → New issue** and choose **Add a new Training Course** (or **Add a new Meeting / Workshop**) to share structured details with the webmaster/AI.
 
-> **Tip:** You do **not** need to close finished courses manually or update `Last updated` dates. The homepage, status badges (`Open`, `Ongoing`, `Completed`), and `Last updated` date update automatically (including a nightly refresh at `02:15 UTC`).
+> **Tip:** You do **not** need to close finished courses manually or update `Last updated` dates. Status badges (`Open`, `Ongoing`, `Completed`) on `/training_courses` and `/meetings_workshops`, homepage expiry, and `Last updated` update automatically (including a nightly refresh at `02:15 UTC`).
 
-### Pushing an event to the main `elixir-italy.org` website (`_data/events.yml`)
-The main ELIXIR-IT website monitors **`_data/events.yml`** directly in this GitHub repository and publishes any entry with a **new unique `eventID`** (e.g. `2027001`, `2027002`, …). Keep updating `_data/events.yml` whenever you want an event syndicated to `elixir-italy.org`, and **never reuse or change an existing `eventID`**.
+### Pushing an event to the homepage & `elixir-italy.org` (`_data/events.yml`)
+The main ELIXIR-IT website monitors **`_data/events.yml`** directly in this GitHub repository and publishes any entry with a **new unique `eventID`** (e.g. `2027001`, `2027002`, …). By design, the homepage *"Open & Upcoming Training"* section shows **only** active entries (`endDate >= today`) from `_data/events.yml`, so you can immediately spot if a new course has not yet been syndicated. **Never reuse or change an existing `eventID`.**
 
 ### Bioschemas / ELIXIR TeSS
 All `Course` / `CourseInstance` / `Event` Bioschemas fields (`summary`, `startDate`, `endDate`, `mode`, `location`, `organizers`, `instructors`, `topics`, `learningOutcomes`, `targetAudience`, `language`, `registrationUrl`) live directly in each Markdown file's front matter (see `templates/course.md`) and are rendered as `application/ld+json` (`Bioschemas 1.0-RELEASE`) in **production only** (suppressed on staging forks to avoid any duplicate scraping).
