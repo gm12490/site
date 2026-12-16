@@ -14,7 +14,7 @@ Treat it with care: **never push directly to `ELIXIR-IIB-training/site` `main`**
 - `src/content.config.ts` — Zod schemas for `courses` and `meetings` (single source of truth).
 - `src/content/courses/YYYY/*.md` — Training courses.
 - `src/content/meetings/YYYY/*.md` — Meetings and workshops.
-- `_data/events.yml` — **DO NOT DELETE OR RENUMBER!** Read directly from GitHub by the main `elixir-italy.org` website; every new unique `eventID` (`YYYYNNN`) triggers syndication to the main ELIXIR-IT portal. It also drives the homepage *"Open & Upcoming Training"* section (only entries with `endDate >= today` in `Europe/Rome`) so any unsyndicated course is immediately noticeable.
+- `_data/events.yml` — **DO NOT DELETE OR RENUMBER!** Read directly from GitHub by the main `elixir-italy.org` website; every new unique `eventID` (`YYYYNNN`) triggers syndication to the main ELIXIR-IT portal, and it drives the homepage *"Open & Upcoming Training"* section (`endDate >= today` in `Europe/Rome`). On pushes/merges to `ELIXIR-IIB-training/site` `main`, `.github/workflows/deploy.yml` runs `npm run sync-events` (`scripts/sync-events-yml.mjs`) to append any missing active course/meeting with the next unused `YYYYNNN` ID (also checking `git log` so deleted IDs are never reused) and commits it back with `[skip sync]` before building. Existing entries are never altered or deleted; set `syndicate: false` in front matter to opt out.
 - `src/data/site.ts` — Site metadata, navigation, years list, feature flags (`showTrainers`, `showCollaborators`, `showNews`), Google Forms URL.
 - `src/data/team.json` — ELIXIR-IT Training Team shown on `/people`.
 - `src/data/trainers.json`, `collaborators.json`, `news.json` — Hidden/future directories.
@@ -25,7 +25,7 @@ Treat it with care: **never push directly to `ELIXIR-IIB-training/site` `main`**
 - `src/layouts/` — `BaseLayout.astro`, `EventLayout.astro`.
 - `src/pages/` — Static routes.
 - `public/` — Static assets (images deduplicated & compressed to WebP), favicons, `.nojekyll`.
-- `scripts/` — Never published (`validate-site.mjs`, `optimize-images.mjs`, `url_inventory.csv`).
+- `scripts/` — Never published (`validate-site.mjs`, `sync-events-yml.mjs`, `optimize-images.mjs`, `run-prod-check.mjs`, `url_inventory.csv`).
 
 ## Visibility Rules (Do Not Violate)
 - **`/events`** is an **internal table**: keep it `noIndex`, `pagefindIgnore`, excluded from `sitemap`, and **do not** link it in the header, homepage, or footer.
@@ -40,6 +40,7 @@ Treat it with care: **never push directly to `ELIXIR-IIB-training/site` `main`**
 ## Mandatory Verification Before Opening a PR
 ```bash
 npm run check          # astro check + tsc --noEmit
+npm run sync-events -- --dry-run  # preview any _data/events.yml additions
 npm run build          # astro build + pagefind
 npm run verify         # URL parity, internal links, robots.txt, no leftovers/Liquid leaks
 npm run build:prod-check  # verifies SITE_ENV=production (robots.txt + Bioschemas JSON-LD)

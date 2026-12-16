@@ -21,6 +21,7 @@ const missingFromSyndication = allEvents
   .filter(
     (e) =>
       (e.status === 'open' || e.status === 'ongoing' || e.status === 'upcoming') &&
+      e.data.syndicate !== false &&
       !syndicatedSlugs.has(e.data.urlSlug),
   )
   .sort((a, b) => a.data.startDate.localeCompare(b.data.startDate));
@@ -189,7 +190,7 @@ const yearsSpan = SITE.currentYear - 2017;
 
       {IS_STAGING && missingFromSyndication.length > 0 && (
         <div class="staging-reminder" role="note">
-          <strong>Staging reminder:</strong> {missingFromSyndication.length} open/upcoming event{missingFromSyndication.length === 1 ? ' is' : 's are'} not yet listed in <code>_data/events.yml</code> (so not shown above or sent to <code>elixir-italy.org</code>):{' '}
+          <strong>Staging reminder:</strong> {missingFromSyndication.length} open/upcoming event{missingFromSyndication.length === 1 ? ' is' : 's are'} not yet listed in <code>_data/events.yml</code> (will be added automatically on merge to <code>ELIXIR-IIB-training/site</code> <code>main</code>; set <code>syndicate: false</code> to skip):{' '}
           {missingFromSyndication.map((ev, i) => (
             <>
               {i > 0 && ', '}

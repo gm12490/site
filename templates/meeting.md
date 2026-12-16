@@ -21,6 +21,7 @@ registrationUrl: "https://example.org/register"
 schemaType: "Event"
 bioschemas: true
 archived: false
+# syndicate: false # uncomment to skip automatic addition to _data/events.yml (homepage & elixir-italy.org)
 ---
 
 ## Overview

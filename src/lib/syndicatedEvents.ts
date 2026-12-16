@@ -36,8 +36,85 @@ function toIsoDate(val: string | Date | undefined): string {
   return m ? m[1] : '';
 }
 
+const MS_PER_DAY = 24 * 60 * 60 * 1000;
+
+function daysBetween(aIso: string, bIso: string): number {
+  const a = Date.parse(`${aIso}T00:00:00Z`);
+  const b = Date.parse(`${bIso}T00:00:00Z`);
+  if (Number.isNaN(a) || Number.isNaN(b)) return Number.POSITIVE_INFINITY;
+  return Math.abs(Math.round((a - b) / MS_PER_DAY));
+}
+
 function normTitle(s: string): string {
   return s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+function normUrl(url?: string): string {
+  return String(url || '').trim().replace(/\/+$/, '');
+}
+
+function extractSiteSlug(url?: string): string | null {
+  if (!url) return null;
+  const m = url.trim().match(/^https?:\/\/[^/]+\/site\/([^/?#]+)/i);
+  if (!m) return null;
+  const raw = m[1].replace(/\.html$/i, '').replace(/\/+$/, '');
+  try {
+    return decodeURIComponent(raw);
+  } catch {
+    return raw;
+  }
+}
+
+function findMatchingEvent(
+  name: string,
+  startDate: string,
+  externalUrl: string | undefined,
+  allEvents: EnrichedEvent[],
+  usedSlugs: Set<string>,
+): EnrichedEvent | undefined {
+  const available = allEvents.filter((ev) => !usedSlugs.has(ev.data.urlSlug));
+  const entryUrl = normUrl(externalUrl);
+  const entrySlug = extractSiteSlug(entryUrl);
+
+  if (entrySlug) {
+    return available.find(
+      (ev) => ev.data.urlSlug === entrySlug || ev.data.legacySlugs.includes(entrySlug),
+    );
+  }
+
+  const entryYear = startDate.slice(0, 4);
+  if (entryUrl) {
+    const byUrlExact = available.find(
+      (ev) =>
+        ev.data.registrationUrl &&
+        normUrl(ev.data.registrationUrl) === entryUrl &&
+        ev.data.startDate === startDate,
+    );
+    if (byUrlExact) return byUrlExact;
+
+    const byUrlYear = available.find(
+      (ev) =>
+        ev.data.registrationUrl &&
+        normUrl(ev.data.registrationUrl) === entryUrl &&
+        ev.data.startDate.slice(0, 4) === entryYear,
+    );
+    if (byUrlYear) return byUrlYear;
+  }
+
+  const nt = normTitle(name);
+  if (nt && startDate) {
+    const byTitleExact = available.find(
+      (ev) => normTitle(ev.data.title) === nt && ev.data.startDate === startDate,
+    );
+    if (byTitleExact) return byTitleExact;
+
+    const byTitleClose = available
+      .filter((ev) => normTitle(ev.data.title) === nt && daysBetween(ev.data.startDate, startDate) <= 7)
+      .sort((a, b) => daysBetween(a.data.startDate, startDate) - daysBetween(b.data.startDate, startDate));
+    if (byTitleClose.length > 0) return byTitleClose[0];
+  }
+
+  return undefined;
 }
 
 function parseDescription(raw?: string): { text: string; url?: string; label?: string } {
@@ -64,11 +141,7 @@ export function getActiveSyndicatedEvents(
   const parsed = parse(fs.readFileSync(filePath, 'utf8')) as unknown;
   if (!Array.isArray(parsed)) return [];
 
-  const byTitle = new Map<string, EnrichedEvent>();
-  for (const ev of allEvents) {
-    byTitle.set(normTitle(ev.data.title), ev);
-  }
-
+  const usedSlugs = new Set<string>();
   const items: SyndicatedItem[] = [];
   for (const entry of parsed as RawSyndicatedEvent[]) {
     if (!entry || typeof entry !== 'object') continue;
@@ -79,9 +152,8 @@ export function getActiveSyndicatedEvents(
     if (endDate < today) continue;
 
     const desc = parseDescription(entry.description);
-    const matched =
-      byTitle.get(normTitle(name)) ||
-      (desc.url ? allEvents.find((ev) => ev.data.registrationUrl === desc.url) : undefined);
+    const matched = findMatchingEvent(name, startDate, desc.url, allEvents, usedSlugs);
+    if (matched) usedSlugs.add(matched.data.urlSlug);
 
     items.push({
       eventID: String(entry.eventID ?? ''),

@@ -12,22 +12,25 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.number) || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
     if: github.event_name != 'schedule' || github.repository == 'ELIXIR-IIB-training/site'
     runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          # Full history so sync-events-yml.mjs never reuses a previously deleted eventID
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -41,9 +44,6 @@ jobs:
       - name: Typecheck & Astro check
         run: npm run check
 
-      - name: Verify production JSON-LD & robots.txt
-        run: npm run build:prod-check
-
       - name: Determine target environment
         id: env
         shell: bash
@@ -55,6 +55,45 @@ jobs:
             echo "site_env=staging" >> "$GITHUB_OUTPUT"
             echo "site_url=https://${{ github.repository_owner }}.github.io" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Sync _data/events.yml (production)
+        id: sync
+        if: |
+          steps.env.outputs.site_env == 'production' &&
+          (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
+          !contains(github.event.head_commit.message, '[skip sync]')
+        run: npm run sync-events
+
+      - name: Preview _data/events.yml sync (dry run)
+        if: |
+          github.event_name != 'schedule' &&
+          (steps.env.outputs.site_env != 'production' || github.event_name == 'pull_request')
+        run: npm run sync-events -- --dry-run
+
+      - name: Commit & push updated _data/events.yml
+        if: |
+          steps.env.outputs.site_env == 'production' &&
+          steps.sync.outputs.changed == 'true' &&
+          (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        shell: bash
+        env:
+          ADDED_IDS: ${{ steps.sync.outputs.added_ids }}
+        run: |
+          if git diff --quiet -- _data/events.yml; then
+            echo "No _data/events.yml diff to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/events.yml
+          git commit -m "chore(events): register ${ADDED_IDS} in _data/events.yml [skip sync]"
+          if ! git push origin HEAD:main; then
+            git reset --hard HEAD~1
+            echo "::warning::Could not push _data/events.yml automatically (branch protection may block GITHUB_TOKEN, or a concurrent push occurred). Run 'npm run sync-events' in a PR or re-run this workflow."
+          fi
+
+      - name: Verify production JSON-LD & robots.txt
+        run: npm run build:prod-check
 
       - name: Build static site & Pagefind index
         run: npm run build
@@ -82,6 +121,10 @@ jobs:
       (github.event_name == 'schedule' && github.repository == 'ELIXIR-IIB-training/site') ||
       (github.event_name == 'push' && github.ref_name == 'main')
     runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

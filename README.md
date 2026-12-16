@@ -21,8 +21,12 @@ You can add a new event directly from your browser on GitHub:
 
 > **Tip:** You do **not** need to close finished courses manually or update `Last updated` dates. Status badges (`Open`, `Ongoing`, `Completed`) on `/training_courses` and `/meetings_workshops`, homepage expiry, and `Last updated` update automatically (including a nightly refresh at `02:15 UTC`).
 
-### Pushing an event to the homepage & `elixir-italy.org` (`_data/events.yml`)
-The main ELIXIR-IT website monitors **`_data/events.yml`** directly in this GitHub repository and publishes any entry with a **new unique `eventID`** (e.g. `2027001`, `2027002`, …). By design, the homepage *"Open & Upcoming Training"* section shows **only** active entries (`endDate >= today`) from `_data/events.yml`, so you can immediately spot if a new course has not yet been syndicated. **Never reuse or change an existing `eventID`.**
+### Automatic sync with the homepage & `elixir-italy.org` (`_data/events.yml`)
+The main ELIXIR-IT website monitors **`_data/events.yml`** directly in this GitHub repository and publishes any entry with a **new unique `eventID`** (e.g. `2027001`, `2027002`, …). When a new active course or meeting (`endDate >= today`) is merged into **`ELIXIR-IIB-training/site` `main`**, GitHub Actions automatically runs `npm run sync-events` to append it to `_data/events.yml` with the next free `YYYYNNN` ID (checking git history so deleted IDs are never reused) and rebuilds the homepage in the same run. Existing entries are never modified or deleted; **never reuse or change an existing `eventID`**.
+
+* **Drafts / opt-out:** only merge an event to `main` when you are ready for it to appear on `elixir-italy.org` (keep drafts in a branch/PR), or add `syndicate: false` in its front matter to skip `_data/events.yml`.
+* **Staging & PRs:** on pull requests and forks, the workflow runs `--dry-run` only (previewing what would be added without committing).
+* **Branch protection note:** if `main` has a ruleset that blocks `GITHUB_TOKEN` from pushing directly, the workflow safely reverts the local sync commit and logs a warning; in that case run `npm run sync-events` inside the PR before merging (or grant bypass to the workflow).
 
 ### Bioschemas / ELIXIR TeSS
 All `Course` / `CourseInstance` / `Event` Bioschemas fields (`summary`, `startDate`, `endDate`, `mode`, `location`, `organizers`, `instructors`, `topics`, `learningOutcomes`, `targetAudience`, `language`, `registrationUrl`) live directly in each Markdown file's front matter (see `templates/course.md`) and are rendered as `application/ld+json` (`Bioschemas 1.0-RELEASE`) in **production only** (suppressed on staging forks to avoid any duplicate scraping).

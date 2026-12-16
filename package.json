@@ -9,6 +9,7 @@
     "build": "astro build && pagefind --site dist",
     "build:prod-check": "node scripts/run-prod-check.mjs",
     "optimize-images": "node scripts/optimize-images.mjs",
+    "sync-events": "node scripts/sync-events-yml.mjs",
     "preview": "astro preview",
     "verify": "node scripts/validate-site.mjs"
   },

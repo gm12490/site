@@ -43,6 +43,7 @@ const eventSchema = z
     tessUrl: z.string().url().optional(),
     schemaType: z.enum(['Course', 'Event']).optional(),
     bioschemas: z.boolean().default(true),
+    syndicate: z.boolean().default(true),
     statusOverride: z.enum(['open', 'upcoming', 'closed', 'cancelled']).optional(),
     archived: z.boolean().default(false),
     featured: z.boolean().default(false),

@@ -38,6 +38,7 @@ registrationUrl: "https://example.org/register"
 # --- STATUS ---
 statusOverride: "open" # optional: "open" | "upcoming" | "closed" | "cancelled"
 archived: false
+# syndicate: false # uncomment to skip automatic addition to _data/events.yml (homepage & elixir-italy.org)
 ---
 
 ## Course overview
