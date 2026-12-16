@@ -8,7 +8,7 @@ description: "Italian elixir platform of training!"
 # Metadata description of the website
 
 
-remote_theme: ELIXIR-Belgium/elixir-toolkit-theme
+remote_theme: ELIXIR-Belgium/elixir-toolkit-theme@fc06688750a731eb0530fe35029540c0659f6620
 
 baseurl: "/site"
 url: "https://elixir-iib-training.github.io"
@@ -21,6 +21,8 @@ exclude:
   - README.md
   - .gitignore
   - var/
+  - scripts/
+  - Makefile
   - vendor
   - Gemfile*
   - LICENSE

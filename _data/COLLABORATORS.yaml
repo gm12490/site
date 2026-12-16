@@ -1,19 +1,11 @@
-# List of collaborators
+# List of collaborators (kept for future use)
 #
-# reference maintainers/contributors by their name used in contributors metadata section on the pages.
-# Extra metadata that is possible to add:
+# Example entry:
 # Full Name:
-#    git: github id
-#    email: email adress
-#    orcid: ocrid id
-#    role: the role of the contributor
-#    affiliation: affiliation
-#    image_url: absolute path to image (default image from github)
-
-Maria Verdi:
-    git: 
-    email: example@email.it
-    role:
-    affiliation: CNR / ELIXIR-IT
-    
-
+#     git: github-id
+#     email: name@institution.org
+#     orcid: 0000-0000-0000-0000
+#     role: Collaborator role
+#     affiliation: Institution / ELIXIR-IT
+#     image_url: images/people/photo.jpg
+{}

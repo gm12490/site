@@ -1,11 +1,9 @@
-<a class="visually-hidden-focusable" href='#skip-tool-table'>Skip tool table</a>
+<a class="visually-hidden-focusable" href='#skip-events-table'>Skip events table</a>
 <div class="table-responsive mt-4 mb-5">
   <table class="tooltable table display order">
     <thead>
       <tr class="text-nowrap">
-        <th>Event
-          <a data-bs-toggle="tooltip"></a>
-        </th>
+        <th>Event</th>
         <th>Title</th>
         <th>Organisers</th>
         <th>   Venue   </th>
@@ -26,19 +24,11 @@
             
             <a href="{{ page_url }}">{{ event.name }}</a>
           {%- else %}
-            {%- assign page_title = event.name %}
-            {%- for site_page in site.pages %}
-            {%- if site_page.title == page_title %}
-              <a href="{{ site.baseurl }}{{ page.url }}">{{ event.name }}</a>
-            {%- else %}
-              <a href="{{ site.baseurl }}{{ page.url }}">{{ event.name }}</a>
-              {%- break %}
-            {%- endif %}
-            {%- endfor %}
+            <a href="{{ site.baseurl }}{{ page.url }}">{{ event.name }}</a>
           {%- endif %}
 
         </td>
-        <td>{{ event.organisers }}</td>
+        <td>{%- if event.organisers.first %}{{ event.organisers | join: ", " }}{%- else %}{{ event.organisers }}{%- endif %}</td>
         <td>{% if event.venue %}
               {{ event.venue }}
             {% else %}
@@ -54,5 +44,5 @@
     </tbody>
   </table>
 </div>
-<div id="skip-tool-table"></div>
+<div id="skip-events-table"></div>
 

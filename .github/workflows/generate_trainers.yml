@@ -1,63 +1,34 @@
 name: Update TRAINERS.yaml
+
 on:
   push:
     branches:
-      - main # Trigger workflow on commits to main branch
+      - main
+    paths:
+      - 'pages/training_courses/**'
+      - 'pages/meetings_workshops/**'
+      - 'pages/archive/**'
+      - 'scripts/generate_trainers.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
 jobs:
   update-trainers:
+    if: github.repository == 'ELIXIR-IIB-training/site'
     runs-on: ubuntu-24.04
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
-        
-      - name: Install tools
-        uses: actions/setup-node@v3
-        with:
-          node-version: 16
+        uses: actions/checkout@v4
 
       - name: Extract trainers from Markdown
-        run: |
-          echo "Extracting trainers data...."
-          > _data/TRAINERS.yaml # Clear existing TRAINERS.yaml
-          
-          declare -A trainers_map # Create an associative array to store trainers
-
-          # Process all training and event folders (recursive find handles all subfolders)
-          for dir in pages/training_courses pages/meetings_workshops pages/archive; do
-            for file in $(find "$dir" -name '[0-9]*.md'); do
-              if grep -q "{#instructors-section}" "$file"; then
-                echo "Processing $file..."
-                # Extract the 'Instructors' section
-                trainers=$(awk '/{#instructors-section}/ {flag=1; next} /<br>/ {flag=0} flag' "$file" | grep -v "###")
-                
-                # Update trainers_map with priority to the latest folder
-                while IFS= read -r line; do
-                  if [[ "$line" =~ ^- ]]; then
-                    name=$(echo "$line" | cut -d',' -f1 | sed 's/- //g' | sed 's/\*//g' | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')
-                    affiliation=$(echo "$line" | cut -d',' -f2- | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')
-                    
-                    # Add to trainers_map only if the name is not already present
-                    if [[ -z "${trainers_map[$name]}" ]]; then
-                      trainers_map["$name"]="$affiliation"
-                    fi
-                  fi
-                done <<< "$trainers"
-              fi
-            done
-          done
-
-          # Write the trainers_map to TRAINERS.yaml
-          for name in "${!trainers_map[@]}"; do
-            echo "$name:" >> _data/TRAINERS.yaml
-            echo "    affiliation: ${trainers_map[$name]}" >> _data/TRAINERS.yaml
-          done
-
-
+        run: python3 scripts/generate_trainers.py
 
       - name: Commit changes
         run: |
-          git config --global user.name 'elixir_training_bot'
-          git config --global user.email 'elixir_training_bot@github.com'
+          git config --local user.name 'elixir_training_bot'
+          git config --local user.email 'elixir_training_bot@github.com'
           git add _data/TRAINERS.yaml
           if ! git diff --cached --quiet; then
             git commit -m "Update TRAINERS.yaml"
@@ -65,7 +36,3 @@ jobs:
           else
             echo "No changes to commit."
           fi
-                
-
-
-

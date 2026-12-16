@@ -1,4 +1,4 @@
-copyright: "[![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/) ELIXIR-IIB Training Platform [Elixir-Italy](https://elixir-italy.org/about/) is licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/), except where otherwise noted."
+copyright: "[![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/) ELIXIR-IIB Training Platform [Elixir-Italy](https://elixir-italy.org/about/) is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/), except where otherwise noted."
 extra_line: 
 columns:
   - type: image
@@ -20,9 +20,9 @@ columns:
     width: 1
     children: 
       - url_text: Elixir Europe
-        url: https://elixir-europe.org/
+        external_url: https://elixir-europe.org/
       - url_text: Elixir Italy
-        url: https://elixir-italy.org/       
+        external_url: https://elixir-italy.org/       
   - type: image
     image_width: 300px
     width: 2

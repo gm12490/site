@@ -1,4 +1,12 @@
+---
+layout: none
+permalink: /robots.txt
+---
 User-agent: *
+{%- if jekyll.environment == "production" %}
 Allow: /
 
-Sitemap: https://elixir-iib-training.github.io/site/sitemap.xml
+Sitemap: {{ '/sitemap.xml' | absolute_url }}
+{%- else %}
+Disallow: /
+{%- endif %}

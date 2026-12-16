@@ -6,7 +6,7 @@ state: closed
 description: 28-29 April 2022 <br> Bari, Italy
 event:
   - name: "Metabolomics and Integrative omics: from data production to analysis"
-    organisers: D. Cavalieri <br> F. De Leo <br> S. Giannattasio <br> L. Le Pera <br> C. Musicco <br> A. Via 	
+    organisers: D. Cavalieri <br> F. De Leo <br> S. Giannattasio <br> L. Le Pera <br> C. Musicco <br> A. Via
     teachers: []
     venue: Bari, Italy
     event_date: 2022/04/28-29
@@ -19,8 +19,6 @@ no_bioschemas: true
 {% include image.html file="/2022_and_older/logo_SIB.jpeg" alt="logo_SIB" max-width="6" %}
 
 <br>
-
-Logo_SWC_Elixir
 
 ## Important Dates 
 - Deadline for applications: **Registration closed**

@@ -1,4 +1,13 @@
 
+{%- if jekyll.environment == "staging" -%}
+<div class="col-12 col-md-8 col-lg-6">
+  <div class="alert alert-warning" role="status">
+    <strong>Staging preview:</strong> the contact form is disabled here to avoid sending test messages to the official ELIXIR-IT inbox.
+    Use the <a href="https://elixir-iib-training.github.io/site/contacts">live website</a> or email
+    <a href="mailto:elixir.ita.training@gmail.com">elixir.ita.training@gmail.com</a>.
+  </div>
+</div>
+{%- else -%}
 <div class="col-12 col-md-8 col-lg-6">
 
   <!-- Messaggio di conferma (nascosto di default) -->
@@ -75,7 +84,7 @@
   </form>
 
   <!-- iframe nascosto: evita il redirect alla pagina di Google dopo l'invio -->
-  <iframe name="hidden_iframe" style="display:none;"></iframe>
+  <iframe name="hidden_iframe" title="Contact form submission frame" style="display:none;"></iframe>
 
 </div>
 
@@ -93,3 +102,4 @@
     }, 600);
   }
 </script>
+{%- endif -%}

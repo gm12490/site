@@ -2,9 +2,15 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    {%- assign has_analytics = false -%}
+    {%- if site.gtag or site.plausible or site.matomo -%}
+    {%- assign has_analytics = true -%}
+    {%- endif -%}
+    {%- if has_analytics %}
     <!-- Preconnect hints for external CDN -->
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+    {%- endif %}
     {%- if site.gtag %}
     <link rel="preconnect" href="https://www.googletagmanager.com">
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
@@ -30,11 +36,11 @@
     <meta name="keywords" content="{{keywords}}">
     <meta property="og:title" content="{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}" />
     <meta property="og:description" content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}" />
-    <meta property="og:image" content="//{{site.github.url | remove: 'https://' | remove: 'http://'}}/assets/img/apple-touch-icon.png" />
+    <meta property="og:image" content="{{ '/assets/img/apple-touch-icon.png' | absolute_url }}" />
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
     <meta name="twitter:description" content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
-    <meta name="twitter:image" content="//{{site.github.url | remove: 'https://' | remove: 'http://'}}/assets/img/apple-touch-icon.png">
+    <meta name="twitter:image" content="{{ '/assets/img/apple-touch-icon.png' | absolute_url }}">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
     <link rel="apple-touch-icon" sizes="180x180" href="{{ 'assets/img/apple-touch-icon.png' | relative_url }}">
     <link rel="icon" type="image/png" sizes="32x32" href="{{ 'assets/img/favicon-32x32.png' | relative_url }}">
@@ -45,8 +51,8 @@
     <meta name="apple-mobile-web-app-title" content="{{site.title}}">
     <meta name="msapplication-TileColor" content="#{{site.theme_variables.theme_color | default: 0d6efd }}">
     <meta name="theme-color" content="#{{site.theme_variables.theme_color | default: 0d6efd }}">
-    {%- if page.no_robots %}
-    <meta name="robots" content="noindex" />
+    {%- if page.no_robots or jekyll.environment != "production" %}
+    <meta name="robots" content="noindex, nofollow" />
     {%- endif %}
     {%- if page.type %}
     {%- assign subtitle = page.type | replace: "_", " " | capitalize %}
@@ -76,9 +82,11 @@
     <script src="{{ 'assets/js/main.js' | relative_url }}"></script>
     <script src="{{ 'assets/js/search.js' | relative_url }}"></script>
     <script src="{{ 'assets/js/clipboard.min.js' | relative_url }}"></script>
+    {%- if has_analytics %}
     <!-- Cookie Consent by Orest Bida (v3) -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.css">
     <script defer src="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.umd.js"></script>
+    {%- endif %}
     {%- if page.datatable == true %}
     <!-- Include the standard DataTables bits -->
     <link rel="stylesheet" type="text/css" href="{{ 'assets/css/dataTables.bootstrap5.min.css' | relative_url }}">
@@ -113,13 +121,8 @@
         "name": "ELIXIR-IT",
         "logo": {
           "@type": "ImageObject",
-          "url": "{{ '/assets/images/logo.png' | absolute_url }}"
+          "url": "{{ '/assets/img/apple-touch-icon.png' | absolute_url }}"
         }
-      },
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "{{ site.url }}{{ site.baseurl }}/search?q={search_term_string}",
-        "query-input": "required name=search_term_string"
       }
     }
     </script>
@@ -189,6 +192,11 @@
         }
         {%- endif -%}
         {%- else -%}
+        ,"provider": {
+            "@type": "Organization",
+            "name": "ELIXIR-IT",
+            "sameAs": "https://elixir-italy.org/"
+        }
         {%- if page.inLanguage -%}
         ,"inLanguage": {{ page.inLanguage | jsonify }}
         {%- endif -%}
@@ -216,10 +224,10 @@
             {%- else -%}
             ,"location": {
                 "@type": "Place",
-                "name": {{ page.venue | default: page.courseMode | capitalize | jsonify }},
+                "name": {{ page.venue | default: page.addressLocality | default: 'Italy' | jsonify }},
                 "address": {
                     "@type": "PostalAddress",
-                    "addressLocality": {{ page.addressLocality | default: page.courseMode | capitalize | jsonify }},
+                    "addressLocality": {{ page.addressLocality | default: 'Italy' | jsonify }},
                     "addressCountry": {{ page.addressCountry | default: 'Italy' | jsonify }}
                     {%- if page.postalCode -%}
                     ,"postalCode": {{ page.postalCode | jsonify }}

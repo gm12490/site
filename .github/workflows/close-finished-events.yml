@@ -10,6 +10,7 @@ permissions:
 
 jobs:
   close-finished-events:
+    if: github.repository == 'ELIXIR-IIB-training/site'
     runs-on: ubuntu-24.04
     steps:
       - name: Checkout repository

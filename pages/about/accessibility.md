@@ -3,27 +3,27 @@ title: Accessibility
 no_bioschemas: true
 ---
 
-We appreciate people have different preferences and abilities when using websites. We have tried to make the site easy to use and understand, no matter what technology or browsing method you are using. For example, you should be able to:
+We appreciate that people have different preferences and abilities when using websites. We aim to make the ELIXIR-IT Training Platform easy to use and understand, regardless of the technology or browsing method used. For example, you should be able to:
 
-  * change colours, contrast levels and fonts
-  * zoom in up to 300% without the text spilling off the screen
-  * navigate the website using just a keyboard
-  * listen to most of the website using a screen reader.
+* change colours, contrast levels and fonts
+* zoom in up to 300% without the text spilling off the screen
+* navigate the website using just a keyboard
+* listen to most of the website using a screen reader.
 
-We aim to conform to the to the 'AA' standard of the [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/). This is not just a legal requirement in the European Union, but a best practice that will enable as many people as possible to use the site.
+We aim to conform to the AA standard of the [Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/). This is both a legal requirement in the European Union and a best practice to make our training resources accessible to everyone.
 
 ## How to report problems
-If you have any difficulties or annoyances using the site, or feel that we are not meeting accessibility requirements, then please open an issue on our [GitHub repository](https://github.com/ELIXIR-Belgium/elixir-toolkit-theme).
+
+If you encounter any accessibility barriers or difficulties using this website, please open an issue on our [GitHub repository](https://github.com/ELIXIR-IIB-training/site/issues) or email us at [elixir.ita.training@gmail.com](mailto:elixir.ita.training@gmail.com).
 
 ## How we assess the accessibility of the site
-The theme is a community effort, so unfortunately we do not have the resources to hire an accessibility expert. However, our community includes professional web developers, who assess the accessibility of the site using:
 
-  * [The W3C Web Accessibility Initiative checklist](https://www.w3.org/WAI/test-evaluate/preliminary/)
-  * [The British government accessibility checklist](https://www.gov.uk/government/publications/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one/doing-a-basic-accessibility-check-if-you-cant-do-a-detailed-one)
-  * [The Web Content Accessibility Guidelines](https://www.w3.org/TR/WCAG21/)
-  * [AccessibilityTest.org](https://accessibilitytest.org), which runs several online accessibility checkers at once.
+This website is maintained by the ELIXIR-IT Training Team and is currently undergoing an accessibility and usability review using:
 
+* [The W3C Web Accessibility Initiative preliminary checklist](https://www.w3.org/WAI/test-evaluate/preliminary/)
+* [The Web Content Accessibility Guidelines (WCAG) 2.1](https://www.w3.org/TR/WCAG21/)
+* Automated and manual browser checks (contrast, keyboard navigation, and semantic structure).
 
-## Level of compliance
-As far as we can ascertain, this website is compliant with the Web Content Accessibility Guidelines version 2.1 AA standard. If you feel there are issues to address, however, then please open an issue on our [GitHub repository](https://github.com/ELIXIR-Belgium/elixir-toolkit-theme).
+## Compliance status
 
+We are actively working to resolve known accessibility gaps (including colour contrast and structural landmarks) as part of our planned platform redesign. If you encounter any issue in the meantime, please contact us via the links above so we can assist you or provide the information in an alternative format.

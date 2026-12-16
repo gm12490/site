@@ -10,8 +10,12 @@ on:
       - 'images/**'
       - 'index.html'
 
+permissions:
+  contents: write
+
 jobs:
   update-date:
+    if: github.repository == 'ELIXIR-IIB-training/site'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository

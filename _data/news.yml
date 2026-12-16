@@ -1,8 +1,8 @@
-- name: ""
-  startDate: 2025-01
-  description: ""
-  location: ""
-
-
-
-
+# News items (kept for future use)
+#
+# Example entry:
+# - name: "Announcement title"
+#   startDate: 2027-01-15
+#   description: "Short announcement text."
+#   location: "Online"
+[]

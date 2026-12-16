@@ -1,11 +1,14 @@
+{%- if site.gtag or site.plausible or site.matomo -%}
 <!-- Cookie Consent initialization -->
 <script>
+document.addEventListener('DOMContentLoaded', function () {
+    if (typeof CookieConsent === 'undefined') return;
     CookieConsent.run({
         guiOptions: {
             consentModal: {
                 layout: 'box',
                 position: 'bottom right',
-                equalWeightButtons: false,
+                equalWeightButtons: true,
                 flipButtons: false
             },
             preferencesModal: {
@@ -87,4 +90,6 @@
             }
         }
     });
+});
 </script>
+{%- endif -%}

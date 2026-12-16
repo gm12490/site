@@ -1,5 +1,11 @@
 <!-- Navigation -->
 <header>
+    {%- if jekyll.environment == "staging" %}
+    <div role="status" style="background:#f47d20;color:#1c120a;text-align:center;padding:6px 12px;font-weight:600;font-size:0.9rem;">
+        PREVIEW / STAGING ({{ site.github.repository_nwo | default: 'local' }}) &mdash; Not the official site.
+        <a href="https://elixir-iib-training.github.io/site/" style="color:#1c120a;text-decoration:underline;">Go to live site</a>
+    </div>
+    {%- endif %}
     <a class="visually-hidden-focusable" href='#main'>Skip to content</a>
     <a class="visually-hidden-focusable" href='#footer'>Skip to footer</a>
     <nav class="navbar navbar-{{ site.theme_variables.topnav.theme | default: 'light' }} navbar-expand-lg">
