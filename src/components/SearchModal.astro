@@ -1,0 +1,242 @@
+---
+import { BASE_PATH } from '../lib/env';
+import Icon from './Icon.astro';
+---
+
+<dialog id="search-dialog" class="search-dialog" aria-labelledby="search-dialog-title">
+  <div class="search-box">
+    <div class="search-input-row">
+      <Icon name="search" size={20} class="search-icon" />
+      <label id="search-dialog-title" for="global-search-input" class="sr-only">
+        Search ELIXIR-IT Training Platform
+      </label>
+      <input
+        id="global-search-input"
+        type="search"
+        class="search-field"
+        placeholder="Search courses, workshops, topics, cities..."
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button type="button" class="icon-btn" data-close-search aria-label="Close search">
+        <Icon name="close" size={20} />
+      </button>
+    </div>
+    <div id="global-search-status" class="search-status" aria-live="polite">
+      Type to search courses, meetings, and pages.
+    </div>
+    <ul id="global-search-results" class="search-results" hidden></ul>
+  </div>
+</dialog>
+
+<style>
+  .search-dialog {
+    width: min(640px, calc(100vw - 1.5rem));
+    max-height: min(76vh, 620px);
+    padding: 0;
+    margin-top: min(10vh, 80px);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: var(--radius-xl);
+    background: var(--md-sys-color-surface-container-lowest);
+    color: var(--md-sys-color-on-surface);
+    box-shadow: var(--md-sys-elevation-3);
+    overflow: hidden;
+  }
+
+  .search-dialog::backdrop {
+    background: rgba(0, 20, 30, 0.55);
+    backdrop-filter: blur(4px);
+  }
+
+  .search-box {
+    display: flex;
+    flex-direction: column;
+    max-height: min(76vh, 620px);
+  }
+
+  .search-input-row {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.7rem 0.85rem 0.7rem 1.15rem;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  }
+
+  .search-icon {
+    color: var(--md-sys-color-on-surface-variant);
+    flex-shrink: 0;
+  }
+
+  .search-field {
+    flex: 1;
+    border: 0;
+    background: transparent;
+    font-size: 1.02rem;
+    color: var(--md-sys-color-on-surface);
+    outline: none;
+    min-width: 0;
+  }
+
+  .search-field:focus-visible {
+    outline: none;
+    box-shadow: none;
+  }
+
+  .search-status {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.85rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .search-results {
+    list-style: none;
+    margin: 0;
+    padding: 0.35rem 0.55rem 0.75rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .search-results[hidden] {
+    display: none;
+  }
+
+  .search-results :global(a) {
+    display: block;
+    padding: 0.7rem 0.85rem;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    color: var(--md-sys-color-on-surface);
+  }
+
+  .search-results :global(a:hover),
+  .search-results :global(a:focus-visible) {
+    background: var(--md-sys-color-surface-container-low);
+  }
+
+  .search-results :global(.sr-title) {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--md-sys-color-primary);
+    display: block;
+  }
+
+  .search-results :global(.sr-excerpt) {
+    font-size: 0.83rem;
+    color: var(--md-sys-color-on-surface-variant);
+    margin-top: 0.2rem;
+    display: block;
+    line-height: 1.45;
+  }
+
+  .search-results :global(mark) {
+    background: var(--md-sys-color-tertiary-container);
+    color: var(--md-sys-color-on-tertiary-container);
+    padding: 0 0.15em;
+    border-radius: 4px;
+  }
+</style>
+
+<script is:inline define:vars={{ basePath: BASE_PATH }}>
+  (function () {
+    var dialog = document.getElementById('search-dialog');
+    var input = document.getElementById('global-search-input');
+    var status = document.getElementById('global-search-status');
+    var list = document.getElementById('global-search-results');
+    if (!dialog || !input || !status || !list) return;
+
+    var pagefindPromise = null;
+    var timer = null;
+
+    function loadPagefind() {
+      if (!pagefindPromise) {
+        pagefindPromise = import(basePath + '/pagefind/pagefind.js')
+          .then(function (mod) {
+            return mod;
+          })
+          .catch(function () {
+            return null;
+          });
+      }
+      return pagefindPromise;
+    }
+
+    function openSearch() {
+      if (!dialog.open) dialog.showModal();
+      input.focus();
+      input.select();
+      loadPagefind();
+    }
+
+    document.querySelectorAll('[data-open-search]').forEach(function (btn) {
+      btn.addEventListener('click', openSearch);
+    });
+    var closeBtn = dialog.querySelector('[data-close-search]');
+    if (closeBtn) closeBtn.addEventListener('click', function () { dialog.close(); });
+    dialog.addEventListener('click', function (e) {
+      if (e.target === dialog) dialog.close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        openSearch();
+      }
+    });
+
+    function normalizeUrl(u) {
+      if (!u) return basePath + '/';
+      return u.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
+    }
+
+    async function runSearch(query) {
+      var q = query.trim();
+      list.innerHTML = '';
+      if (!q) {
+        list.hidden = true;
+        status.textContent = 'Type to search courses, meetings, and pages.';
+        return;
+      }
+      status.textContent = 'Searching…';
+      var pf = await loadPagefind();
+      if (!pf) {
+        list.hidden = true;
+        status.textContent = 'Search index is built during production/staging build (run npm run build).';
+        return;
+      }
+      var res = await pf.search(q);
+      if (!res.results || res.results.length === 0) {
+        list.hidden = true;
+        status.textContent = 'No matching results for "' + q + '".';
+        return;
+      }
+      var slice = res.results.slice(0, 12);
+      var items = await Promise.all(slice.map(function (r) { return r.data(); }));
+      status.textContent = res.results.length + ' result' + (res.results.length === 1 ? '' : 's');
+      list.innerHTML = '';
+      items.forEach(function (item) {
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = normalizeUrl(item.url);
+        var t = document.createElement('span');
+        t.className = 'sr-title';
+        t.textContent = (item.meta && item.meta.title) || item.url;
+        var ex = document.createElement('span');
+        ex.className = 'sr-excerpt';
+        // Pagefind excerpts contain only safe <mark> tags over indexed text
+        ex.innerHTML = item.excerpt || '';
+        a.appendChild(t);
+        if (item.excerpt) a.appendChild(ex);
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      list.hidden = false;
+    }
+
+    input.addEventListener('input', function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () { runSearch(input.value); }, 140);
+    });
+  })();
+</script>

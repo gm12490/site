@@ -1,0 +1,56 @@
+name: Add a new Meeting or Workshop
+description: Propose or submit a new meeting or workshop (no Markdown/Git experience needed).
+title: "[New Meeting] "
+labels: ["new-meeting"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Meeting / workshop title
+    validations:
+      required: true
+  - type: input
+    id: start_date
+    attributes:
+      label: Start date (YYYY-MM-DD)
+      placeholder: "2027-09-10"
+    validations:
+      required: true
+  - type: input
+    id: end_date
+    attributes:
+      label: End date (YYYY-MM-DD)
+      placeholder: "2027-09-11"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Format
+      options:
+        - onsite
+        - online
+        - hybrid
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Venue, city, and country (leave blank if online)
+  - type: input
+    id: registration_url
+    attributes:
+      label: Event webpage / registration URL
+      placeholder: https://...
+  - type: textarea
+    id: summary
+    attributes:
+      label: Short summary (1–2 sentences)
+    validations:
+      required: true
+  - type: textarea
+    id: body
+    attributes:
+      label: Full description and programme
+    validations:
+      required: true

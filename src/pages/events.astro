@@ -1,0 +1,179 @@
+---
+import { withBase } from '../lib/env';
+import {
+  formatOrganizers,
+  formatShortLocation,
+  getAllEvents,
+  modeLabel,
+  statusLabel,
+} from '../lib/events';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+
+const events = await getAllEvents();
+const years = Array.from(new Set(events.map((e) => e.data.year))).sort((a, b) => b - a);
+---
+
+<BaseLayout
+  title="Events Index (Internal)"
+  description="Internal full events table for the ELIXIR-IT Training Team."
+  noIndex={true}
+  pagefindIgnore={true}
+  includeWebSiteSchema={false}
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="badge badge-closed" style="margin-bottom: 0.65rem;">Internal view &middot; Not indexed</span>
+      <h1>All Events ({events.length})</h1>
+      <p class="page-lead">
+        Complete internal overview of all training courses, meetings, and workshops. This page is excluded from navigation, site search, and search engines.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="ev-toolbar">
+        <input
+          type="search"
+          id="ev-search"
+          class="input"
+          placeholder="Search title, organiser, venue, date…"
+          aria-label="Search events table"
+          style="max-width: 320px; padding-block: 0.5rem;"
+        />
+        <select id="ev-cat" class="select" aria-label="Filter by category">
+          <option value="all">All categories</option>
+          <option value="course">Training Courses</option>
+          <option value="meeting">Meetings &amp; Workshops</option>
+        </select>
+        <select id="ev-year" class="select" aria-label="Filter by year">
+          <option value="all">All years</option>
+          {years.map((y) => <option value={String(y)}>{y}</option>)}
+        </select>
+        <select id="ev-status" class="select" aria-label="Filter by status">
+          <option value="all">All statuses</option>
+          <option value="open">Open</option>
+          <option value="ongoing">Ongoing</option>
+          <option value="upcoming">Upcoming</option>
+          <option value="closed">Completed</option>
+        </select>
+        <button type="button" id="ev-export" class="btn btn-outline btn-sm" style="margin-left: auto;">
+          <Icon name="download" size={15} />
+          Export CSV
+        </button>
+      </div>
+
+      <p class="ev-count" id="ev-count" aria-live="polite">Showing {events.length} of {events.length} entries</p>
+
+      <div class="table-scroll">
+        <table class="data-table" id="ev-table">
+          <thead>
+            <tr>
+              <th>Type</th>
+              <th>Title</th>
+              <th>Organisers</th>
+              <th>Venue</th>
+              <th>Mode</th>
+              <th>Start date</th>
+              <th>State</th>
+            </tr>
+          </thead>
+          <tbody>
+            {events.map((ev) => {
+              const orgs = formatOrganizers(ev.data);
+              const loc = formatShortLocation(ev.data);
+              const hay = `${ev.data.eventType} ${ev.data.title} ${orgs} ${loc} ${ev.data.startDate} ${ev.status}`.toLowerCase();
+              return (
+                <tr
+                  data-cat={ev.data.category}
+                  data-year={String(ev.data.year)}
+                  data-status={ev.status}
+                  data-search={hay}
+                >
+                  <td style="white-space: nowrap;">{ev.data.eventType}</td>
+                  <td><a href={withBase(ev.href)}>{ev.data.title}</a></td>
+                  <td>{orgs}</td>
+                  <td>{loc}</td>
+                  <td style="white-space: nowrap;">{modeLabel(ev.data.mode)}</td>
+                  <td style="white-space: nowrap; font-variant-numeric: tabular-nums;">{ev.data.startDate}</td>
+                  <td><span class={`badge badge-${ev.status}`}>{statusLabel(ev.status)}</span></td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .ev-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .ev-count {
+    font-size: 0.85rem;
+    color: var(--md-sys-color-on-surface-variant);
+    margin: 0 0 0.75rem;
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    var search = document.getElementById('ev-search');
+    var cat = document.getElementById('ev-cat');
+    var year = document.getElementById('ev-year');
+    var status = document.getElementById('ev-status');
+    var countEl = document.getElementById('ev-count');
+    var exportBtn = document.getElementById('ev-export');
+    var rows = Array.from(document.querySelectorAll('#ev-table tbody tr'));
+
+    function filter() {
+      var q = (search.value || '').trim().toLowerCase();
+      var c = cat.value;
+      var y = year.value;
+      var s = status.value;
+      var shown = 0;
+      rows.forEach(function (tr) {
+        var ok =
+          (c === 'all' || tr.dataset.cat === c) &&
+          (y === 'all' || tr.dataset.year === y) &&
+          (s === 'all' || tr.dataset.status === s) &&
+          (!q || (tr.dataset.search || '').indexOf(q) !== -1);
+        tr.hidden = !ok;
+        if (ok) shown++;
+      });
+      countEl.textContent = 'Showing ' + shown + ' of ' + rows.length + ' entries';
+    }
+
+    [search, cat, year, status].forEach(function (el) {
+      if (el) el.addEventListener(el.tagName === 'INPUT' ? 'input' : 'change', filter);
+    });
+
+    if (exportBtn) {
+      exportBtn.addEventListener('click', function () {
+        var headers = ['Type', 'Title', 'Organisers', 'Venue', 'Mode', 'StartDate', 'State'];
+        var lines = [headers.join(',')];
+        rows.forEach(function (tr) {
+          if (tr.hidden) return;
+          var cells = Array.from(tr.children).map(function (td) {
+            return '"' + td.textContent.trim().replace(/"/g, '""') + '"';
+          });
+          lines.push(cells.join(','));
+        });
+        var blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'elixir-it-events.csv';
+        a.click();
+        URL.revokeObjectURL(a.href);
+      });
+    }
+  })();
+</script>

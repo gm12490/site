@@ -1,0 +1,57 @@
+---
+import news from '../data/news.json';
+import { SITE } from '../data/site';
+import { withBase } from '../lib/env';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+
+interface NewsItem {
+  title: string;
+  date: string;
+  summary: string;
+  url?: string;
+}
+
+const items = (news as NewsItem[]).sort((a, b) => b.date.localeCompare(a.date));
+const isHidden = !SITE.features.showNews || items.length === 0;
+---
+
+<BaseLayout
+  title="News"
+  description="News and announcements from the ELIXIR-IT Training Platform."
+  noIndex={isHidden}
+  pagefindIgnore={isHidden}
+  includeWebSiteSchema={!isHidden}
+>
+  <section class="page-hero">
+    <div class="container">
+      <h1>News</h1>
+      <p class="page-lead">Announcements and updates from the ELIXIR-IT Training Platform.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      {items.length === 0 ? (
+        <div class="empty-state">
+          <div class="empty-state-icon"><Icon name="sparkles" size={26} /></div>
+          <h2>No news published yet</h2>
+          <p>
+            This section is ready for future announcements. Check our Training Courses and Meetings &amp; Workshops for upcoming activities.
+          </p>
+          <a href={withBase('/training_courses')} class="btn btn-primary btn-sm">Explore Training Courses</a>
+        </div>
+      ) : (
+        <div class="grid-2">
+          {items.map((n) => (
+            <article class="card" style="padding: 1.35rem;">
+              <time datetime={n.date} style="font-size: 0.8rem; color: var(--md-sys-color-tertiary); font-weight: 700;">{n.date}</time>
+              <h2 style="font-size: 1.15rem; margin: 0.25rem 0 0.5rem;">{n.title}</h2>
+              <p style="margin: 0; color: var(--md-sys-color-on-surface-variant);">{n.summary}</p>
+            </article>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,222 @@
+[
+  {
+    "name": "Adriano Fonzino",
+    "affiliation": "University of Bari, Italy"
+  },
+  {
+    "name": "Alessandro Silvestris",
+    "affiliation": "University of Bari, Italy"
+  },
+  {
+    "name": "Allegra Via",
+    "affiliation": "Sapienza University of Rome, Italy"
+  },
+  {
+    "name": "Andrea Guarracino",
+    "affiliation": "University of Tennessee Health Science Center"
+  },
+  {
+    "name": "Andrea Sottosanti",
+    "affiliation": "Department of Statistical Sciences, University of Padova, Italy"
+  },
+  {
+    "name": "Anna Calì",
+    "affiliation": "Agilent Technologies"
+  },
+  {
+    "name": "Annalisa Occhipinti",
+    "affiliation": "Teesside University, UK"
+  },
+  {
+    "name": "Arnold Knijn",
+    "affiliation": "Dep. of Food Safety, Nutrition and Veterinary Public Health, National Institute of Health (SANV - ISS), Italy"
+  },
+  {
+    "name": "Bamdad Kianmehr",
+    "affiliation": "Data Engineer and Research Collaborator, Department of Human Neurosciences, Sapienza University of Rome, Italy"
+  },
+  {
+    "name": "Camilla Ugolini",
+    "affiliation": "Istituto Italiano di Tecnologia (IIT), Milano - Italy"
+  },
+  {
+    "name": "Chiara Damiani",
+    "affiliation": "University of Milano-Bicocca, Italy"
+  },
+  {
+    "name": "Clara Musicco",
+    "affiliation": "National Research Council – IBIOM, Bari"
+  },
+  {
+    "name": "Damiano Parrone",
+    "affiliation": "Sapienza University of Rome, Italy"
+  },
+  {
+    "name": "Daniela Gaglio",
+    "affiliation": "National Research Council – IBSBC Milan"
+  },
+  {
+    "name": "Dario Righelli",
+    "affiliation": "Department of Biology, University of Padova, Italy"
+  },
+  {
+    "name": "Dora Tortarolo",
+    "affiliation": "Università degli Studi di Torino"
+  },
+  {
+    "name": "Elisabetta Notario",
+    "affiliation": "Institute of Biomembranes, Bioenergetics and Molecular Biotechnologies, IBIOM-CNR, ELIXIR-IT, Italy"
+  },
+  {
+    "name": "Enrico Armiento",
+    "affiliation": "Pediatric Resident, Bambino Gesù Hospital, Rome, Italy"
+  },
+  {
+    "name": "Erik Garrison",
+    "affiliation": "University of Tennessee Health Science Center"
+  },
+  {
+    "name": "Ernesto Picardi",
+    "affiliation": "University of Bari, Italy"
+  },
+  {
+    "name": "Fabiola De Marco",
+    "affiliation": "Università di Salerno, Italy"
+  },
+  {
+    "name": "Federica Quaglia",
+    "affiliation": "University of Padova, ELIXIR-IT, Italy"
+  },
+  {
+    "name": "Flavio A. Franchina",
+    "affiliation": "University of Ferrara, Ferrara"
+  },
+  {
+    "name": "Francesco Nicassio",
+    "affiliation": "Istituto Italiano di Tecnologia (IIT), Milano - Italy"
+  },
+  {
+    "name": "Giuseppe Defazio",
+    "affiliation": "University of Bari “Aldo Moro”, ELIXIR-IT, Italy"
+  },
+  {
+    "name": "Grete Francesca Privitera",
+    "affiliation": "Università degli Studi di Catania"
+  },
+  {
+    "name": "Jose Espinosa-Carrasco",
+    "affiliation": "Centre for Genomic Regulation (CRG), The Barcelona Institute of Science and Technology, Barcelona, Spain"
+  },
+  {
+    "name": "Júlia Mir Pedrol",
+    "affiliation": "Centre for Genomic Regulation (CRG), The Barcelona Institute of Science and Technology, Barcelona, Spain"
+  },
+  {
+    "name": "Leilei Zhang",
+    "affiliation": "Università Cattolica del Sacro Cuore, Piacenza"
+  },
+  {
+    "name": "Logan Mulroney",
+    "affiliation": "Istituto Italiano di Tecnologia (IIT), Milano - Italy"
+  },
+  {
+    "name": "Loredana Le Pera",
+    "affiliation": "Core Facilities Technical-Scientific Service, National Institute of Health (FAST - ISS), Italy"
+  },
+  {
+    "name": "Luana Licata",
+    "affiliation": "University of Rome “Tor Vergata”, ELIXIR-IT, Italy"
+  },
+  {
+    "name": "Luca Alessandrì",
+    "affiliation": "University of Turin, Italy"
+  },
+  {
+    "name": "Luca De Sabato",
+    "affiliation": "Dep. of Food Safety, Nutrition and Veterinary Public Health, National Institute of Health (SANV - ISS), Italy"
+  },
+  {
+    "name": "Luigi Lucini",
+    "affiliation": "Università Cattolica del Sacro Cuore, Piacenza"
+  },
+  {
+    "name": "Marcella Bonanomi",
+    "affiliation": "National Research Council – IBSBC Milan"
+  },
+  {
+    "name": "Marco Vanoni",
+    "affiliation": "University of Milano-Bicocca, Italy"
+  },
+  {
+    "name": "Maria Cristina Aspromonte",
+    "affiliation": "University of Padova, ELIXIR-IT, Italy"
+  },
+  {
+    "name": "Marinella Marzano",
+    "affiliation": "Institute of Biomembranes, Bioenergetics and Molecular Biotechnologies, IBIOM-CNR, ELIXIR-IT, Italy"
+  },
+  {
+    "name": "Nikolaos Petsas",
+    "affiliation": "Clinical Neuroscientist and Health Statistics Specialist, Department of Human Neurosciences, Sapienza University of Rome, Italy"
+  },
+  {
+    "name": "Paolo Manghi",
+    "affiliation": "Fondazione Edmund Mach, ELIXIR-IT, Italy"
+  },
+  {
+    "name": "Pasquale Palumbo",
+    "affiliation": "University of Milano-Bicocca, Italy"
+  },
+  {
+    "name": "Patricia Palagi",
+    "affiliation": "ELIXIR-CH Training Coordinator, SIB"
+  },
+  {
+    "name": "Pierfrancesco Novielli",
+    "affiliation": "INFN-Bari, ELIXIR-IT, Italy"
+  },
+  {
+    "name": "Piergiacomo M. Cacciamani Fanelli",
+    "affiliation": "Biomedical Engineer and Medical Doctor, CEO and Founder of Integra Engineering Solutions S.r.l., Italy"
+  },
+  {
+    "name": "Pierluigi Caboni",
+    "affiliation": "University of Cagliari, Cagliari"
+  },
+  {
+    "name": "Raffaele Calogero",
+    "affiliation": "University of Turin, Italy"
+  },
+  {
+    "name": "Raoul Bonnal",
+    "affiliation": "IFOM - Research Computing & Data Science Manager"
+  },
+  {
+    "name": "Roberto M. Pellegrino",
+    "affiliation": "University of Perugia, Perugia"
+  },
+  {
+    "name": "Roberto Pagliarini",
+    "affiliation": "Università degli Studi di Udine"
+  },
+  {
+    "name": "Sabina Tangaro",
+    "affiliation": "University of Bari “Aldo Moro”, ELIXIR-IT, Italy"
+  },
+  {
+    "name": "Teresa Colombo",
+    "affiliation": "Istituto di Biologia e Patologia Molecolari (IBPM - CNR), ELIXIR-IT, Italy"
+  },
+  {
+    "name": "Tommaso Leonardi",
+    "affiliation": "Istituto Italiano di Tecnologia (IIT), Milano - Italy"
+  },
+  {
+    "name": "Valeria Michelacci",
+    "affiliation": "Dep. of Food Safety, Nutrition and Veterinary Public Health, National Institute of Health (SANV - ISS), Italy"
+  },
+  {
+    "name": "Victoria Nugnes",
+    "affiliation": "University of Padova, ELIXIR-IT, Italy"
+  }
+]

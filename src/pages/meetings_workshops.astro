@@ -1,0 +1,16 @@
+---
+import { SITE } from '../data/site';
+import { getAllMeetings } from '../lib/events';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EventListing from '../components/EventListing.astro';
+
+const meetings = (await getAllMeetings()).filter((e) => e.data.year === SITE.currentYear);
+---
+
+<BaseLayout
+  title={`Meetings & Workshops ${SITE.currentYear}`}
+  description={`Upcoming and current ${SITE.currentYear} bioinformatics meetings and workshops organised by ELIXIR-IT.`}
+  canonicalPath="/meetings_workshops"
+>
+  <EventListing category="meeting" year={SITE.currentYear} events={meetings} />
+</BaseLayout>

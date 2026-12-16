@@ -1,0 +1,145 @@
+url,source,title,type
+/site/404,404.md,Page Not Found,
+/site/,index.html,,
+/site/about,pages/about/about.md,About,
+/site/accessibility,pages/about/accessibility.md,Accessibility,
+/site/elixir_resources,pages/about/elixir_resources.md,Links with other ELIXIR resources,
+/site/news,pages/about/news.md,News,
+/site/seo,pages/about/seo.md,Search Engine Optimization,
+/site/meetings_workshops_2020,pages/archive/meetings_workshops_2020/meetings_workshops_2020.md,Meetings and Workshop 2020,
+/site/2021-04-28-Webinar_Open_Science_COVID19,pages/archive/meetings_workshops_2021/2021-04-28-Webinar_Open_Science_COVID19.md,Collaborare per contrastare la pandemia - ll COVID-19 Data Portal italiano: un punto di riferimento nazionale per i dati della pandemia,meetings_workshops_2021
+/site/2021-09-28-Webinar_Open_Science_COVID19,pages/archive/meetings_workshops_2021/2021-09-28-Webinar_Open_Science_COVID19.md,Collaborare per contrastare la pandemia - Disponibilità e uso dei dati epidemiologici in pandemia: difficoltà e opportunità,meetings_workshops_2021
+/site/2021-11-08-ELIXIR_Biohackathon,pages/archive/meetings_workshops_2021/2021-11-08-ELIXIR_Biohackathon.md,ELIXIR Biohackathon 2021,meetings_workshops_2021
+/site/2021-11-26-ELIXIR_All_Hands,pages/archive/meetings_workshops_2021/2021-11-26-ELIXIR_All_Hands.md,2021 ELIXIR-IT Workshop,meetings_workshops_2021
+/site/meetings_workshops_2021,pages/archive/meetings_workshops_2021/meetings_workshops_2021.md,Meetings and Workshop 2021,
+/site/2022-05-20-ELIXIR_IIB_Dissemination_Outreach,pages/archive/meetings_workshops_2022/2022-05-20-ELIXIR_IIB_Dissemination_Outreach.md,"Bioinformatics to learn biology: an educational tool, ELIXIR-IIB at DIDACTA Italia Fair",meetings_workshops_2022
+/site/2022-11-07-Biochackathon_Europe,pages/archive/meetings_workshops_2022/2022-11-07-Biochackathon_Europe.md,ELIXIR Biohackathon 2022,meetings_workshops_2022
+/site/meetings_workshops_2022,pages/archive/meetings_workshops_2022/meetings_workshops_2022.md,Meetings and Workshop 2022,
+/site/2023-03-07-ELIXIR_Europe_Training_Platform_event,pages/archive/meetings_workshops_2023/2023-03-07-ELIXIR_Europe_Training_Platform_event.md,ELIXIR Training Platform F2F Hybrid Meeting,meetings_workshops_2023
+/site/2023-03-09-ELIXIR_Europe_Training_Platform_hackathon,pages/archive/meetings_workshops_2023/2023-03-09-ELIXIR_Europe_Training_Platform_hackathon.md,Hacking to FAIRify your training materials,meetings_workshops_2023
+/site/2023-05-02-UCL_Rome_Meeting,pages/archive/meetings_workshops_2023/2023-05-02-UCL_Rome_Meeting.md,UCL-Rome Meeting,meetings_workshops_2023
+/site/2023-09-20-Third_MaSBiC_Symposium,pages/archive/meetings_workshops_2023/2023-09-20-Third_MaSBiC_Symposium.md,"Third MaSBiC Symposium, Advanced in Protein Science: Exploring Structure, Function, and Beyond",meetings_workshops_2023
+/site/2023-09-20-Young_Innovation_2023,pages/archive/meetings_workshops_2023/2023-09-20-Young_Innovation_2023.md,Survivor’s skills: How to survice in the jungle of research (III) - Developing a career in research: things you should carefully consider,meetings_workshops_2023
+/site/2023-09-21-Young_Innovation_2023,pages/archive/meetings_workshops_2023/2023-09-21-Young_Innovation_2023.md,Survivor’s skills: How to survice in the jungle of research (II) - Do I have the transferable skills to successfully develop my research career?,meetings_workshops_2023
+/site/2023-09-22-Young_Innovation_2023,pages/archive/meetings_workshops_2023/2023-09-22-Young_Innovation_2023.md,"Survivor’s skills: How to survice in the jungle of research (II) - Focus on communication, interpersonal and career development skills",meetings_workshops_2023
+/site/2023-11-27-All_Hands_2023,pages/archive/meetings_workshops_2023/2023-11-27-All_Hands_2023.md,ELIXIR Italy All Hands Meeting 2023,meetings_workshops_2023
+/site/2023-11-28-ProteomiX,pages/archive/meetings_workshops_2023/2023-11-28-ProteomiX.md,Workshop ProteomiX,meetings_workshops_2023
+/site/2023-11-28-Workshop_RD,pages/archive/meetings_workshops_2023/2023-11-28-Workshop_RD.md,ELIXIR-IT Rare Diseases Community Workshop,meetings_workshops_2023
+/site/2023-12-04-BBCC2023,pages/archive/meetings_workshops_2023/2023-12-04-BBCC2023.md,Tavola rotonda: L’insegnamento della Bioinformatica nelle università italiane,meetings_workshops_2023
+/site/meetings_workshops_2023,pages/archive/meetings_workshops_2023/meetings_workshops_2023.md,Meetings and Workshop 2023,
+/site/meetings_workshops_2024,pages/archive/meetings_workshops_2024/meetings_workshops_2024.md,Meetings and Workshop 2024,
+/site/2026-03-18_Young_Minds_at_Work,pages/archive/meetings_workshops_2026/2026-03-18_Young_Minds_at_Work.md,Young Minds at Work: Blending Human Genetics and Bioinformatics,meetings_workshops_2026
+/site/2026-05-05_HUPO_PSI_Spring_Meeting_2026,pages/archive/meetings_workshops_2026/2026-05-05_HUPO_PSI_Spring_Meeting_2026.md,HUPO-PSI Spring Meeting 2026,meetings_workshops_2026
+/site/2026-09-02_CIBB2026,pages/archive/meetings_workshops_2026/2026-09-02_CIBB2026.md,21st International Conference on Computational Intelligence methods for Bioinformatics and Biostatistics,meetings_workshops_2026
+/site/meetings_workshops_2026,pages/archive/meetings_workshops_2026/meetings_workshops_2026.md,Meetings and Workshop 2026,
+/site/2017-04-10-protein-interactions-padova,pages/archive/training_courses_2017/2017-04-10-protein-interactions-padova.md,Workshop on Computational approaches to the study of protein interactions and rational drug design,training_courses_2017
+/site/2017-05-18-population-genomics-napoli,pages/archive/training_courses_2017/2017-05-18-population-genomics-napoli.md,EMBO Practical Course on Population Genomics: background and tools,training_courses_2017
+/site/2017-06-19-metagenomics-workshop-and-school-bari,pages/archive/training_courses_2017/2017-06-19-metagenomics-workshop-and-school-bari.md,Workshop + Summer School in Advanced Computational Metagenomics,training_courses_2017
+/site/2017-07-03-Galaxy-Cagliari,pages/archive/training_courses_2017/2017-07-03-Galaxy-Cagliari.md,Training Course on Galaxy for Bioinformatics tool developers,training_courses_2017
+/site/2017-07-18-RNA-seq-Milano,pages/archive/training_courses_2017/2017-07-18-RNA-seq-Milano.md,Training Course on RNA-Seq data analysis,training_courses_2017
+/site/2017-09-04-MachineLearning-Trento,pages/archive/training_courses_2017/2017-09-04-MachineLearning-Trento.md,Training course on Machine Learning for Biologists,training_courses_2017
+/site/2017-09-11-Python-Roma,pages/archive/training_courses_2017/2017-09-11-Python-Roma.md,Training course on Python for Life Scientists,training_courses_2017
+/site/2017-09-27-RNA-seq-Salerno,pages/archive/training_courses_2017/2017-09-27-RNA-seq-Salerno.md,Training Course on Best practices for RNA-Seq data analysis,training_courses_2017
+/site/2017-09-27-train-the-trainer-salerno,pages/archive/training_courses_2017/2017-09-27-train-the-trainer-salerno.md,ELIXIR-EXCELERATE Train the Trainer,training_courses_2017
+/site/2017-10-18-Nettab-Palermo,pages/archive/training_courses_2017/2017-10-18-Nettab-Palermo.md,"Elixir-IIB/NETTAB Tutorial on Biological Networks: data analysis, visualization and medical application",training_courses_2017
+/site/2017-12-05-Curation_workshop-Roma,pages/archive/training_courses_2017/2017-12-05-Curation_workshop-Roma.md,Curation workshop on molecular and causal interactions,training_courses_2017
+/site/training_courses_2017,pages/archive/training_courses_2017/training_courses_2017.md,Training Courses 2017,
+/site/2018-01-16-Linux-Shell-Roma,pages/archive/training_courses_2018/2018-01-16-Linux-Shell-Roma.md,Linux shell scripting for high-throughput biological data processing on supercomputers,training_courses_2018
+/site/2018-01-30-train-the-trainer-lausanne,pages/archive/training_courses_2018/2018-01-30-train-the-trainer-lausanne.md,ELIXIR-EXCELERATE Train the Trainer,training_courses_2018
+/site/2018-02-22-SWC-Milano-Bicocca,pages/archive/training_courses_2018/2018-02-22-SWC-Milano-Bicocca.md,Software Carpentry Workshop,training_courses_2018
+/site/2018-03-26-train-the-trainer-paris,pages/archive/training_courses_2018/2018-03-26-train-the-trainer-paris.md,ELIXIR-EXCELERATE Train the Trainer,training_courses_2018
+/site/2018-04-21-PopGen-Napoli,pages/archive/training_courses_2018/2018-04-21-PopGen-Napoli.md,Population Genomics: background and tools,training_courses_2018
+/site/2018-06-25-BITS_Docker_Torino,pages/archive/training_courses_2018/2018-06-25-BITS_Docker_Torino.md,BITS2018/ELIXIR-IIB Workshop on Docker and Reproducibility,training_courses_2018
+/site/2018-09-26-Docker_Milano_Bicocca,pages/archive/training_courses_2018/2018-09-26-Docker_Milano_Bicocca.md,Docker Advanced Course,training_courses_2018
+/site/2018-09-27-train-the-trainer-rome,pages/archive/training_courses_2018/2018-09-27-train-the-trainer-rome.md,ELIXIR-EXCELERATE Train the Trainer,training_courses_2018
+/site/2018-10-09-train-the-trainer-stockholm,pages/archive/training_courses_2018/2018-10-09-train-the-trainer-stockholm.md,ELIXIR-EXCELERATE Train the Trainer,training_courses_2018
+/site/2018-10-22-Nettab-genova,pages/archive/training_courses_2018/2018-10-22-Nettab-genova.md,NETTAB18/ELIXIR-IIB Building a FAIR Bioinformatics environment,training_courses_2018
+/site/training_courses_2018,pages/archive/training_courses_2018/training_courses_2018.md,Training Courses 2018,
+/site/2019-02-11-SWC-Naples,pages/archive/training_courses_2019/2019-02-11-SWC-Naples.md,Software Carpentry Workshop,training_courses_2019
+/site/2019-02-14-DC-Milano-Bicocca,pages/archive/training_courses_2019/2019-02-14-DC-Milano-Bicocca.md,Data Carpentry Workshop,training_courses_2019
+/site/2019-03-30-population-genomics-procida,pages/archive/training_courses_2019/2019-03-30-population-genomics-procida.md,EMBO Practical Course on Population Genomics: background and tools,training_courses_2019
+/site/2019-05-07-SingleCell-Pozzuoli,pages/archive/training_courses_2019/2019-05-07-SingleCell-Pozzuoli.md,Single-Cell RNA Sequencing and Data Analysis,training_courses_2019
+/site/2019-05-30-train-the-trainer-padua,pages/archive/training_courses_2019/2019-05-30-train-the-trainer-padua.md,ELIXIR-EXCELERATE Train the Trainer,training_courses_2019
+/site/2019-06-13-Docker-and-Reproducibility_Turin,pages/archive/training_courses_2019/2019-06-13-Docker-and-Reproducibility_Turin.md,Docker and Reproducibility,training_courses_2019
+/site/2019-07-01-Genome-Assembly_Milano-Bicocca,pages/archive/training_courses_2019/2019-07-01-Genome-Assembly_Milano-Bicocca.md,Genome Assembly and Annotation,training_courses_2019
+/site/2019-07-05-SWC-Napoli,pages/archive/training_courses_2019/2019-07-05-SWC-Napoli.md,Software Carpentry Workshop,training_courses_2019
+/site/training_courses_2019,pages/archive/training_courses_2019/training_courses_2019.md,Training Courses 2019,
+/site/2020-01-27-winter-school-idp-brixen,pages/archive/training_courses_2020/2020-01-27-winter-school-idp-brixen.md,Disorder in Disorders: Pathogenic mechanisms of Intrinsically Disordered Proteins,training_courses_2020
+/site/2020-07-14-SWC_RforReproducibleScientificAnalysis-online,pages/archive/training_courses_2020/2020-07-14-SWC_RforReproducibleScientificAnalysis-online.md,Software Carpentry Workshop - R for Reproducible Scientific Analysis,training_courses_2020
+/site/2020-12-01-train-the-trainer-italy-online,pages/archive/training_courses_2020/2020-12-01-train-the-trainer-italy-online.md,ELIXIR Train the Trainer,training_courses_2020
+/site/training_courses_2020,pages/archive/training_courses_2020/training_courses_2020.md,Training Courses 2020,
+/site/2021-02-09-ELIXIR_IIB_Winter_School,pages/archive/training_courses_2021/2021-02-09-ELIXIR_IIB_Winter_School.md,Bioinformatics for Discovery in Structural and Functional Biology,training_courses_2021
+/site/2021-02-09-Train_the_Trainer,pages/archive/training_courses_2021/2021-02-09-Train_the_Trainer.md,Train the Trainer,training_courses_2021
+/site/2021-03-19-EMBO_2021,pages/archive/training_courses_2021/2021-03-19-EMBO_2021.md,"EMBO Practical Course on Population Genomics: Background, tools, and programming",training_courses_2021
+/site/2021-03-19-The_Carpentries,pages/archive/training_courses_2021/2021-03-19-The_Carpentries.md,"The Carpentries: Laboratorio Software Carpentry (Shell Unix, Git, Python)",training_courses_2021
+/site/2021-03-29-Train_the_Trainer,pages/archive/training_courses_2021/2021-03-29-Train_the_Trainer.md,Train the Trainer,training_courses_2021
+/site/2021-09-09-SWC_Italia_ShellGitPython-online,pages/archive/training_courses_2021/2021-09-09-SWC_Italia_ShellGitPython-online.md,"Laboratorio Software Carpentry (Carpentries Italia)- Shell, Git, Python",training_courses_2021
+/site/2021-09-27-European_Joint_Programme_Rare_Diseases,pages/archive/training_courses_2021/2021-09-27-European_Joint_Programme_Rare_Diseases.md,International Summer School on Rare Disease Registries and FAIRification of Data,training_courses_2021
+/site/training_courses_2021,pages/archive/training_courses_2021/training_courses_2021.md,Training Courses 2021,
+/site/2022-01-27-SWC_Italia_ShellGitPython-online,pages/archive/training_courses_2022/2022-01-27-SWC_Italia_ShellGitPython-online.md,"Laboratorio Software Carpentry (Carpentries Italia)- Shell, Git, Python",training_courses_2022
+/site/2022-02-09-25-ELIXIR_IIB_Winter_School,pages/archive/training_courses_2022/2022-02-09-25-ELIXIR_IIB_Winter_School.md,Structural Bioinformatics in the era of AlphaFold2,training_courses_2022
+/site/2022-02-15-ELIXIR_IIB_Higher-level_training_course,pages/archive/training_courses_2022/2022-02-15-ELIXIR_IIB_Higher-level_training_course.md,Advanced Training Course in Bioinformatics,training_courses_2022
+/site/2022-03-02-FAIR_Data_Stewardship-online,pages/archive/training_courses_2022/2022-03-02-FAIR_Data_Stewardship-online.md,Practical course on FAIR Data Stewardship in Life Science,training_courses_2022
+/site/2022-03-22-population-genomics-online,pages/archive/training_courses_2022/2022-03-22-population-genomics-online.md,EMBO Practical Course on Population Genomics: Background and tools,training_courses_2022
+/site/2022-04-28-metabolomics-and-integrative-omics-Bari,pages/archive/training_courses_2022/2022-04-28-metabolomics-and-integrative-omics-Bari.md,,
+/site/2022-09-27-R for Reproducible Scientific Analysis,pages/archive/training_courses_2022/2022-09-27-R for Reproducible Scientific Analysis.md,R for Reproducible Scientific Analysis,training_courses_2022
+/site/2022-09-28-scRNA-seq-Workshop,pages/archive/training_courses_2022/2022-09-28-scRNA-seq-Workshop.md,scRNA-seq Workshop. An introduction to single cell RNA-seq data analysis.,training_courses_2022
+/site/2022-11-22-School_Python_genomics_Basic_module,pages/archive/training_courses_2022/2022-11-22-School_Python_genomics_Basic_module.md,School of Python for genomics. Basic module: Introduction to Python programming,training_courses_2022
+/site/training_courses_2022,pages/archive/training_courses_2022/training_courses_2022.md,Training Courses 2022,
+/site/2023-02-14-24_Bologna_winter_school,pages/archive/training_courses_2023/2023-02-14-24_Bologna_winter_school.md,24th Bologna Winter School,training_courses_2023
+/site/2023-02-15-ELIXIR_IIB_Higher-level_training_course,pages/archive/training_courses_2023/2023-02-15-ELIXIR_IIB_Higher-level_training_course.md,Advanced Training Course in Bioinformatics,training_courses_2023
+/site/2023-03-13-EMBO_2023,pages/archive/training_courses_2023/2023-03-13-EMBO_2023.md,EMBO Practical Course on Population Genomics: Background and tools,training_courses_2023
+/site/2023-04-26-Computational_Methods_for_Epitrascriptomics_Bari,pages/archive/training_courses_2023/2023-04-26-Computational_Methods_for_Epitrascriptomics_Bari.md,Training Course in Computational Methods for Epitranscriptomics.,training_courses_2023
+/site/2023-05-05-Gene_Ontology_TorVergata,pages/archive/training_courses_2023/2023-05-05-Gene_Ontology_TorVergata.md,Gene Ontology,training_courses_2023
+/site/2023-08-21-Bioinfo_medils,pages/archive/training_courses_2023/2023-08-21-Bioinfo_medils.md,MedILS School in Bioinformatics,training_courses_2023
+/site/2023-09-25-International_Summer_School_on_Rare_Disease_Registries_and_FAIRification_of_data,pages/archive/training_courses_2023/2023-09-25-International_Summer_School_on_Rare_Disease_Registries_and_FAIRification_of_data.md,International Summer School on Rare Disease Registries and FAIRification of data,training_courses_2023
+/site/2023-09-26-Single_cell_RNA_seq_data_analysis,pages/archive/training_courses_2023/2023-09-26-Single_cell_RNA_seq_data_analysis.md,scRNA-seq hands-on course: single cell RNA-seq data analysis.,training_courses_2023
+/site/training_courses_2023,pages/archive/training_courses_2023/training_courses_2023.md,Training Courses 2023,
+/site/2024-01-30-Python_School_Intermediate_Module,pages/archive/training_courses_2024/2024-01-30-Python_School_Intermediate_Module.md,School of Python for genomics Massimiliano Orsini. Intermediate module: Analysing your genomic data with Python,training_courses_2024
+/site/2024-02-07-ELIXIR_IIB_Higher-level_training_course,pages/archive/training_courses_2024/2024-02-07-ELIXIR_IIB_Higher-level_training_course.md,ELIXIR IIB Higher-level training course,training_courses_2024
+/site/2024-02-08-25_Bologna_winter_school,pages/archive/training_courses_2024/2024-02-08-25_Bologna_winter_school.md,25th Bologna Winter School,training_courses_2024
+/site/2024-04-22-DisProt_and_MobiDB,pages/archive/training_courses_2024/2024-04-22-DisProt_and_MobiDB.md,DisProt and MobiDB: Exploring Intrinsically Disordered Proteins and functional information,training_courses_2024
+/site/2024-05-30-Metabolomics_Course,pages/archive/training_courses_2024/2024-05-30-Metabolomics_Course.md,Metabolomics Approaches for ‘One Health’,training_courses_2024
+/site/2024-06-10-EMBO_2024,pages/archive/training_courses_2024/2024-06-10-EMBO_2024.md,EMBO Practical Course on Population Genomics: Background and tools,training_courses_2024
+/site/2024-06-19-Pangenomics,pages/archive/training_courses_2024/2024-06-19-Pangenomics.md,Computational Pangenomics,training_courses_2024
+/site/2024-07-0-Train-the-Trainer Marseille,pages/archive/training_courses_2024/2024-07-0-Train-the-Trainer Marseille.md,Train-the-Trainer Marseille,training_courses_2024
+/site/2024-07-22-Introduzione_alla_statistica_con_R,pages/archive/training_courses_2024/2024-07-22-Introduzione_alla_statistica_con_R.md,Statistics and data manipulation with R (Group 1),training_courses_2024
+/site/2024-09-09-Introduzione_alla_statistica_con_R,pages/archive/training_courses_2024/2024-09-09-Introduzione_alla_statistica_con_R.md,Statistics and data manipulation with R (Group 2),training_courses_2024
+/site/2024-09-11-Computational_Methods_Epitranscriptomics,pages/archive/training_courses_2024/2024-09-11-Computational_Methods_Epitranscriptomics.md,Computational Methods for Epitranscriptomics,training_courses_2024
+/site/2024-10-23-AI_and_diagnostic_imaging,pages/archive/training_courses_2024/2024-10-23-AI_and_diagnostic_imaging.md,AI and Diagnostic Imaging,training_courses_2024
+/site/2024-11-26-Biocontainer,pages/archive/training_courses_2024/2024-11-26-Biocontainer.md,"Software Environments, Containers, and Notebooks (for Bioinformatics and Computational Biology)",training_courses_2024
+/site/2024-12-10-Protein_modelling_and_PPI,pages/archive/training_courses_2024/2024-12-10-Protein_modelling_and_PPI.md,Biological networks: topological analysis and visualization using Cytoscape software,training_courses_2024
+/site/training_courses_2024,pages/archive/training_courses_2024/training_courses_2024.md,Training Courses 2024,
+/site/2025-02-10-scRNA_seq_Workshop,pages/archive/training_courses_2025/2025-02-10-scRNA_seq_Workshop.md,scRNA-seq Workshop. An introduction to single cell RNA-seq data analysis,training_courses_2025
+/site/2025-02-19_Bologna_winter_school2025,pages/archive/training_courses_2025/2025-02-19_Bologna_winter_school2025.md,26th Bologna Winter School,training_courses_2025
+/site/2025-05-25-Metabolomics_Academy,pages/archive/training_courses_2025/2025-05-25-Metabolomics_Academy.md,Metabolomics Academy: Applications for One Health,training_courses_2025
+/site/2025-06-06-Introduction_Nextflow_BITS2025,pages/archive/training_courses_2025/2025-06-06-Introduction_Nextflow_BITS2025.md,Introduction to Nextflow for BITS2025,training_courses_2025
+/site/2025-06-23-EMBO_2025,pages/archive/training_courses_2025/2025-06-23-EMBO_2025.md,EMBO Practical Course on Population Genomics: Background and tools,training_courses_2025
+/site/2025-06-30-Profiling_microbial_communities,pages/archive/training_courses_2025/2025-06-30-Profiling_microbial_communities.md,Profiling of microbial communities using targeted and shotgun metagenomics,training_courses_2025
+/site/2025-09-17-Summer_School_on_Metabolic_Modeling,pages/archive/training_courses_2025/2025-09-17-Summer_School_on_Metabolic_Modeling.md,"Summer School on Metabolic Modeling - From Constraints, to Kinetics and Machine Learning",training_courses_2025
+/site/2025-10-16-AI_and_diagnostic_imaging,pages/archive/training_courses_2025/2025-10-16-AI_and_diagnostic_imaging.md,Il Ruolo dell'Intelligenza Artificiale nell'Imaging Diagnostico,training_courses_2025
+/site/2025-11-25-scRNA_seq_Workshop_Rome,pages/archive/training_courses_2025/2025-11-25-scRNA_seq_Workshop_Rome.md,scRNA-seq Workshop. An introduction to single cell RNA-seq data analysis,training_courses_2025
+/site/2025-12-03-ELIXIR_GOBLET_Train_the_Trainer,pages/archive/training_courses_2025/2025-12-03-ELIXIR_GOBLET_Train_the_Trainer.md,ELIXIR-GOBLET Train-the-Trainer,training_courses_2025
+/site/training_courses_2025,pages/archive/training_courses_2025/training_courses_2025.md,Training Courses 2025,
+/site/2026-02-12_Bologna_winter_school2026,pages/archive/training_courses_2026/2026-02-12_Bologna_winter_school2026.md,27th Bologna Winter School,training_courses_2026
+/site/2026-04-20-Python_School_Advanced_Module,pages/archive/training_courses_2026/2026-04-20-Python_School_Advanced_Module.md,School of Python for genomics Massimiliano Orsini. Advanced Module: Applying Machine Learning to Genomics Data,training_courses_2026
+/site/2026-05-20-Protein_modelling_and_PPI,pages/archive/training_courses_2026/2026-05-20-Protein_modelling_and_PPI.md,Biological networks: topological analysis and visualization using Cytoscape software,training_courses_2026
+/site/2026-06-15-EMBO_2026,pages/archive/training_courses_2026/2026-06-15-EMBO_2026.md,EMBO Practical Course on Population Genomics: Background and tools,training_courses_2026
+/site/2026-06-29-Profiling_microbial_communities,pages/archive/training_courses_2026/2026-06-29-Profiling_microbial_communities.md,Profiling of microbial communities using targeted and shotgun metagenomics,training_courses_2026
+/site/2026-09-01-Health_AI_Labs,pages/archive/training_courses_2026/2026-09-01-Health_AI_Labs.md,Health AI Labs,training_courses_2026
+/site/2026-09-01-Tutorial_Reverse_Engineering_Gene_Regulatory_Networks,pages/archive/training_courses_2026/2026-09-01-Tutorial_Reverse_Engineering_Gene_Regulatory_Networks.md,Tutorial on Reverse Engineering of Gene Regulatory Networks,training_courses_2026
+/site/2026-09-01-Tutorial_Single_Cell_Data_Analysis,pages/archive/training_courses_2026/2026-09-01-Tutorial_Single_Cell_Data_Analysis.md,Tutorial on Single-Cell Data Analysis,training_courses_2026
+/site/training_courses_2026,pages/archive/training_courses_2026/training_courses_2026.md,Training Courses 2026,
+/site/collaborators,pages/collaborators/collaborators.md,Collaborators,
+/site/collaborators,pages/collaborators.md,Collaborators,
+/site/contacts,pages/contacts/contacts.md,Contact us,
+/site/collaborators,pages/contributors/collaborators.md,Collaborators,
+/site/contributors,pages/contributors.md,Contributors,
+/site/events,pages/events/events.md,Events,
+/site/events,pages/events.md,Events,
+/site/meetings_workshops,pages/meetings_workshops/meetings_workshops.md,Meetings and Workshops,
+/site/people,pages/people/people.md,People,
+/site/trainers,pages/trainers.md,Trainers,
+/site/2027-02-04-FEBS_2027,pages/training_courses/2027-02-04-FEBS_2027.md,"AI-Assisted Backward Design: Innovative, Student-Centered Teaching for Biochemistry Educators",training_courses
+/site/2027-06-05-EMBO_2027,pages/training_courses/2027-06-05-EMBO_2027.md,EMBO Practical Course on Population Genomics: Background and tools,training_courses
+/site/training_courses,pages/training_courses/training_courses.md,Training Courses,

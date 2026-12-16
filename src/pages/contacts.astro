@@ -1,0 +1,244 @@
+---
+import { SITE } from '../data/site';
+import { IS_STAGING, withBase } from '../lib/env';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+---
+
+<BaseLayout
+  title="Contact us"
+  description="Get in touch with the ELIXIR-IT Training Platform team."
+  canonicalPath="/contacts"
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href={withBase('/')}>Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">Contact us</li>
+        </ol>
+      </nav>
+      <h1>Contact us</h1>
+      <p class="page-lead">
+        Want to get involved in the ELIXIR-IT Training Programme, propose a workshop, or request information? Reach out using our contact form or email.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+      <aside class="card contact-info">
+        <h2>Direct channels</h2>
+        <div class="contact-item">
+          <div class="contact-icon"><Icon name="mail" size={20} /></div>
+          <div>
+            <div class="contact-label">Email</div>
+            <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><Icon name="users" size={20} /></div>
+          <div>
+            <div class="contact-label">Training Team</div>
+            <a href={withBase('/people')}>View team contacts</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><Icon name="shield" size={20} /></div>
+          <div>
+            <div class="contact-label">Privacy</div>
+            <a href={withBase('/privacy-policy')}>Read our Privacy Policy</a>
+          </div>
+        </div>
+        <p class="contact-note">
+          Prefer not to use Google Forms? You can always send an email directly to
+          <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.
+        </p>
+      </aside>
+
+      <div class="card contact-form-card">
+        {IS_STAGING ? (
+          <div class="staging-form-notice" role="status">
+            <div class="empty-state-icon"><Icon name="info" size={24} /></div>
+            <h2>Contact form disabled on staging</h2>
+            <p>
+              To prevent accidental test submissions to the official ELIXIR-IT inbox, the Google Form is disabled on this preview environment.
+            </p>
+            <a href={`${SITE.productionUrl}contacts`} class="btn btn-primary" rel="noopener noreferrer">
+              Open live contact page
+              <Icon name="external" size={16} />
+            </a>
+          </div>
+        ) : (
+          <>
+            <div id="gform-gate" class="gform-gate">
+              <h2>Send us a message</h2>
+              <p>
+                Our contact form is hosted via <strong>Google Forms</strong> so your submission receives reliable confirmation and spam protection. No data is shared with Google until you choose to load or open the form. See our{' '}
+                <a href={withBase('/privacy-policy')}>Privacy Policy</a> for details.
+              </p>
+              <div class="gform-actions">
+                <button type="button" class="btn btn-primary" id="load-gform-btn">
+                  Load contact form here
+                </button>
+                <a
+                  href={SITE.googleFormDirectUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline"
+                >
+                  Open in Google Forms
+                  <Icon name="external" size={16} />
+                </a>
+              </div>
+            </div>
+            <div id="gform-container" class="gform-container" hidden>
+              <div class="gform-toolbar">
+                <span>Google Forms &middot; ELIXIR-IT Training</span>
+                <a href={SITE.googleFormDirectUrl} target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  Open in new tab
+                  <Icon name="external" size={14} />
+                </a>
+              </div>
+              <iframe
+                id="gform-iframe"
+                title="ELIXIR-IT Training Platform contact form"
+                width="100%"
+                height="820"
+                loading="lazy"
+              >Loading contact form…</iframe>
+            </div>
+          </>
+        )}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  @media (max-width: 860px) {
+    .contact-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .contact-info {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+  }
+
+  .contact-info h2 {
+    margin: 0;
+    font-size: 1.15rem;
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+  }
+
+  .contact-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .contact-label {
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .contact-note {
+    margin: 0.25rem 0 0;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+    font-size: 0.86rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .contact-form-card {
+    padding: clamp(1.5rem, 1.2rem + 1.5vw, 2.25rem);
+    min-width: 0;
+  }
+
+  .gform-gate p,
+  .staging-form-notice p {
+    color: var(--md-sys-color-on-surface-variant);
+    max-width: 60ch;
+  }
+
+  .staging-form-notice {
+    text-align: center;
+    padding-block: 1.5rem;
+  }
+
+  .staging-form-notice p {
+    margin-inline: auto;
+    margin-bottom: 1.25rem;
+  }
+
+  .gform-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+  }
+
+  .gform-container[hidden] {
+    display: none;
+  }
+
+  .gform-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.85rem;
+    font-size: 0.85rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  #gform-iframe {
+    border-radius: var(--radius-md);
+    background: #ffffff;
+    border: 1px solid var(--md-sys-color-outline-variant);
+  }
+</style>
+
+{!IS_STAGING && (
+  <script is:inline define:vars={{ embedUrl: SITE.googleFormEmbedUrl }}>
+    (function () {
+      var btn = document.getElementById('load-gform-btn');
+      var gate = document.getElementById('gform-gate');
+      var box = document.getElementById('gform-container');
+      var iframe = document.getElementById('gform-iframe');
+      if (!btn || !gate || !box || !iframe) return;
+      btn.addEventListener('click', function () {
+        iframe.src = embedUrl;
+        gate.hidden = true;
+        box.hidden = false;
+      });
+    })();
+  </script>
+)}

@@ -1,1 +1,55 @@
+# ELIXIR-IT Training Platform
+
+Official website of the Italian Node of ELIXIR Training Platform: **https://elixir-iib-training.github.io/site/**
+
+Built with [Astro](https://astro.build/) (static HTML/CSS, zero tracking cookies, Light & Dark mode, built-in Pagefind search) and hosted on **GitHub Pages**.
+
 ---
+
+## How to add a new course or meeting (no coding required!)
+
+You can add a new event directly from your browser on GitHub:
+
+1. **Using a template file on GitHub:**
+   - Open `templates/course.md` (or `templates/meeting.md`) and copy its contents.
+   - Navigate to `src/content/courses/2027/` (or `src/content/meetings/2027/`).
+   - Click **Add file → Create new file**, name it `YYYY-MM-DD-Short_Title.md`, paste the template, and fill in the fields.
+   - Commit to a **new branch** and open a **Pull Request**.
+   - Wait for the green check from GitHub Actions, then click **Merge pull request**. The site updates automatically in ~45 seconds!
+2. **Or open a guided GitHub Issue:**
+   - Go to **Issues → New issue** and choose **Add a new Training Course** (or **Add a new Meeting / Workshop**) to share structured details with the webmaster/AI.
+
+> **Tip:** You do **not** need to update a separate `events.yml`, close finished courses manually, or update `Last updated` dates. The homepage, status badges (`Open`, `Ongoing`, `Completed`), and `Last updated` date update automatically (including a nightly refresh at `02:15 UTC`).
+
+---
+
+## Updating team members or enabling future sections
+
+* **Training Team (`/people`):** edit `src/data/team.json` and place portraits in `public/people/`.
+* **Hidden / future sections (`/trainers`, `/collaborators`, `/news`):** kept hidden from navigation, search, and Google until ready. Add entries to `src/data/collaborators.json` or `src/data/news.json` and flip the matching flag in `src/data/site.ts`.
+* **Internal events table:** always available directly at `/site/events` (with filters and CSV export), kept out of navigation, site search, and search engines.
+
+---
+
+## Local development (requires Node.js 20+)
+
+```bash
+npm install
+npm run dev       # http://localhost:4321/site/
+npm run check     # TypeScript & Astro validation
+npm run build     # Build static site + Pagefind search index
+npm run verify    # Check URL parity, internal links, and robots.txt
+```
+
+### Safe staging workflow (fork)
+Always develop and preview changes in a fork (e.g. `gm12490/site` → `https://gm12490.github.io/site/`). When GitHub Actions builds any repository other than `ELIXIR-IIB-training/site` (branch `main`), it automatically enables **staging mode**:
+- `robots.txt` blocks crawlers (`Disallow: /`);
+- every page includes `<meta name="robots" content="noindex, nofollow, noarchive">`;
+- Bioschemas JSON-LD is **not** emitted (zero risk of duplicate harvesting on ELIXIR TeSS);
+- the Google Forms contact embed is disabled;
+- an orange **PREVIEW / STAGING** banner appears at the top.
+
+---
+
+## License
+Content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except where otherwise noted.

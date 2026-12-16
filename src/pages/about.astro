@@ -1,0 +1,190 @@
+---
+import { withBase } from '../lib/env';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+
+const pillars = [
+  {
+    icon: 'graduation-cap' as const,
+    title: 'Specialised training',
+    text: 'Focused sessions in genomics, transcriptomics, proteomics, structural biology, metabolomics, systems biology, and more — covering both foundational concepts and advanced techniques.',
+  },
+  {
+    icon: 'laptop' as const,
+    title: 'Online resources',
+    text: 'Tutorials, webinars, lectures, and documentation accessible remotely, supporting flexible and self-paced learning across the life-science community.',
+  },
+  {
+    icon: 'book' as const,
+    title: 'Data analysis training',
+    text: 'Practical instruction helping researchers analyse and interpret biological data using established bioinformatics tools, software, and reproducible pipelines.',
+  },
+  {
+    icon: 'wrench' as const,
+    title: 'Hands-on practice',
+    text: 'Interactive exercises where participants work directly with real or curated datasets to build transferable, day-to-day computational skills.',
+  },
+  {
+    icon: 'sparkles' as const,
+    title: 'Tailored training programmes',
+    text: 'Customised courses and workshops designed for specific research groups, PhD schools, institutions, or collaborative projects based on their goals.',
+  },
+  {
+    icon: 'server' as const,
+    title: 'Training infrastructure',
+    text: 'Dedicated access to computing resources and pre-configured software environments so every participant can follow hands-on exercises smoothly.',
+  },
+];
+---
+
+<BaseLayout
+  title="About"
+  description="About the ELIXIR Italy Training Platform — mission, offerings, and bioinformatics training infrastructure."
+  canonicalPath="/about"
+>
+  <section class="page-hero">
+    <div class="container about-hero">
+      <div>
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href={withBase('/')}>Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page">About</li>
+          </ol>
+        </nav>
+        <h1>About ELIXIR-IT Training</h1>
+        <p class="page-lead">
+          ELIXIR Italy provides training in bioinformatics and computational biology to help researchers effectively use tools, databases, and research infrastructure.
+        </p>
+      </div>
+      <div class="about-logo-card">
+        <img
+          src={withBase('/brand/elixir_node_italy.svg')}
+          alt="ELIXIR Italy logo"
+          width="170"
+          height="100"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="about-intro">
+        <p>
+          The <strong>ELIXIR Italy Training Platform</strong> offers workshops, training courses, and seminars at the intersection of biology, computer science, statistics, and data management. Our activities are designed to give researchers hands-on experience and practical skills to analyse biological data, while creating opportunities to network, collaborate, and exchange knowledge across the community.
+        </p>
+      </div>
+
+      <h2 style="margin-bottom: 1.25rem;">What we offer</h2>
+      <div class="grid-3">
+        {pillars.map((item) => (
+          <article class="card pillar-card">
+            <div class="pillar-icon">
+              <Icon name={item.icon} size={22} />
+            </div>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </article>
+        ))}
+      </div>
+
+      <div class="card about-cta">
+        <div>
+          <h2>Explore our activities</h2>
+          <p>Browse upcoming courses, past editions since 2017, or reach out to propose a collaboration.</p>
+        </div>
+        <div class="about-cta-actions">
+          <a href={withBase('/training_courses')} class="btn btn-primary">Training Courses</a>
+          <a href={withBase('/meetings_workshops')} class="btn btn-outline">Meetings &amp; Workshops</a>
+          <a href={withBase('/contacts')} class="btn btn-tonal">Contact us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .about-hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .about-logo-card {
+    padding: 1.1rem 1.5rem;
+    border-radius: var(--radius-lg);
+    background: #ffffff;
+    border: 1px solid var(--md-sys-color-outline-variant);
+    box-shadow: var(--md-sys-elevation-1);
+  }
+
+  .about-intro {
+    max-width: 78ch;
+    font-size: 1.06rem;
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+  }
+
+  .about-intro p {
+    margin: 0;
+  }
+
+  .pillar-card {
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .pillar-card h3 {
+    margin: 0;
+    font-size: 1.06rem;
+  }
+
+  .pillar-card p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .pillar-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-md);
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+  }
+
+  .about-cta {
+    margin-top: 2.75rem;
+    padding: 1.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    background: var(--md-sys-color-surface-container-low);
+  }
+
+  .about-cta h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.25rem;
+  }
+
+  .about-cta p {
+    margin: 0;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .about-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+  }
+</style>

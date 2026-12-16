@@ -1,6 +1,0 @@
-- name: ELIXIR Europe
-  image_url: /images/infrastructures/ELIXIR-logo.svg
-  pid:
-  expose: true
-  type: infrastructure
-  url: https://elixir-europe.org/

@@ -1,0 +1,59 @@
+---
+import { SITE } from '../data/site';
+import { withBase } from '../lib/env';
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Accessibility"
+  description="Accessibility statement for the ELIXIR-IT Training Platform."
+  canonicalPath="/accessibility"
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href={withBase('/')}>Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">Accessibility</li>
+        </ol>
+      </nav>
+      <h1>Accessibility Statement</h1>
+      <p class="page-lead">
+        Our commitment to keeping the ELIXIR-IT Training Platform usable and accessible for everyone.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="content-prose" style="max-width: 78ch;">
+        <p>
+          We aim to make the ELIXIR-IT Training Platform easy to use regardless of device, browser, or assistive technology. Specifically, the site is designed so you can:
+        </p>
+        <ul>
+          <li>switch between high-contrast Light and Dark themes;</li>
+          <li>zoom up to 300% without horizontal text clipping;</li>
+          <li>navigate all pages, menus, dialogs, and filters using only a keyboard;</li>
+          <li>skip directly to main content and read structured landmarks with a screen reader;</li>
+          <li>reduce animations automatically when <code>prefers-reduced-motion</code> is enabled.</li>
+        </ul>
+
+        <h2>Conformance target</h2>
+        <p>
+          We target conformance with the{' '}
+          <a href="https://www.w3.org/TR/WCAG21/" target="_blank" rel="noopener noreferrer">
+            Web Content Accessibility Guidelines (WCAG) 2.1 Level AA
+          </a>.
+        </p>
+
+        <h2>How to report problems</h2>
+        <p>
+          If you experience any accessibility barrier — especially in archived course pages from 2017–2022 containing legacy HTML tables or partner images — please let us know by opening an issue on our{' '}
+          <a href={SITE.issuesUrl} target="_blank" rel="noopener noreferrer">GitHub repository</a>{' '}
+          or emailing <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

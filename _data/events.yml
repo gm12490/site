@@ -1,8 +1,0 @@
-# If there are no upcoming events this panel is not shown in the homepage
-
-- name: "AI-Assisted Backward Design: Innovative, Student-Centered Teaching for Biochemistry Educators"
-  eventID: 2027001
-  startDate: 2027-02-04
-  endDate: 2027-02-05
-  description: "[More info here](https://sib-biochemistry.it/services/didattica-assistita-da-ai/)"
-  location: Rome, Italy

@@ -1,0 +1,32 @@
+---
+import { withBase } from '../lib/env';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+---
+
+<BaseLayout
+  title="Page Not Found"
+  description="The requested page could not be found."
+  noIndex={true}
+  pagefindIgnore={true}
+  includeWebSiteSchema={false}
+>
+  <section class="section">
+    <div class="container">
+      <div class="empty-state" style="max-width: 620px; margin-inline: auto;">
+        <div class="empty-state-icon"><Icon name="info" size={28} /></div>
+        <h1 style="font-size: var(--text-headline-md); margin-bottom: 0.5rem;">404 — Page not found</h1>
+        <p>
+          The page you are looking for does not exist or may have moved. Try searching the platform or browsing our training courses.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem;">
+          <a href={withBase('/')} class="btn btn-primary">Back to Home</a>
+          <button type="button" class="btn btn-outline" data-open-search>
+            <Icon name="search" size={16} />
+            Search site
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

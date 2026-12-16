@@ -1,0 +1,23 @@
+---
+import { SITE } from '../data/site';
+import { getAllCourses } from '../lib/events';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EventListing from '../components/EventListing.astro';
+
+export function getStaticPaths() {
+  return SITE.courseYears
+    .filter((y) => y !== SITE.currentYear)
+    .map((year) => ({ params: { year: String(year) }, props: { year } }));
+}
+
+const { year } = Astro.props;
+const courses = (await getAllCourses()).filter((e) => e.data.year === year);
+---
+
+<BaseLayout
+  title={`Training Courses ${year}`}
+  description={`Archive of ${year} bioinformatics training courses organised by ELIXIR-IT.`}
+  canonicalPath={`/training_courses_${year}`}
+>
+  <EventListing category="course" year={year} events={courses} />
+</BaseLayout>

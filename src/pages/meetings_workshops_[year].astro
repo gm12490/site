@@ -1,0 +1,23 @@
+---
+import { SITE } from '../data/site';
+import { getAllMeetings } from '../lib/events';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EventListing from '../components/EventListing.astro';
+
+export function getStaticPaths() {
+  return SITE.meetingYears
+    .filter((y) => y !== SITE.currentYear)
+    .map((year) => ({ params: { year: String(year) }, props: { year } }));
+}
+
+const { year } = Astro.props;
+const meetings = (await getAllMeetings()).filter((e) => e.data.year === year);
+---
+
+<BaseLayout
+  title={`Meetings & Workshops ${year}`}
+  description={`Archive of ${year} bioinformatics meetings and workshops organised by ELIXIR-IT.`}
+  canonicalPath={`/meetings_workshops_${year}`}
+>
+  <EventListing category="meeting" year={year} events={meetings} />
+</BaseLayout>

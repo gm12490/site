@@ -1,0 +1,57 @@
+---
+import collaborators from '../data/collaborators.json';
+import { SITE } from '../data/site';
+import { withBase } from '../lib/env';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+
+interface Collaborator {
+  name: string;
+  affiliation?: string;
+  role?: string;
+  email?: string;
+}
+
+const items = collaborators as Collaborator[];
+const isHidden = !SITE.features.showCollaborators || items.length === 0;
+---
+
+<BaseLayout
+  title="Collaborators"
+  description="Collaborators of the ELIXIR-IT Training Platform."
+  noIndex={isHidden}
+  pagefindIgnore={isHidden}
+  includeWebSiteSchema={!isHidden}
+>
+  <section class="page-hero">
+    <div class="container">
+      <h1>Collaborators</h1>
+      <p class="page-lead">Partner institutions and individual collaborators of ELIXIR-IT Training.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      {items.length === 0 ? (
+        <div class="empty-state">
+          <div class="empty-state-icon"><Icon name="users" size={26} /></div>
+          <h2>Section coming soon</h2>
+          <p>
+            This directory is ready for future updates. In the meantime, visit our Training Team page or contact us to collaborate.
+          </p>
+          <a href={withBase('/people')} class="btn btn-primary btn-sm">Meet the team</a>
+        </div>
+      ) : (
+        <div class="grid-4">
+          {items.map((c) => (
+            <article class="card" style="padding: 1.25rem; text-align: center;">
+              <h2 style="font-size: 1rem; margin: 0 0 0.25rem;">{c.name}</h2>
+              {c.role && <p style="font-size: 0.82rem; color: var(--md-sys-color-primary); margin: 0 0 0.2rem; font-weight: 600;">{c.role}</p>}
+              {c.affiliation && <p style="font-size: 0.82rem; color: var(--md-sys-color-on-surface-variant); margin: 0;">{c.affiliation}</p>}
+            </article>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,77 @@
+---
+import { SITE } from '../data/site';
+import { withBase } from '../lib/env';
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Privacy Policy"
+  description="Privacy and cookie information for the ELIXIR-IT Training Platform website."
+  canonicalPath="/privacy-policy"
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href={withBase('/')}>Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">Privacy Policy</li>
+        </ol>
+      </nav>
+      <h1>Privacy Policy</h1>
+      <p class="page-lead">
+        How the ELIXIR-IT Training Platform handles privacy, cookies, and contact requests.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="content-prose" style="max-width: 78ch;">
+        <h2>1. Data Controller</h2>
+        <p>
+          This website is the official training portal of <strong>ELIXIR-IT</strong> (the Italian Node of ELIXIR). For privacy enquiries or to exercise your rights under EU Regulation 2016/679 (GDPR), please contact the ELIXIR-IT Training Team at{' '}
+          <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.
+        </p>
+
+        <h2>2. Cookies and Tracking</h2>
+        <p>
+          This website does <strong>not</strong> use advertising, profiling, or third-party analytics cookies.
+        </p>
+        <ul>
+          <li>
+            <strong>Fonts and assets:</strong> all web fonts, stylesheets, icons, and search indexes are hosted directly on this website (no external Google Fonts or CDN tracking calls).
+          </li>
+          <li>
+            <strong>Theme preference:</strong> if you switch between Light and Dark mode, your preference is saved strictly in your browser&rsquo;s <code>localStorage</code> (<code>elixir-it-theme</code>) and is never transmitted to any server.
+          </li>
+        </ul>
+
+        <h2>3. Hosting (GitHub Pages)</h2>
+        <p>
+          This static website is hosted on <strong>GitHub Pages</strong> (GitHub, Inc. / GitHub B.V.). When you visit the site, GitHub may process standard technical access data (such as IP address and browser user agent) for security and service delivery in accordance with the{' '}
+          <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">
+            GitHub General Privacy Statement
+          </a>.
+        </p>
+
+        <h2>4. Contact Form (Google Forms)</h2>
+        <p>
+          The embedded contact form on the <a href={withBase('/contacts')}>Contact us</a> page is provided via <strong>Google Forms</strong> and is loaded <strong>only after you explicitly click</strong> &ldquo;Load contact form here&rdquo; or open it in a new tab. Information submitted through the form (name, institution, email, message) is processed solely to respond to your enquiry and is subject to Google&rsquo;s privacy policy. You may alternatively contact us directly via email at{' '}
+          <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.
+        </p>
+
+        <h2>5. External Course Websites</h2>
+        <p>
+          Pages for individual courses, workshops, and meetings may link to external registration or partner websites (such as EMBO, FEBS, or host universities). Each external website operates under its own privacy notice.
+        </p>
+
+        <h2>6. Your Rights</h2>
+        <p>
+          Under the GDPR, you have the right to request access to, rectification, or erasure of personal data you have submitted to us, as well as restriction of processing. Please write to{' '}
+          <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

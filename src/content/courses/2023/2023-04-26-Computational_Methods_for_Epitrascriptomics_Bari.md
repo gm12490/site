@@ -1,0 +1,98 @@
+---
+title: Training Course in Computational Methods for Epitranscriptomics.
+urlSlug: 2023-04-26-Computational_Methods_for_Epitrascriptomics_Bari
+category: course
+eventType: ELIXIR Training Course
+year: 2023
+summary: ''
+displayDate: 26-28 April 2023
+startDate: '2023-04-26'
+endDate: '2023-04-28'
+mode: onsite
+location:
+  display: Bari, Italy
+organizers: []
+organizersDisplay: F. De Leo , B. Fosso , T. Leonardi , F. Nicassio , E. Picardi , G. Pesole , A. Via
+instructors: []
+topics: []
+schemaType: Course
+bioschemas: false
+archived: true
+---
+
+<figure class="content-figure" style="max-width:180px"><img src="/site/images/2023/Logo_Computational_Methods_Bari.webp" alt="Epitranscriptomics2023" loading="lazy" decoding="async" /><figcaption>Training Course in Computational Methods for Epitranscriptomics.</figcaption></figure>
+
+
+
+
+
+## Important Dates 
+- Deadline for applications: **15 April, 2023**
+- Course date: **26-28 April, 2023** 
+
+### Venue
+Area della Ricerca del CNR di Bari<br>
+[Dove Siamo](https://www.ba.cnr.it/dovesiamo.html)<br>
+Via Amendola 122/o<br>
+70126 Bari, Italy
+
+### Fee
+The course is free of charge (coffee breaks and a lunch are offered).
+Travel, accommodation and additional meals are not included.
+
+## Registration 
+
+[Application Form](https://forms.gle/nvzi3caUSdzMGvoH9)
+
+A maximum of 15 candidates will be accepted for the course. Course selection will be done according to the needs for the course as emerging from the application form. Priority will be given to candidates from ELIXIR-IT member institutions (see the [list](https://elixir-italy.org/about/)) and ELIXIR nodes. 
+Acceptance will be notified soon after the application deadline. 
+<br>
+### Organisers
+- **Ernesto Picardi** (UNIBA, IT)
+- **Francesca De Leo** (CNR-IBIOM, IT)
+- **Francesco Nicassio** (IIT, IT)
+- **Tommaso Leonardi** (IIT, IT)
+- **Bruno Fosso** (UNIBA, IT)
+- **Graziano Pesole** (UNIBA, IT)
+- **Allegra Via** (Sapienza, IT)
+
+### Instructors
+- **Adriano Fonzino** (UNIBA, IT)
+- **Claudio Lo Giudice** (UNIBA, IT)
+- **Alessandro Silvestris** (UNIBA, IT)
+- **Francesco Nicassio** (IIT, IT)
+- **Ernesto Picardi** (UNIBA, IT)
+- **Tommaso Leonardi** (IIT, IT)
+- **Camilla Ugolini** (IIT, IT)
+- **Logan Mulroney** (IIT, IT)
+
+### Helpers
+- **Pietro D’Addabbo** (UNIBA, IT)
+- **Chiara Bruno** (CNR, IT)
+
+### Speakers
+- **Eva Novoa** (CRG, ES)
+- **Mattia Pelizzola** (IIT, IT)
+
+### Course Description
+Epitranscriptome refers to all chemical modifications affecting cellular RNAs. Although more than 170 different types have been identified up to now, their punctual detection is yet challenging. Profiling epitranscriptome modifications require ad hoc sequencing technologies as well as dedicated computational workflows. While Illumina RNAseq is the de facto sequencing methodology for unveiling RNA editing events (not transient modifications), Nanopore direct RNA Sequencing has recently become one of the most powerful techniques to profile the whole repertoire of RNA modifications. Its capacity to directly sequence full-length, native RNA molecules without the need for retrotranscription or amplification offers remarkable advantages compared to other technologies based on short-read sequencing. However, at the same time it poses various experimental and analytical challenges.
+This course will provide a foundation on the experimental planning, analytical strategies and computational approaches for applying Nanopore direct RNA Sequencing to profile RNA modifications. Through a combination of theoretical lectures and practical exercises, participants will learn the fundamental concepts and bioinformatics skills that will allow them to start using Nanopore sequencing data for epitranscriptome analysis. Additionally, the course will also cover theoretical aspects of RNA editing as well as practical sessions focused on its detection in human/mouse transcriptomes by Illumina RNAseq data. Participants will acquire specific skills in command-line tools (REDItools) to call, annotate (REDIportal) and filter RNA variants.
+You can find here the complete [program](https://drive.google.com/file/d/1rMYXnNN5ddKwOHNaFsy4Nn7w0q5rKcxH/view?usp=share_link). 
+
+## Prerequisites
+### Target audience and prerequisites
+Lectures are intended for early/mid-career stage researchers with a solid understanding of molecular biology and RNA sequencing, but no prior experience with Nanopore sequencing is required. In order to follow and independently carry out the practical exercises participants will need basic bioinformatics skills (e.g. quality check of reads and their alignment against the reference genome) and a certain degree of familiarity using command-line tools in a *Unix environment (e.g. Linux or MacOS).
+
+### Learning outcomes
+By the end of this course, the participants will be able to:
+
+- acquire theoretical knowledge about methods to profile RNA modifications
+- use bioinformatics tools to analyze Nanopore reads
+- use bioinformatics tools to pre-process RNAseq data
+- use command-line tools (REDItools) for calling, annotating (REDIportal), and filtering RNA variants
+
+### Laptop
+Participants are kindly requested to bring their own laptop. In case of need, organizers will provide participants with a computer.
+
+### Contact
+Should you have any question, do not hesitate to contact the course Local Organizers ([elixirit.tp.bari@gmail.com](mailto:elixirit.tp.bari@gmail.com))

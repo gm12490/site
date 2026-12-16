@@ -1,0 +1,526 @@
+---
+import { ECOSYSTEM_LINKS, SITE } from '../data/site';
+import { withBase } from '../lib/env';
+import { getAllCourses, getAllEvents, getAllMeetings, yearListHref } from '../lib/events';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EventCard from '../components/EventCard.astro';
+import Icon from '../components/Icon.astro';
+
+const [courses, meetings, allEvents] = await Promise.all([
+  getAllCourses(),
+  getAllMeetings(),
+  getAllEvents(),
+]);
+
+const upcomingEvents = allEvents
+  .filter((e) => e.status === 'open' || e.status === 'ongoing' || e.status === 'upcoming')
+  .sort((a, b) => a.data.startDate.localeCompare(b.data.startDate));
+
+const recentEvents = allEvents
+  .filter((e) => e.status === 'closed')
+  .slice(0, 3);
+
+const openCount = upcomingEvents.length;
+const totalEvents = allEvents.length;
+const totalCourses = courses.length;
+const totalMeetings = meetings.length;
+const yearsSpan = SITE.currentYear - 2017;
+---
+
+<BaseLayout canonicalPath="/" description={SITE.description}>
+  <Fragment slot="head">
+    <link rel="preload" as="image" href={withBase('/brand/banner.webp')} type="image/webp" fetchpriority="high" />
+  </Fragment>
+
+  <!-- 1. Hero -->
+  <section class="hero-wrap">
+    <div class="container">
+      <div class="hero">
+        <img
+          src={withBase('/brand/banner.webp')}
+          alt=""
+          class="hero-bg"
+          width="1600"
+          height="500"
+          fetchpriority="high"
+          decoding="async"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="hero-content">
+          <span class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            ELIXIR Italy &middot; National Bioinformatics Infrastructure
+          </span>
+          <h1 class="hero-title">{SITE.title}</h1>
+          <p class="hero-subtitle">
+            {SITE.tagline}. Hands-on courses, schools, and community workshops organised across Italy and online.
+          </p>
+          <div class="hero-actions">
+            <a href={withBase('/training_courses')} class="btn btn-accent">
+              Explore Training Courses
+              <Icon name="arrow-right" size={17} />
+            </a>
+            <a href={withBase('/meetings_workshops')} class="btn btn-ghost-light">
+              Meetings &amp; Workshops
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Impact KPI Strip -->
+  <section class="section-tight" aria-label="Platform highlights">
+    <div class="container">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-icon"><Icon name="calendar" size={22} /></div>
+          <div>
+            <div class="kpi-value">{openCount}</div>
+            <div class="kpi-label">Open &amp; upcoming in {SITE.currentYear}</div>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon"><Icon name="graduation-cap" size={22} /></div>
+          <div>
+            <div class="kpi-value">{totalCourses}</div>
+            <div class="kpi-label">Training courses delivered</div>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon"><Icon name="presentation" size={22} /></div>
+          <div>
+            <div class="kpi-value">{totalMeetings}</div>
+            <div class="kpi-label">Meetings &amp; workshops</div>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon"><Icon name="sparkles" size={22} /></div>
+          <div>
+            <div class="kpi-value">{yearsSpan}+ yrs</div>
+            <div class="kpi-label">{totalEvents} events since 2017</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Upcoming & Open Events -->
+  <section class="section" aria-labelledby="upcoming-heading">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">What&rsquo;s next</span>
+          <h2 id="upcoming-heading">Open &amp; Upcoming Training</h2>
+          <p class="section-subtitle">
+            Scheduled courses and workshops currently accepting applications or opening soon.
+          </p>
+        </div>
+        <a href={withBase('/training_courses')} class="btn btn-outline btn-sm">
+          All {SITE.currentYear} courses
+          <Icon name="arrow-right" size={15} />
+        </a>
+      </div>
+
+      {upcomingEvents.length > 0 ? (
+        <div class="grid-2">
+          {upcomingEvents.map((ev) => <EventCard event={ev} />)}
+        </div>
+      ) : (
+        <div class="empty-state">
+          <div class="empty-state-icon"><Icon name="calendar" size={24} /></div>
+          <h3>No open courses at the moment</h3>
+          <p>New training editions will be announced here shortly. Explore our recent archive or reach out to the team.</p>
+          <a href={withBase('/training_courses_2026')} class="btn btn-primary btn-sm">Browse 2026 archive</a>
+        </div>
+      )}
+    </div>
+  </section>
+
+  <!-- 4. Explore Sections -->
+  <section class="section section-tinted" aria-labelledby="explore-heading">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Browse the platform</span>
+          <h2 id="explore-heading">What we offer</h2>
+          <p class="section-subtitle">
+            Access current training opportunities, browse nine years of archives, or connect with the ELIXIR-IT Training Team.
+          </p>
+        </div>
+      </div>
+
+      <div class="offer-grid">
+        <div class="card offer-card offer-card-featured">
+          <div class="offer-icon"><Icon name="graduation-cap" size={26} /></div>
+          <h3><a href={withBase('/training_courses')} class="offer-link">Training Courses</a></h3>
+          <p>
+            Specialised hands-on courses covering genomics, transcriptomics, proteomics, structural biology, metabolomics, machine learning, and FAIR data stewardship.
+          </p>
+          <div class="offer-years" aria-label="Quick links to course years">
+            {SITE.courseYears.slice(0, 6).map((y) => (
+              <a href={withBase(yearListHref('course', y))} class="chip">{y}</a>
+            ))}
+            <a href={withBase('/training_courses')} class="chip">All years &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card offer-card offer-card-featured">
+          <div class="offer-icon offer-icon-warm"><Icon name="presentation" size={26} /></div>
+          <h3><a href={withBase('/meetings_workshops')} class="offer-link">Meetings &amp; Workshops</a></h3>
+          <p>
+            National symposia, BioHackathons, outreach events, and collaborative workshops connecting researchers and bioinformatics instructors across Europe.
+          </p>
+          <div class="offer-years" aria-label="Quick links to meeting years">
+            {SITE.meetingYears.map((y) => (
+              <a href={withBase(yearListHref('meeting', y))} class="chip">{y}</a>
+            ))}
+          </div>
+        </div>
+
+        <a href={withBase('/people')} class="card card-interactive offer-card offer-card-link">
+          <div class="offer-icon offer-icon-soft"><Icon name="users" size={22} /></div>
+          <div>
+            <h3>Training Team</h3>
+            <p>Meet the coordinators and specialists behind the ELIXIR-IT Training Platform.</p>
+          </div>
+          <Icon name="arrow-right" size={18} class="offer-arrow" />
+        </a>
+
+        <a href={withBase('/about')} class="card card-interactive offer-card offer-card-link">
+          <div class="offer-icon offer-icon-soft"><Icon name="book" size={22} /></div>
+          <div>
+            <h3>About ELIXIR-IT Training</h3>
+            <p>Learn about our mission, tailored programmes, and computing infrastructure for training.</p>
+          </div>
+          <Icon name="arrow-right" size={18} class="offer-arrow" />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Recent Completed Highlights -->
+  {recentEvents.length > 0 && (
+    <section class="section" aria-labelledby="recent-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Recent archive</span>
+            <h2 id="recent-heading">Latest Completed Editions</h2>
+          </div>
+          <a href={withBase('/training_courses_2026')} class="btn btn-outline btn-sm">
+            View 2026 archive
+            <Icon name="arrow-right" size={15} />
+          </a>
+        </div>
+        <div class="grid-3">
+          {recentEvents.map((ev) => <EventCard event={ev} compact />)}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- 6. Ecosystem & Resources -->
+  <section class="section-tight eco-section" aria-labelledby="eco-heading">
+    <div class="container">
+      <h2 id="eco-heading" class="eco-title">Part of the ELIXIR ecosystem</h2>
+      <div class="grid-4">
+        {ECOSYSTEM_LINKS.map((item) => (
+          <a
+            href={item.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card card-interactive eco-card"
+          >
+            <div class="eco-logo-box">
+              <img src={withBase(item.logo)} alt={`${item.name} logo`} loading="lazy" />
+            </div>
+            <div>
+              <div class="eco-name">
+                {item.name}
+                <Icon name="external" size={13} />
+              </div>
+              <div class="eco-desc">{item.description}</div>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero-wrap {
+    padding-top: clamp(1rem, 0.7rem + 1vw, 1.75rem);
+  }
+
+  .hero {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+    background: #002838;
+    color: #ffffff;
+    min-height: clamp(320px, 42vw, 440px);
+    display: flex;
+    align-items: center;
+    box-shadow: var(--md-sys-elevation-2);
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .hero-scrim {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 88% 20%, rgba(244, 125, 32, 0.28), transparent 46%),
+      linear-gradient(120deg, rgba(0, 26, 37, 0.92) 0%, rgba(0, 58, 80, 0.84) 55%, rgba(0, 84, 114, 0.68) 100%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: clamp(2rem, 1.4rem + 3vw, 4rem);
+    max-width: 760px;
+  }
+
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.32rem 0.85rem;
+    border-radius: var(--radius-full);
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    backdrop-filter: blur(8px);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #eaf5fa;
+    margin-bottom: 1.1rem;
+  }
+
+  .hero-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #f47d20;
+  }
+
+  .hero-title {
+    font-size: var(--text-display);
+    color: #ffffff;
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    margin: 0 0 1rem;
+  }
+
+  .hero-subtitle {
+    margin: 0 0 1.75rem;
+    font-size: clamp(1rem, 0.94rem + 0.32vw, 1.18rem);
+    line-height: 1.55;
+    color: #e0eff6;
+    max-width: 56ch;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  /* KPI Strip */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 0.9rem;
+  }
+
+  .kpi-card {
+    display: flex;
+    align-items: center;
+    gap: 0.95rem;
+    padding: 1.05rem 1.2rem;
+    border-radius: var(--radius-lg);
+    background: var(--md-sys-color-surface-container-lowest);
+    border: 1px solid var(--md-sys-color-outline-variant);
+  }
+
+  .kpi-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-md);
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    flex-shrink: 0;
+  }
+
+  .kpi-value {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.45rem;
+    line-height: 1.1;
+    color: var(--md-sys-color-on-surface);
+  }
+
+  .kpi-label {
+    font-size: 0.82rem;
+    color: var(--md-sys-color-on-surface-variant);
+    margin-top: 0.15rem;
+  }
+
+  /* Offer grid */
+  .offer-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  @media (max-width: 780px) {
+    .offer-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .offer-card {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .offer-card p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .offer-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: var(--radius-md);
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    flex-shrink: 0;
+  }
+
+  .offer-icon-warm {
+    background: var(--md-sys-color-tertiary-container);
+    color: var(--md-sys-color-on-tertiary-container);
+  }
+
+  .offer-icon-soft {
+    width: 44px;
+    height: 44px;
+    background: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+  }
+
+  .offer-link {
+    color: var(--md-sys-color-on-surface);
+    text-decoration: none;
+  }
+
+  .offer-link:hover {
+    color: var(--md-sys-color-primary);
+    text-decoration: underline;
+  }
+
+  .offer-years {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-top: auto;
+    padding-top: 0.45rem;
+  }
+
+  .offer-card-link {
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    text-decoration: none;
+    color: inherit;
+    padding: 1.25rem 1.4rem;
+  }
+
+  .offer-card-link h3 {
+    margin: 0 0 0.2rem;
+    font-size: 1.05rem;
+  }
+
+  .offer-arrow {
+    margin-left: auto;
+    color: var(--md-sys-color-primary);
+    flex-shrink: 0;
+  }
+
+  /* Ecosystem */
+  .eco-section {
+    padding-bottom: clamp(2.5rem, 2rem + 2vw, 4rem);
+  }
+
+  .eco-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--md-sys-color-on-surface-variant);
+    text-align: center;
+    margin-bottom: 1.25rem;
+  }
+
+  .eco-card {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.95rem 1.05rem;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .eco-logo-box {
+    width: 44px;
+    height: 44px;
+    padding: 6px;
+    border-radius: var(--radius-sm);
+    background: #ffffff;
+    border: 1px solid var(--md-sys-color-outline-variant);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .eco-logo-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  .eco-name {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--md-sys-color-on-surface);
+  }
+
+  .eco-desc {
+    font-size: 0.78rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+</style>

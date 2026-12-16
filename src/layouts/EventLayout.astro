@@ -1,0 +1,345 @@
+---
+import type { MarkdownHeading } from 'astro';
+import { SITE } from '../data/site';
+import { IS_STAGING, withBase } from '../lib/env';
+import { buildEventBioschemas } from '../lib/bioschemas';
+import {
+  formatDateRange,
+  formatLanguage,
+  formatOrganizers,
+  formatShortLocation,
+  modeLabel,
+  statusLabel,
+  yearListHref,
+  type EnrichedEvent,
+} from '../lib/events';
+import BaseLayout from './BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+
+interface Props {
+  event: EnrichedEvent;
+  headings: MarkdownHeading[];
+}
+
+const { event, headings } = Astro.props;
+const { data, status } = event;
+const isCourse = data.category === 'course';
+const catLabel = isCourse ? 'Training Courses' : 'Meetings & Workshops';
+const dateText = data.displayDate || formatDateRange(data.startDate, data.endDate);
+const locText = formatShortLocation(data);
+const langText = formatLanguage(data.language);
+const orgText = formatOrganizers(data);
+const toc = headings.filter((h) => h.depth === 2);
+const bioschemas = data.bioschemas ? buildEventBioschemas(data, status) : null;
+const isActiveStatus = status === 'open' || status === 'ongoing' || status === 'upcoming';
+const metaDesc = data.summary || `${data.eventType} — ${dateText} (${locText}).`;
+---
+
+<BaseLayout
+  title={data.title}
+  description={metaDesc}
+  canonicalPath={`/${data.urlSlug}`}
+  jsonLd={bioschemas}
+>
+  <section class="page-hero">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href={withBase('/')}>Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li><a href={withBase(yearListHref(data.category, SITE.currentYear))}>{catLabel}</a></li>
+          <li aria-hidden="true">/</li>
+          <li><a href={withBase(yearListHref(data.category, data.year))}>{data.year}</a></li>
+        </ol>
+      </nav>
+
+      <div class="detail-badges">
+        <span class={`badge badge-${status}`}>{statusLabel(status)}</span>
+        <span class="chip">{data.eventType}</span>
+        <span class="chip">{modeLabel(data.mode)}</span>
+      </div>
+
+      <h1 class="detail-title">{data.title}</h1>
+      {data.summary && <p class="page-lead">{data.summary}</p>}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container detail-grid">
+      <div class="detail-main">
+        {toc.length >= 2 && (
+          <details class="toc-box" open>
+            <summary class="toc-summary">
+              <span>On this page</span>
+              <Icon name="chevron-down" size={16} />
+            </summary>
+            <ul class="toc-list">
+              {toc.map((h) => (
+                <li><a href={`#${h.slug}`}>{h.text}</a></li>
+              ))}
+            </ul>
+          </details>
+        )}
+
+        <div class="content-prose">
+          <slot />
+        </div>
+
+        <div class="detail-back">
+          <a href={withBase(yearListHref(data.category, data.year))} class="btn btn-outline btn-sm">
+            &larr; Back to {catLabel} {data.year}
+          </a>
+        </div>
+      </div>
+
+      <aside class="detail-sidebar" aria-label="Event summary">
+        <div class="card info-panel">
+          <h2 class="info-panel-title">At a glance</h2>
+
+          <dl class="info-list">
+            <div class="info-row">
+              <dt><Icon name="calendar" size={16} /> Dates</dt>
+              <dd>{dateText}</dd>
+            </div>
+
+            <div class="info-row">
+              <dt><Icon name={data.mode === 'online' ? 'globe' : 'map-pin'} size={16} /> Location</dt>
+              <dd>
+                {data.location?.venue && data.location.venue !== locText && (
+                  <span class="info-venue">{data.location.venue}</span>
+                )}
+                <span>{locText}</span>
+              </dd>
+            </div>
+
+            <div class="info-row">
+              <dt><Icon name="laptop" size={16} /> Format</dt>
+              <dd>{modeLabel(data.mode)}</dd>
+            </div>
+
+            {langText && (
+              <div class="info-row">
+                <dt><Icon name="globe" size={16} /> Language</dt>
+                <dd>{langText}</dd>
+              </div>
+            )}
+
+            <div class="info-row">
+              <dt><Icon name="building" size={16} /> Organisers</dt>
+              <dd>{orgText}</dd>
+            </div>
+          </dl>
+
+          {data.registrationUrl && (
+            <div class="info-cta">
+              <a
+                href={data.registrationUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class:list={['btn', isActiveStatus ? 'btn-primary' : 'btn-outline']}
+                style="width: 100%;"
+              >
+                {isActiveStatus ? 'Register / Course page' : 'External event page'}
+                <Icon name="external" size={16} />
+              </a>
+            </div>
+          )}
+
+          {data.tessUrl && (
+            <a
+              href={data.tessUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-tonal btn-sm"
+              style="width: 100%;"
+            >
+              View on ELIXIR TeSS
+              <Icon name="external" size={14} />
+            </a>
+          )}
+
+          {data.topics.length > 0 && (
+            <div class="info-topics">
+              <div class="info-topics-label"><Icon name="tag" size={14} /> Scientific topics</div>
+              <div class="info-topics-list">
+                {data.topics.map((t) => <span class="chip">{t}</span>)}
+              </div>
+            </div>
+          )}
+
+          {data.bioschemas && IS_STAGING && (
+            <p class="info-staging-note">
+              Bioschemas JSON-LD is disabled on staging and automatically emitted in production.
+            </p>
+          )}
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .detail-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .detail-title {
+    max-width: 28ch;
+  }
+
+  .detail-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 330px;
+    gap: clamp(1.75rem, 1.2rem + 2vw, 3rem);
+    align-items: start;
+  }
+
+  @media (max-width: 960px) {
+    .detail-grid {
+      grid-template-columns: 1fr;
+    }
+    .detail-sidebar {
+      order: -1;
+    }
+  }
+
+  .detail-main {
+    min-width: 0;
+  }
+
+  .toc-box {
+    margin-bottom: 1.75rem;
+    padding: 0.9rem 1.15rem;
+    border-radius: var(--radius-lg);
+    background: var(--md-sys-color-surface-container-low);
+    border: 1px solid var(--md-sys-color-outline-variant);
+  }
+
+  .toc-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.92rem;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .toc-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .toc-list {
+    margin: 0.7rem 0 0;
+    padding-left: 1.2rem;
+    display: grid;
+    gap: 0.3rem;
+    font-size: 0.9rem;
+  }
+
+  .toc-list a {
+    text-decoration: none;
+  }
+
+  .toc-list a:hover {
+    text-decoration: underline;
+  }
+
+  .detail-sidebar {
+    position: sticky;
+    top: calc(var(--header-height) + 1.25rem);
+  }
+
+  .info-panel {
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+
+  .info-panel-title {
+    margin: 0;
+    font-size: 1.05rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  }
+
+  .info-list {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .info-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .info-row dt {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .info-row dd {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--md-sys-color-on-surface);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .info-venue {
+    font-weight: 600;
+  }
+
+  .info-topics {
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+  }
+
+  .info-topics-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--md-sys-color-on-surface-variant);
+    margin-bottom: 0.55rem;
+  }
+
+  .info-topics-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .info-staging-note {
+    margin: 0;
+    font-size: 0.76rem;
+    color: var(--md-sys-color-on-surface-variant);
+    padding: 0.55rem 0.7rem;
+    border-radius: var(--radius-sm);
+    background: var(--md-sys-color-surface-container-low);
+  }
+
+  .detail-back {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+  }
+</style>

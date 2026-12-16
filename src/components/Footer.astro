@@ -1,0 +1,231 @@
+---
+import { FOOTER_LOGOS, SITE } from '../data/site';
+import { formatLastUpdated, LAST_UPDATED_ISO, withBase } from '../lib/env';
+---
+
+<footer class="site-footer" id="footer">
+  <div class="container footer-main">
+    <div class="footer-brand">
+      <div class="footer-brand-row">
+        <img
+          src={withBase('/brand/elixir_itt_white_nob_foot.png')}
+          alt="ELIXIR-IT Training Platform logo"
+          width="52"
+          height="46"
+          loading="lazy"
+        />
+        <div>
+          <p class="footer-name">{SITE.title}</p>
+          <p class="footer-sub">Italian Node of ELIXIR</p>
+        </div>
+      </div>
+      <p class="footer-desc">
+        {SITE.tagline}.
+      </p>
+      <p class="footer-updated">
+        Last updated: <time datetime={LAST_UPDATED_ISO}>{formatLastUpdated()}</time>
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h2 class="footer-heading">Training</h2>
+      <ul class="footer-links">
+        <li><a href={withBase('/training_courses')}>Training Courses</a></li>
+        <li><a href={withBase('/meetings_workshops')}>Meetings &amp; Workshops</a></li>
+        <li><a href={withBase('/training_courses_2026')}>2026 Course Archive</a></li>
+        <li><a href="https://tess.elixir-europe.org/" target="_blank" rel="noopener noreferrer">ELIXIR TeSS</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h2 class="footer-heading">Platform</h2>
+      <ul class="footer-links">
+        <li><a href={withBase('/people')}>Training Team</a></li>
+        <li><a href={withBase('/about')}>About ELIXIR-IT</a></li>
+        <li><a href={withBase('/contacts')}>Contact us</a></li>
+        <li><a href={SITE.repoUrl} target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h2 class="footer-heading">Legal &amp; Links</h2>
+      <ul class="footer-links">
+        <li><a href={withBase('/privacy-policy')}>Privacy Policy</a></li>
+        <li><a href={withBase('/accessibility')}>Accessibility</a></li>
+        <li><a href="https://elixir-italy.org/" target="_blank" rel="noopener noreferrer">ELIXIR Italy</a></li>
+        <li><a href="https://elixir-europe.org/" target="_blank" rel="noopener noreferrer">ELIXIR Europe</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="footer-logos" aria-label="Supporting institutions and projects">
+      {FOOTER_LOGOS.map((logo) => (
+        <a href={logo.href} target="_blank" rel="noopener noreferrer" class="footer-logo-link">
+          <img src={withBase(logo.src)} alt={logo.alt} loading="lazy" />
+        </a>
+      ))}
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p class="footer-license">
+        <a
+          href="https://creativecommons.org/licenses/by/4.0/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Creative Commons Attribution 4.0 International License"
+        >
+          CC BY 4.0
+        </a>
+        &middot; ELIXIR-IT Training Platform (ELIXIR-IIB), except where otherwise noted.
+      </p>
+      <p class="footer-license">
+        Hosted on GitHub Pages &middot; No tracking cookies.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--md-sys-color-footer-bg);
+    color: var(--md-sys-color-on-footer);
+    margin-top: auto;
+  }
+
+  .footer-main {
+    display: grid;
+    grid-template-columns: 1.6fr repeat(3, minmax(140px, 1fr));
+    gap: 2.25rem;
+    padding-block: clamp(2.5rem, 2rem + 2vw, 3.75rem) 2rem;
+  }
+
+  @media (max-width: 860px) {
+    .footer-main {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .footer-brand {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .footer-main {
+      grid-template-columns: 1fr;
+      gap: 1.6rem;
+    }
+  }
+
+  .footer-brand-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .footer-name {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.05rem;
+    margin: 0;
+    color: #ffffff;
+  }
+
+  .footer-sub {
+    margin: 0;
+    font-size: 0.82rem;
+    color: var(--md-sys-color-on-footer-muted);
+  }
+
+  .footer-desc {
+    margin: 0 0 0.85rem;
+    font-size: 0.9rem;
+    color: var(--md-sys-color-on-footer-muted);
+    max-width: 38ch;
+  }
+
+  .footer-updated {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--md-sys-color-on-footer-muted);
+  }
+
+  .footer-heading {
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #ffd3b0;
+    margin: 0 0 0.85rem;
+  }
+
+  .footer-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .footer-links a {
+    color: var(--md-sys-color-on-footer);
+    text-decoration: none;
+  }
+
+  .footer-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  .footer-logos {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem 2rem;
+    padding: 1rem 1.5rem;
+    margin-bottom: 2rem;
+    background: #ffffff;
+    border-radius: var(--radius-lg);
+  }
+
+  .footer-logo-link {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .footer-logo-link img {
+    height: 44px;
+    width: auto;
+    max-width: 240px;
+    object-fit: contain;
+  }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    padding-block: 1rem;
+  }
+
+  .footer-bottom-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1.5rem;
+  }
+
+  .footer-license {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--md-sys-color-on-footer-muted);
+  }
+
+  .footer-license a {
+    color: #ffffff;
+    font-weight: 600;
+  }
+</style>

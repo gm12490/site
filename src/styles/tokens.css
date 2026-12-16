@@ -1,0 +1,172 @@
+/* ==========================================================================
+   ELIXIR-IT Training Platform — Material Design 3 Design Tokens
+   WCAG 2.1 AA compliant in both Light and Dark themes.
+   ========================================================================== */
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Brand & Primary (ELIXIR Petrol) */
+  --md-sys-color-primary: #005472;
+  --md-sys-color-primary-hover: #00425a;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #cbe6f2;
+  --md-sys-color-on-primary-container: #001f2b;
+
+  /* Secondary (Accessible links & interactive accents) */
+  --md-sys-color-secondary: #006285;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #dce8ee;
+  --md-sys-color-on-secondary-container: #13252e;
+
+  /* Tertiary (ELIXIR Orange, WCAG-adjusted for text) */
+  --md-sys-color-tertiary: #a64b00;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #ffe0c7;
+  --md-sys-color-on-tertiary-container: #331400;
+  --md-sys-color-brand-orange: #f47d20;
+  --md-sys-color-on-brand-orange: #1c120a;
+
+  /* Tonal Surfaces */
+  --md-sys-color-surface: #f5f9fb;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #ebf2f6;
+  --md-sys-color-surface-container: #e1ebf0;
+  --md-sys-color-surface-container-high: #d7e4eb;
+  --md-sys-color-surface-tint: rgba(0, 84, 114, 0.06);
+  --md-sys-color-header-bg: rgba(245, 249, 251, 0.88);
+  --md-sys-color-footer-bg: #003549;
+  --md-sys-color-on-footer: #e6f1f6;
+  --md-sys-color-on-footer-muted: #b5cdd8;
+
+  /* Text & Outlines */
+  --md-sys-color-on-surface: #111c22;
+  --md-sys-color-on-surface-variant: #42525c;
+  --md-sys-color-outline: #6c7d87;
+  --md-sys-color-outline-variant: #c6d4dc;
+
+  /* Semantic Status Pills */
+  --status-open-bg: #d1f0e3;
+  --status-open-fg: #0a4731;
+  --status-ongoing-bg: #f47d20;
+  --status-ongoing-fg: #1c120a;
+  --status-upcoming-bg: #cbe6f2;
+  --status-upcoming-fg: #003144;
+  --status-closed-bg: #e1e8ec;
+  --status-closed-fg: #3b4a54;
+  --status-cancelled-bg: #f9d8d6;
+  --status-cancelled-fg: #6b1512;
+
+  /* Shadows */
+  --md-sys-elevation-1: 0 1px 2px rgba(0, 31, 43, 0.06), 0 2px 6px rgba(0, 31, 43, 0.04);
+  --md-sys-elevation-2: 0 4px 12px rgba(0, 31, 43, 0.08), 0 1px 3px rgba(0, 31, 43, 0.05);
+  --md-sys-elevation-3: 0 12px 32px rgba(0, 31, 43, 0.14);
+
+  /* Focus ring */
+  --focus-ring: 0 0 0 3px rgba(0, 84, 114, 0.35);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --md-sys-color-primary: #7fd0ee;
+  --md-sys-color-primary-hover: #a1dff5;
+  --md-sys-color-on-primary: #003547;
+  --md-sys-color-primary-container: #004c66;
+  --md-sys-color-on-primary-container: #d2ecf7;
+
+  --md-sys-color-secondary: #8ad6f2;
+  --md-sys-color-on-secondary: #003547;
+  --md-sys-color-secondary-container: #1d3542;
+  --md-sys-color-on-secondary-container: #d7e9f2;
+
+  --md-sys-color-tertiary: #ffb783;
+  --md-sys-color-on-tertiary: #4c1f00;
+  --md-sys-color-tertiary-container: #6c2f00;
+  --md-sys-color-on-tertiary-container: #ffe0c7;
+  --md-sys-color-brand-orange: #f47d20;
+  --md-sys-color-on-brand-orange: #1c120a;
+
+  --md-sys-color-surface: #0b1419;
+  --md-sys-color-surface-container-lowest: #111e25;
+  --md-sys-color-surface-container-low: #15252e;
+  --md-sys-color-surface-container: #1c303b;
+  --md-sys-color-surface-container-high: #243b48;
+  --md-sys-color-surface-tint: rgba(127, 208, 238, 0.08);
+  --md-sys-color-header-bg: rgba(11, 20, 25, 0.88);
+  --md-sys-color-footer-bg: #071015;
+  --md-sys-color-on-footer: #e4eef3;
+  --md-sys-color-on-footer-muted: #9eb3bf;
+
+  --md-sys-color-on-surface: #e4eef3;
+  --md-sys-color-on-surface-variant: #a9bcc7;
+  --md-sys-color-outline: #7c919d;
+  --md-sys-color-outline-variant: #293f4b;
+
+  --status-open-bg: #124835;
+  --status-open-fg: #b8f2d8;
+  --status-ongoing-bg: #f47d20;
+  --status-ongoing-fg: #1c120a;
+  --status-upcoming-bg: #0c4459;
+  --status-upcoming-fg: #c7eaf8;
+  --status-closed-bg: #22323b;
+  --status-closed-fg: #b8c8d1;
+  --status-cancelled-bg: #5e1a17;
+  --status-cancelled-fg: #ffd6d4;
+
+  --md-sys-elevation-1: 0 1px 2px rgba(0, 0, 0, 0.35), 0 2px 6px rgba(0, 0, 0, 0.25);
+  --md-sys-elevation-2: 0 6px 18px rgba(0, 0, 0, 0.42);
+  --md-sys-elevation-3: 0 16px 40px rgba(0, 0, 0, 0.6);
+
+  --focus-ring: 0 0 0 3px rgba(127, 208, 238, 0.45);
+}
+
+:root {
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-display: clamp(2rem, 1.35rem + 2.6vw, 3.35rem);
+  --text-headline-lg: clamp(1.6rem, 1.25rem + 1.4vw, 2.35rem);
+  --text-headline-md: clamp(1.3rem, 1.1rem + 0.8vw, 1.7rem);
+  --text-title-lg: clamp(1.1rem, 1.02rem + 0.35vw, 1.28rem);
+  --text-body: 1rem;
+  --text-sm: 0.9rem;
+  --text-xs: 0.8rem;
+
+  /* Shape (M3 Expressive) */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Spacing & Layout */
+  --container-max: 1200px;
+  --container-pad: clamp(1rem, 0.7rem + 1.6vw, 2rem);
+  --header-height: 70px;
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasized: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --dur-fast: 150ms;
+  --dur-med: 240ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-med: 0ms;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

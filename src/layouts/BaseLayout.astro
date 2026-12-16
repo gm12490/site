@@ -1,0 +1,108 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/plus-jakarta-sans';
+import '../styles/tokens.css';
+import '../styles/global.css';
+
+import { SITE } from '../data/site';
+import { IS_PRODUCTION, IS_STAGING, withBase } from '../lib/env';
+import { buildWebSiteJsonLd, prodUrl } from '../lib/bioschemas';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SearchModal from '../components/SearchModal.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+  noIndex?: boolean;
+  canonicalPath?: string;
+  jsonLd?: Record<string, unknown> | null;
+  pagefindIgnore?: boolean;
+  includeWebSiteSchema?: boolean;
+}
+
+const {
+  title,
+  description = SITE.description,
+  noIndex = false,
+  canonicalPath,
+  jsonLd = null,
+  pagefindIgnore = false,
+  includeWebSiteSchema = true,
+} = Astro.props;
+
+const fullTitle = title ? `${title} | ${SITE.title}` : SITE.title;
+const currentPath = Astro.url.pathname;
+const cleanCanonical = canonicalPath
+  ? prodUrl(canonicalPath)
+  : prodUrl(currentPath.replace(/^\/site/, '').replace(/\.html$/, '') || '/');
+const shouldNoIndex = noIndex || IS_STAGING;
+const ogImage = prodUrl('/apple-touch-icon.png');
+const websiteSchema = includeWebSiteSchema && IS_PRODUCTION ? buildWebSiteJsonLd() : null;
+---
+
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="google-site-verification" content={SITE.googleSiteVerification} />
+    {shouldNoIndex && <meta name="robots" content="noindex, nofollow, noarchive" />}
+    <link rel="canonical" href={cleanCanonical} />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.title} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={cleanCanonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <!-- Favicons & Manifest -->
+    <link rel="apple-touch-icon" sizes="180x180" href={withBase('/apple-touch-icon.png')} />
+    <link rel="icon" type="image/png" sizes="32x32" href={withBase('/favicon-32x32.png')} />
+    <link rel="icon" type="image/png" sizes="16x16" href={withBase('/favicon-16x16.png')} />
+    <link rel="manifest" href={withBase('/site.webmanifest')} />
+    <link rel="mask-icon" href={withBase('/safari-pinned-tab.svg')} color="#005472" />
+    <link rel="shortcut icon" href={withBase('/favicon.ico')} />
+    <meta name="theme-color" content="#005472" />
+
+    <slot name="head" />
+
+    <!-- Prevent dark-mode flash before first paint (localStorage only, no cookies) -->
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem('elixir-it-theme');
+          if (saved === 'dark' || saved === 'light') {
+            document.documentElement.dataset.theme = saved;
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.dataset.theme = 'dark';
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    {websiteSchema && (
+      <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
+    )}
+    {jsonLd && IS_PRODUCTION && (
+      <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    )}
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <Header currentPath={currentPath} />
+    <main id="main-content" data-pagefind-ignore={pagefindIgnore ? '' : undefined} data-pagefind-body={pagefindIgnore ? undefined : ''}>
+      <slot />
+    </main>
+    <Footer />
+    <SearchModal />
+  </body>
+</html>

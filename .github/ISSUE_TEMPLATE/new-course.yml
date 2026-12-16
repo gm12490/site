@@ -1,0 +1,96 @@
+name: Add a new Training Course
+description: Propose or submit a new training course for the ELIXIR-IT Training Platform (no Markdown/Git experience needed).
+title: "[New Course] "
+labels: ["new-course"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill in the details below. A maintainer (or AI assistant) will generate the validated course page under `src/content/courses/` and open a Pull Request.
+  - type: input
+    id: title
+    attributes:
+      label: Course title
+      placeholder: e.g. Introduction to Nextflow for Reproducible Pipelines
+    validations:
+      required: true
+  - type: input
+    id: event_type
+    attributes:
+      label: Event type
+      value: ELIXIR-IT Training Course
+    validations:
+      required: true
+  - type: input
+    id: start_date
+    attributes:
+      label: Start date (YYYY-MM-DD)
+      placeholder: "2027-05-20"
+    validations:
+      required: true
+  - type: input
+    id: end_date
+    attributes:
+      label: End date (YYYY-MM-DD)
+      placeholder: "2027-05-22"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Format
+      options:
+        - onsite
+        - online
+        - hybrid
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Venue, city, and country (leave blank if online)
+      placeholder: Sapienza University of Rome, Rome, Italy
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - en-GB
+        - it-IT
+    validations:
+      required: true
+  - type: input
+    id: registration_url
+    attributes:
+      label: Registration or external course URL
+      placeholder: https://...
+  - type: input
+    id: organizers
+    attributes:
+      label: Organisers (comma-separated)
+      value: ELIXIR-IT
+    validations:
+      required: true
+  - type: input
+    id: instructors
+    attributes:
+      label: Instructors (comma-separated)
+      placeholder: Name Surname, Name Surname
+  - type: input
+    id: topics
+    attributes:
+      label: Scientific topics (EDAM keywords, comma-separated)
+      placeholder: Bioinformatics, Genomics, Machine learning
+  - type: textarea
+    id: summary
+    attributes:
+      label: Short summary (1–2 sentences, max 200 chars)
+    validations:
+      required: true
+  - type: textarea
+    id: body
+    attributes:
+      label: Full description, deadlines, and programme
+      description: You can paste plain text or Markdown. Attach logos by dragging them here.
+    validations:
+      required: true

@@ -1,0 +1,75 @@
+[
+  {
+    "name": "Loredana Le Pera",
+    "roles": [
+      "Training Platform Coordinator"
+    ],
+    "affiliation": "ISS, Rome",
+    "email": "loredana.lepera@iss.it",
+    "image": "/site/people/Loredana_LePera.webp"
+  },
+  {
+    "name": "Allegra Via",
+    "roles": [
+      "Deputy Training Platform Coordinator"
+    ],
+    "affiliation": "Sapienza University, Rome",
+    "email": "allegra.via@uniroma1.it",
+    "image": "/site/people/Allegra_Via.webp"
+  },
+  {
+    "name": "Anna Marabotti",
+    "roles": [
+      "Deputy Training Platform Coordinator"
+    ],
+    "affiliation": "University of Salerno",
+    "email": "amarabotti@unisa.it",
+    "image": "/site/people/Anna_Marabotti.webp"
+  },
+  {
+    "name": "Luana Licata",
+    "roles": [
+      "Workshop Design Organization and Delivery"
+    ],
+    "affiliation": "University Tor Vergata, Rome",
+    "email": "luana.licata@uniroma2.it",
+    "image": "/site/people/Luana_Licata.webp"
+  },
+  {
+    "name": "Vincenza Colonna",
+    "roles": [
+      "Workshop Design Organization and Delivery"
+    ],
+    "affiliation": "IGB-CNR, Napoli",
+    "email": "vincenza.colonna@igb.cnr.it",
+    "image": "/site/people/Vincenza_Colonna.webp"
+  },
+  {
+    "name": "Teresa Colombo",
+    "roles": [
+      "Workshop Design Organization and Delivery"
+    ],
+    "affiliation": "IBPM-CNR",
+    "email": "teresa.colombo@cnr.it",
+    "image": "/site/people/Teresa_Colombo.webp"
+  },
+  {
+    "name": "Irene Artuso",
+    "roles": [
+      "Workshop Design Organization and Delivery"
+    ],
+    "affiliation": "ISS, Rome",
+    "email": "irene.artuso@iss.it",
+    "image": "/site/people/Irene_Artuso.webp"
+  },
+  {
+    "name": "Gianmarco Pascarella",
+    "roles": [
+      "Webmaster",
+      "Workshop Design Organization and Delivery"
+    ],
+    "affiliation": "IBIOM, Bari / IBPM-CNR, Rome",
+    "email": "gianmarcopascarella@cnr.it",
+    "image": "/site/people/Gianmarco_Pascarella.webp"
+  }
+]

@@ -1,0 +1,105 @@
+---
+import trainers from '../data/trainers.json';
+import { SITE } from '../data/site';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const isHidden = !SITE.features.showTrainers;
+
+function initials(name: string): string {
+  return name
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((p) => p[0].toUpperCase())
+    .join('');
+}
+---
+
+<BaseLayout
+  title="Trainers"
+  description="ELIXIR-IT trainers directory."
+  noIndex={isHidden}
+  pagefindIgnore={isHidden}
+  includeWebSiteSchema={!isHidden}
+>
+  <section class="page-hero">
+    <div class="container">
+      {isHidden && (
+        <span class="badge badge-closed" style="margin-bottom: 0.65rem;">
+          Draft &middot; Hidden until launch
+        </span>
+      )}
+      <h1>Trainers ({trainers.length})</h1>
+      <p class="page-lead">
+        Instructors extracted from archived courses. Enable <code>features.showTrainers</code> in <code>src/data/site.ts</code> when ready to publish.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div style="max-width: 400px; margin-bottom: 1.5rem;">
+        <label for="tr-filter" class="sr-only">Filter trainers</label>
+        <input id="tr-filter" type="search" class="input" placeholder="Filter by name or institution…" />
+      </div>
+
+      <div class="grid-4" id="tr-grid">
+        {trainers.map((t) => (
+          <article class="card tr-card" data-search={`${t.name} ${t.affiliation}`.toLowerCase()}>
+            <div class="tr-avatar" aria-hidden="true">{initials(t.name)}</div>
+            <h2 class="tr-name">{t.name}</h2>
+            {t.affiliation && <p class="tr-aff">{t.affiliation}</p>}
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .tr-card {
+    padding: 1.25rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .tr-avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.1rem;
+  }
+  .tr-name {
+    font-size: 1rem;
+    margin: 0;
+  }
+  .tr-aff {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--md-sys-color-on-surface-variant);
+    line-height: 1.4;
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    var input = document.getElementById('tr-filter');
+    var cards = document.querySelectorAll('#tr-grid .tr-card');
+    if (!input) return;
+    input.addEventListener('input', function () {
+      var q = input.value.trim().toLowerCase();
+      cards.forEach(function (c) {
+        c.hidden = !!q && (c.dataset.search || '').indexOf(q) === -1;
+      });
+    });
+  })();
+</script>

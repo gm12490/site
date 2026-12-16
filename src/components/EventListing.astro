@@ -1,0 +1,267 @@
+---
+import { SITE } from '../data/site';
+import { withBase } from '../lib/env';
+import { yearListHref, type EnrichedEvent } from '../lib/events';
+import EventCard from './EventCard.astro';
+import Icon from './Icon.astro';
+
+interface Props {
+  category: 'course' | 'meeting';
+  year: number;
+  events: EnrichedEvent[];
+}
+
+const { category, year, events } = Astro.props;
+const years = category === 'course' ? SITE.courseYears : SITE.meetingYears;
+const labelPlural = category === 'course' ? 'Training Courses' : 'Meetings & Workshops';
+const isCurrent = year === SITE.currentYear;
+
+const activeEvents = events.filter((e) => e.status === 'open' || e.status === 'ongoing' || e.status === 'upcoming');
+const closedEvents = events.filter((e) => e.status === 'closed' || e.status === 'cancelled');
+const prevYear = years.find((y) => y < year);
+---
+
+<section class="page-hero">
+  <div class="container">
+    <nav aria-label="Breadcrumb">
+      <ol class="breadcrumb">
+        <li><a href={withBase('/')}>Home</a></li>
+        <li aria-hidden="true">/</li>
+        {isCurrent ? (
+          <li aria-current="page">{labelPlural}</li>
+        ) : (
+          <>
+            <li><a href={withBase(yearListHref(category, SITE.currentYear))}>{labelPlural}</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page">{year}</li>
+          </>
+        )}
+      </ol>
+    </nav>
+    <h1>{labelPlural} {year}</h1>
+    <p class="page-lead">
+      {category === 'course'
+        ? 'Hands-on bioinformatics and computational biology training organised or co-organised by the Italian Node of ELIXIR.'
+        : 'Symposia, hackathons, and community workshops organised with the ELIXIR-IT training network.'}
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <nav class="year-bar" aria-label={`Browse ${labelPlural} by year`}>
+      <span class="year-bar-label">Year:</span>
+      <div class="year-pills">
+        {years.map((y) => (
+          <a
+            href={withBase(yearListHref(category, y))}
+            class:list={['chip', { 'is-active': y === year }]}
+            aria-current={y === year ? 'page' : undefined}
+          >
+            {y}
+          </a>
+        ))}
+      </div>
+    </nav>
+
+    {events.length > 0 && (
+      <div class="filter-bar" data-filter-root>
+        <div class="filter-search">
+          <Icon name="search" size={17} class="filter-search-icon" />
+          <label for="list-filter-input" class="sr-only">Filter {labelPlural} {year}</label>
+          <input
+            id="list-filter-input"
+            type="search"
+            class="input filter-input"
+            placeholder={`Filter ${events.length} item${events.length === 1 ? '' : 's'} by title, topic, or city…`}
+            data-filter-input
+          />
+        </div>
+        <div class="filter-modes" role="group" aria-label="Filter by delivery mode">
+          <button type="button" class="chip is-active" data-mode-btn="all">All</button>
+          <button type="button" class="chip" data-mode-btn="onsite">In person</button>
+          <button type="button" class="chip" data-mode-btn="online">Online</button>
+          <button type="button" class="chip" data-mode-btn="hybrid">Hybrid</button>
+        </div>
+      </div>
+    )}
+
+    {events.length === 0 ? (
+      <div class="empty-state">
+        <div class="empty-state-icon">
+          <Icon name={category === 'course' ? 'graduation-cap' : 'presentation'} size={26} />
+        </div>
+        <h2>No {labelPlural.toLowerCase()} scheduled for {year} yet</h2>
+        <p>
+          New events are added as soon as dates are confirmed. Meanwhile, you can explore previous editions or get in touch with the team.
+        </p>
+        <div class="empty-actions">
+          {prevYear && (
+            <a href={withBase(yearListHref(category, prevYear))} class="btn btn-primary">
+              Browse {prevYear} archive
+            </a>
+          )}
+          <a href={withBase('/contacts')} class="btn btn-outline">Contact us</a>
+        </div>
+      </div>
+    ) : (
+      <div class="event-groups" data-event-groups>
+        {isCurrent && activeEvents.length > 0 && (
+          <div class="event-group" data-group>
+            <h2 class="group-heading">Open &amp; Upcoming</h2>
+            <div class="grid-2">
+              {activeEvents.map((ev) => <EventCard event={ev} />)}
+            </div>
+          </div>
+        )}
+
+        {isCurrent && closedEvents.length > 0 && (
+          <div class="event-group" data-group>
+            <h2 class="group-heading">Completed in {year}</h2>
+            <div class="grid-2">
+              {closedEvents.map((ev) => <EventCard event={ev} />)}
+            </div>
+          </div>
+        )}
+
+        {!isCurrent && (
+          <div class="event-group" data-group>
+            <div class="grid-2">
+              {events.map((ev) => <EventCard event={ev} />)}
+            </div>
+          </div>
+        )}
+
+        <p class="no-filter-matches" data-no-matches hidden>
+          No {labelPlural.toLowerCase()} match your current filter.
+        </p>
+      </div>
+    )}
+  </div>
+</section>
+
+<style>
+  .year-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .year-bar-label {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.88rem;
+    color: var(--md-sys-color-on-surface-variant);
+  }
+
+  .year-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.85rem;
+    margin-bottom: 1.85rem;
+    padding: 0.85rem 1rem;
+    border-radius: var(--radius-lg);
+    background: var(--md-sys-color-surface-container-low);
+    border: 1px solid var(--md-sys-color-outline-variant);
+  }
+
+  .filter-search {
+    position: relative;
+    flex: 1 1 280px;
+    max-width: 460px;
+  }
+
+  .filter-search-icon {
+    position: absolute;
+    left: 0.95rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--md-sys-color-on-surface-variant);
+    pointer-events: none;
+  }
+
+  .filter-input {
+    padding-left: 2.55rem;
+    padding-block: 0.52rem;
+    font-size: 0.9rem;
+  }
+
+  .filter-modes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .event-group + .event-group {
+    margin-top: 2.5rem;
+  }
+
+  .group-heading {
+    margin-bottom: 1rem;
+    font-size: var(--text-title-lg);
+    color: var(--md-sys-color-primary);
+  }
+
+  .empty-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+
+  .no-filter-matches {
+    text-align: center;
+    padding: 2rem;
+    color: var(--md-sys-color-on-surface-variant);
+    font-size: 0.95rem;
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    var root = document.querySelector('[data-filter-root]');
+    if (!root) return;
+    var input = root.querySelector('[data-filter-input]');
+    var modeBtns = root.querySelectorAll('[data-mode-btn]');
+    var cards = document.querySelectorAll('[data-event-card]');
+    var groups = document.querySelectorAll('[data-group]');
+    var noMatches = document.querySelector('[data-no-matches]');
+    var activeMode = 'all';
+
+    function apply() {
+      var q = (input && input.value || '').trim().toLowerCase();
+      var total = 0;
+      cards.forEach(function (card) {
+        var mode = card.getAttribute('data-mode') || '';
+        var hay = card.getAttribute('data-search') || '';
+        var show = (activeMode === 'all' || mode === activeMode) && (!q || hay.indexOf(q) !== -1);
+        card.hidden = !show;
+        if (show) total++;
+      });
+      groups.forEach(function (g) {
+        var vis = g.querySelectorAll('[data-event-card]:not([hidden])').length;
+        g.hidden = vis === 0;
+      });
+      if (noMatches) noMatches.hidden = total > 0;
+    }
+
+    if (input) input.addEventListener('input', apply);
+    modeBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeMode = btn.getAttribute('data-mode-btn') || 'all';
+        modeBtns.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+        apply();
+      });
+    });
+  })();
+</script>

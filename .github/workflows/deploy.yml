@@ -1,0 +1,91 @@
+name: Build and Deploy ELIXIR-IT Site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # Nightly refresh at 02:15 UTC so finished courses automatically move to Completed
+    - cron: '15 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.event_name != 'schedule' || github.repository == 'ELIXIR-IIB-training/site'
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck & Astro check
+        run: npm run check
+
+      - name: Verify production JSON-LD & robots.txt
+        run: npm run build:prod-check
+
+      - name: Determine target environment
+        id: env
+        shell: bash
+        run: |
+          if [[ "${{ github.repository }}" == "ELIXIR-IIB-training/site" && "${{ github.event_name }}" != "pull_request" && "${{ github.ref_name }}" == "main" ]]; then
+            echo "site_env=production" >> "$GITHUB_OUTPUT"
+            echo "site_url=https://elixir-iib-training.github.io" >> "$GITHUB_OUTPUT"
+          else
+            echo "site_env=staging" >> "$GITHUB_OUTPUT"
+            echo "site_url=https://${{ github.repository_owner }}.github.io" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build static site & Pagefind index
+        run: npm run build
+        env:
+          SITE_ENV: ${{ steps.env.outputs.site_env }}
+          SITE_URL: ${{ steps.env.outputs.site_url }}
+          SITE_BASE_PATH: /site
+          GITHUB_REPOSITORY: ${{ github.repository }}
+
+      - name: Validate built output
+        run: npm run verify
+        env:
+          SITE_ENV: ${{ steps.env.outputs.site_env }}
+
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    if: |
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'schedule' && github.repository == 'ELIXIR-IIB-training/site') ||
+      (github.event_name == 'push' && github.ref_name == 'main')
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
