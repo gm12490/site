@@ -6,3 +6,10 @@
   endDate: 2027-02-05
   description: "[More info here](https://sib-biochemistry.it/services/didattica-assistita-da-ai/)"
   location: Rome, Italy
+
+- name: "EMBO Practical Course on Population Genomics: Background and tools"
+  eventID: 2027002
+  startDate: 2027-06-05
+  endDate: 2027-06-12
+  description: "[More info here](https://elixir-iib-training.github.io/site/2027-06-05-EMBO_2027)"
+  location: Torre del Greco, Italy
