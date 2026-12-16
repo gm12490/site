@@ -19,32 +19,22 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/logo_iib.png" alt="logo_iib" loading="lazy" decoding="async" /><figcaption>logo_iib.png</figcaption></figure>
 
-
-
-
 The ELIXIR Training Platform, in collaboration with ELIXIR-IT, is pleased to announce a Train the Trainer (TtT) event online.
-<br>
 
 ### Important dates
 
 Course date: <b>01-04 December, 2020, 14:00 - 17:30 CET</b>
 
-
 ### Selection
 
 We will accept a maximum of **20** participants. Priority will be given to candidates from ELIXIR-IT institutes (see below) and ELIXIR nodes. Notifications of acceptance will be sent shortly after the application, which will remain open until we reach 20 participants.
 
-
 ## [Application form - Registration](https://forms.gle/jVuj7NDLnkjDKEUo8)
-
-<br>
 
 ### Fee
 There is no course attendance fee. 
-
 
 ### Instructors
 
@@ -53,17 +43,14 @@ There is no course attendance fee.
 **Patricia Palagi** (ELIXIR-CH Training Coordinator, SIB, CH)<br>
 **Allegra Via** (ELIXIR-IT Training Coordinator, IBPM-CNR, IT)<br>
 
-
 ### Organisers
 
 **Allegra Via**, IBPM-CNR, ELIXIR-IT, IT<br>
 **Loredana Le Pera**, IBIOM/IBPM-CNR, ELIXIR-IT, IT 
 
-
 ## Contact
 
 For all kinds of queries, please contact us at <elixir.ita.training@gmail.com>. 
-
 
 ### Description - Course materials
 
@@ -72,7 +59,6 @@ The course is made up of four sessions, covering:
 * Lesson, course, and materials design
 * Teaching techniques that can be used to enhance learner engagement and participation
 * Assessment and feedback in training and teaching
-
 
 ### Target Audience
 
@@ -91,14 +77,12 @@ If you have questions like the following ones, this course may be very helpful t
 * How can I become a better teacher?
 * Etc.
 
-
 ### Learning Objectives  
 
  * To get acquainted with Learning principles and how they apply to training
  * To be able to select and utilise training techniques that can be used to enhance learner engagement and participation
  * To learn how to use assessment and feedback in training
  * To learn about session, course, and materials design
-
 
 ### Learning Outcomes
 
@@ -107,7 +91,6 @@ If you have questions like the following ones, this course may be very helpful t
  * Learners can design a training session and a course
  * Learners can develop assessment questionnaires
  * Learners can enumerate types of materials needed for each part of a training session or course
-
 
 ## General programme
 
@@ -152,7 +135,6 @@ If you have questions like the following ones, this course may be very helpful t
 </tr>
 </table>
 
-
 <h3>ELIXIR-IT member institutes</h3>
 <ol>
    <li> <b>CNR, National Research Council </b> (Lead Institute)</li>
@@ -179,8 +161,6 @@ If you have questions like the following ones, this course may be very helpful t
    <li> University of Torino</li>
    <li> University of Tuscia </li>
 </ol>
-
-
 
 <table border="0" >
   <tr>

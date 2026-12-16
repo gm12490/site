@@ -19,7 +19,6 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <table border="0" align="center">
   <tr> 
     <td><a href="http://elixir-italy.org"><img src="/site/images/2018/logo_iib.png" height="80" loading="lazy" decoding="async" /></a></td>
@@ -49,14 +48,10 @@ archived: true
   </tr>
 </table>
 
-
-
-
 **IMPORTANT DATES**
 - Deadline for applications: **10 May 2019**
 - Chosen participants will be notified by: 17 May 2019
 - Course date: 1-5 July 2019
-
 
 **VENUE**<br>
 University of Milano-Bicocca<br>
@@ -67,17 +62,14 @@ via Bicocca degli Arcimboldi, 8<br>
 **Accommodation**<br> 
 Suggested hotels are [Starhotel Tourist](https://www.starhotels.com/en/our-hotels/tourist-milan/) and [Hotel Arcimboldi](http://www.hotelarcimboldi.it/en/), which are both within a 10-minute walk from the course venue. 
 
-
 **FEE**<br> 
 The course does not include a fee, but the participants are expected to pay their own travel and accomodation costs (if any).
-
 
 **SELECTION**<br>
 A maximum of **24** candidates will be selected based on their need for the course as emerging from the application form. Chosen participants will be notified by 17th May 2019. Priority will be given to candidates from ELIXIR-IIB member institutes (see the list at the bottom) and ELIXIR Nodes.<br>
 Go to the [**Application Form - Registration**](https://www.eventbrite.com/e/genome-assembly-and-annotation-5-2019-milan-italy-tickets-57745231542).
  
 **Cancellation policy:** Attendance is limited to 24 participants. We expect many more applications. Accepted participants commit to attend the course for its whole duration. Failure to attend training sessions is disruptive. Moreover, it blocks other candidates from participating. Therefore, a cancellation policy is in place so that only written requests presented 10 days in advance relatively to the course starting date are accepted.
-
 
 ### Instructors
 - [**Henrik Lantz**]() - ELIXIR-SE
@@ -87,7 +79,6 @@ Go to the [**Application Form - Registration**](https://www.eventbrite.com/e/gen
 - [**Christophe Klopp**]() - ELIXIR-FR
 - [**Joelle Amselem**]() - ELIXIR-FR
 
-
 ### Organisers
 - **Henrik Lantz** - ELIXIR-SE
 - **Gianluca Della Vedova** - ELIXIR-IT (Local Organiser) - Univ. of Milano-Bicocca
@@ -95,18 +86,14 @@ Go to the [**Application Form - Registration**](https://www.eventbrite.com/e/gen
 - **Loredana Le Pera** - ELIXIR-IT (Training Coordinator Deputy) - CNR-IBPM/CNR-IBIOM
 - **Allegra Via** - ELIXIR-IT (Training Coordinator) - CNR-IBPM
 
-
 ### Contact
 For all kinds of queries, please contact the local organiser Gianluca Della Vedova at: <gianluca.dellavedova@unimib.it>. For questions about course content, please contact Henrik Lantz at: <henrik.lantz@nbis.se>.
-
 
 ### Course Description
 The course will take the participants through all steps of a genome assembly and annotation project, starting with quality control, moving into genome assembly and assembly validation, and ending with structural and functional annotation. Both short and long read technologies will be discussed, as well as supporting technologies. Lectures are mixed with practicals, with a majority of the time spent doing hands-on analyses in the command terminal. Focus is on eukaryotes, although most methods will be applicable to any organism. One day is set aside to discuss the participants own projects, and work with that data, if available. 
 
-
 ### Target audience
 This course is aimed at PhD-students, post docs or other researchers interested in learning about genome assembly and genome annotation. It will be especially useful for researchers that have (or will have) data of their own and want run the assembly - and annotation - tools themselves.
-
 
 ### Learning outcomes
 By the end of this course, learners will be independently able to:
@@ -119,17 +106,12 @@ By the end of this course, learners will be independently able to:
 - Perform structural annotation of prokaryote and eukaryote genomes
 - Assign functional information to structurally annotated genes
 
-
 ### Course prerequisites
 The participants will need to have some experience in Linux command line (bash), enough to start tools and find paths to files. Experience with Next Generation Sequencing data and common file formats (fasta, fastq, bam, etc.) will be very useful, but is not mandatory. 
 
-
 ### [Application Form - Registration](https://www.eventbrite.com/e/genome-assembly-and-annotation-5-2019-milan-italy-tickets-57745231542)
 
-
-
 After selection, confirmed participants will be able to access the course agenda, materials and communication tools on the [**ELIXIR-SI eLearning Platform (EeLP)**](https://elixir.mf.uni-lj.si/enrol/index.php?id=45).
-
 
 ### Programme
 
@@ -303,7 +285,6 @@ After selection, confirmed participants will be able to access the course agenda
 </tr>
 
 </table>
-
 
 <h3>ELIXIR-IIB member institutes</h3>
 <ol>

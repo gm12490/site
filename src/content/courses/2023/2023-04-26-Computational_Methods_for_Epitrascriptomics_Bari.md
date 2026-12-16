@@ -19,12 +19,7 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2023/Logo_Computational_Methods_Bari.webp" alt="Epitranscriptomics2023" loading="lazy" decoding="async" /><figcaption>Training Course in Computational Methods for Epitranscriptomics.</figcaption></figure>
-
-
-
-
 
 ## Important Dates 
 - Deadline for applications: **15 April, 2023**
@@ -46,7 +41,7 @@ Travel, accommodation and additional meals are not included.
 
 A maximum of 15 candidates will be accepted for the course. Course selection will be done according to the needs for the course as emerging from the application form. Priority will be given to candidates from ELIXIR-IT member institutions (see the [list](https://elixir-italy.org/about/)) and ELIXIR nodes. 
 Acceptance will be notified soon after the application deadline. 
-<br>
+
 ### Organisers
 - **Ernesto Picardi** (UNIBA, IT)
 - **Francesca De Leo** (CNR-IBIOM, IT)

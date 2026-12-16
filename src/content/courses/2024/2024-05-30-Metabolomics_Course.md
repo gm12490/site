@@ -41,14 +41,9 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ![Banner](/site/images/2024/Banner_CNR.webp)
 
-<br>
-
 <figure class="content-figure" style="max-width:96px"><img src="/site/images/2024/BannerMetabolomicsWorkshop.webp" alt="BannerMetabolomicsWorkshop" loading="lazy" decoding="async" /></figure>
-
-
 
 ## Course Description
 
@@ -60,8 +55,6 @@ We will show how exciting and multi-colored Metabolomics can be including the ch
 4. Metabolic Flux Analysis;  
 5. Latest research in One Health metabolomics. 
 
-
-
 ## Important Dates 
 
 - Deadline for application: **7th May 2024**
@@ -69,15 +62,11 @@ We will show how exciting and multi-colored Metabolomics can be including the ch
 - Selected abstract will be notified by: 4th May 2024
 - Workshop date: 30-31 May 2024
 
-
-
 ### Venue
 
 Milano-Bicocca Uversity<br> 
 Piazza della Scienza 2, Milano <br>
 U1-Environmental Sciences bulding, Room U1-04<br>
-
-
 
 ### Fee
 
@@ -89,8 +78,6 @@ Participants are expected to pay their own travel and accommodation costs (if an
 Social "Aperitivo":<br>
 Participants who wish to attend the social Aperitivo on Thursday 30th May, should add 30 EUR to the fee. <br>
 
-
-
 ### Abstract submission for flash presentations 
 
 Participants who wish to present a research topic and have the chance to discuss their metabolomics issues/approach with <br>
@@ -98,7 +85,6 @@ the speakers can submit an abstract (maximum 150 words).<br>
 The organising Committee will select **10 abstracts** for a flash presentation (5 min, 2 slides) and discussion with the speakers.<br>
 Please send you abstract at the following e-mail: [metabolomics.milan@ibfm.cnr.it](mailto:metabolomics.milan@ibfm.cnr.it) <br>
 Deadline for abstract submission: **30th April 2024** <br>
-
 
 ### (Invited) Speakers
 - Danilo Porro, National Research Council – IBFM, ELIXIR-IT, Italy
@@ -118,8 +104,6 @@ Deadline for abstract submission: **30th April 2024** <br>
 - Valentina Pasquale, University of Milano-Bicocca, Italy
 - Fabrizio Mastrorocco, National Research Council – IBIOM, Italy 
 
-
-
 ### Organisers
 - Daniela Gaglio, ELIXIR-IT, National Research Council – IBFM, Milan, Italy
 - Sergio Giannattasio, ELIXIR-IT, National Research Council – IBIOM, Bari, Italy                             
@@ -129,25 +113,17 @@ Deadline for abstract submission: **30th April 2024** <br>
 - Marco Vanoni, University of Milano-Bicocca, ISBE-IT, Italy
 - Danilo Porro, ELIXIR-IT, National Research Council – IBFM, Italy
 
-
-
 ## Contact
 For all kinds of queries, please contact the organisers [metabolomics.milan@ibfm.cnr.it](mailto:metabolomics.milan@ibfm.cnr.it).
-
-
-
 
 ### Target audience
 
 This workshop is designed for scientists approaching metabolomics and those who want to improve their knowledge and competencies through open discussions with experts in this field.
 
-
 ### Aims of the workshop 
 
 This workshop focuses on experimental design and sample preparation matrix enabling junior and senior scientists to apply metabolomics approaches to a research-based context.    
 Attendees will be guided through mass spectrometry-based experiment designs, learning about cutting-edge equipment and different technical procedures for metabolomics. 
-
-
 
 ### Learning Outcomes 
 
@@ -157,17 +133,12 @@ By the end of this workshop the participants will be able to:
 3. Know different kinds of sample preparation. 
 4. Discern the importance of Metabolomics in a specific research context.
 
-
-
 ### Course prerequisites
 Participants are expected to have basic knowledge of biology and/or biochemistry
-
-
 
 ## Registration 
 
 [Application Form](https://docs.google.com/forms/d/e/1FAIpQLSdkP4pMWLPpSZ7CaBM5yIg30XkpKeI-K1qjG4dd_e7sXfSu3A/viewform)
-
 
 ## Programme
 
@@ -284,4 +255,3 @@ Flavio A. Franchina (UNIFE) </td>
    <td height="50">Greetings</td>
 </tr>
 </table>
-<br>

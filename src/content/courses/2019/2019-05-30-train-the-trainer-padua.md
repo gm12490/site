@@ -19,7 +19,6 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_excelerate_whitebackground.png" alt="Logo_excelerate_whitebackground" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/logo_iib.png" alt="logo_iib" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_uni_padova.png" alt="logo_uni_padova" loading="lazy" decoding="async" /></figure>
@@ -34,20 +33,15 @@ archived: true
   </tr>
 </table>
 
-
 ELIXIR-EXCELERATE in collaboration with ELIXIR-IIB is pleased to announce a Train the Trainer (TtT) event.
-<br>
 
 ### Important dates
 Course date: <b>30-31 May, 2019</b>
-
 
 ### Selection
 We will accept a maximum of **20** participants. Priority will be given to candidates from Elixir-IIB institutes (see below) and ELIXIR nodes. Notifications of acceptance will be sent shortly after the application, which will remain open until we reach 20 participants.
 
 ### [Application form - Registration](https://forms.gle/Z9Jdg9bH3qCsaCgY8)
-
-
 
 ### Venue
 University of Padua,<br> 
@@ -55,20 +49,16 @@ University of Padua,<br>
 Aula Studio 2, floor -1<br>
 via del Pescarotto 8,<br>
 35131, Padova, IT<br>
-<br>
+
 #### Accommodation 
 Suggested hotels are [Hotel NH Padova (ca. 80-90€ per night)](https://www.nh-hotels.com/hotel/nh-padova) and [Hotel Galileo (ca. 70-80€ per night)](https://www.hotelgalileopadova.it/en/home-page.aspx), which are both very near to the course venue. 
-
-
 
 ### Fee
 There is no course attendance fee. The participants will need to bear their travel and accommodation costs. Candidates from ELIXIR nodes might apply for an [ELIXIR Staff Exchange Programme Travel Grant](https://goo.gl/auzcnY) when they fill their application form.
 
-
 ### Instructors
 **Allegra Via** (ELIXIR-IIB Training Coordinator, IBPM-CNR, IT)<br>
 **Jessica Lindvall** (ELIXIR-SE Training Coordinator, NBIS, SE)<br>
-
 
 ### Organisers
 **Ivan Mičetić**, University of Padua, ELIXIR-IIB, IT (Local Organiser)<br>
@@ -76,10 +66,8 @@ There is no course attendance fee. The participants will need to bear their trav
 **Allegra Via**, IBPM-CNR, ELIXIR-IIB, IT<br>
 **Loredana Le Pera**, IBIOM/IBPM-CNR, ELIXIR-IIB, IT 
 
-
 ### Contact
 For all kinds of queries, please contact us at <elixir.ita.training@gmail.com>. 
-
 
 ### Description - Course materials
 The course is made up of four sessions, covering:
@@ -87,7 +75,6 @@ The course is made up of four sessions, covering:
 * [Teaching techniques that can be used to enhance learner engagement and participation](https://github.com/TrainTheTrainer/ELIXIR-EXCELERATE-TtT/blob/master/TtT_session_2.md)
 * [Lesson, course, and materials design](https://github.com/TrainTheTrainer/ELIXIR-EXCELERATE-TtT/blob/master/TtT_session_3.md)
 * [Assessment and feedback in training and teaching](https://github.com/TrainTheTrainer/ELIXIR-EXCELERATE-TtT/blob/master/TtT_session_4.md)
-
 
 ### Target Audience
 Whoever is interested in becoming a teacher or a better one.
@@ -105,13 +92,11 @@ If you have questions like the following ones, this course may be very helpful t
 * How can I become a better teacher?
 * Etc.
 
-
 ### Learning Objectives:  
  * To get acquainted with Learning principles and how they apply to training
  * To be able to select and utilise training techniques that can be used to enhance learner engagement and participation
  * To learn how to use assessment and feedback in training
  * To learn about session, course, and materials design
-
 
 ### Learning Outcomes:
  * Learners can name learning principles that a good teacher/instructor should have in mind
@@ -119,7 +104,6 @@ If you have questions like the following ones, this course may be very helpful t
  * Learners can design a training session and a course
  * Learners can develop assessment questionnaires
  * Learners can enumerate types of materials needed for each part of a training session or course
-
 
 ## Programme
 
@@ -193,7 +177,6 @@ If you have questions like the following ones, this course may be very helpful t
  <td height="50"><b>[Session 4]: </b>Assessment and feedback in training</td>
 </tr>
 </table>
-
 
 <h3>ELIXIR-IIB member institutes</h3>
 <ol>

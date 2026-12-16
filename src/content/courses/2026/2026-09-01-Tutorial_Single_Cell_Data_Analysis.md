@@ -12,7 +12,7 @@ mode: onsite
 location:
   venue: Sapienza University of Rome
   city: Rome
-  postalCode: 00185
+  postalCode: '00185'
   country: Italy
   display: Sapienza University of Rome
 organizers:
@@ -43,9 +43,7 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ![young-SIS](/site/images/2026/ysis.jpeg)
-
 
 ## Course Description
 
@@ -53,60 +51,42 @@ The course introduces the statistical foundations of single-cell data analysis, 
 
 This is a satellite event organised by 21st International Conference on Computational Intelligence methods for Bioinformatics and Biostatistics (CIBB) [link](https://cibb2026.teralab.ai/)
 
-
-
 ## Important Dates
 
 - Tutorial date: **1 September 2026**
-
-
 
 ### Venue
 
 Sapienza University of Rome <br>
 Piazzale Aldo Moro 5, 00185 Rome, Italy <br>
 
-
-
 ### Fee
 
 No registration fee is required. Registration for the tutorial is separate from registration for the CIBB 2026 main conference.
 
-
-
 ### Selection procedure
 
 Seats are limited. Submission of the expression-of-interest form does not guarantee admission, but applicants on the waitlist will be contacted when registration opens and practical instructions become available.
-
-
 
 ### Instructors 
 
 - Andrea Sottosanti, Department of Statistical Sciences, University of Padova, Italy
 - Dario Righelli, Department of Biology, University of Padova, Italy
 
-
-
 ### Organizers
 
 - young-SIS, the young group of the Italian Statistical Society
 - CIBB 2026
 
-
-
 ## Contacts
 
 For conference-related queries, please contact: [cibb2026@uniroma1.it](mailto:cibb2026@uniroma1.it)
-
-
 
 ### Target Audience
 
 - PhD students
 - Master's Students
 - Post-Doc research scientists
-
-
 
 ### Learning Outcomes
 
@@ -117,8 +97,6 @@ By the end of the tutorial, participants will be able to:
 - Perform clustering and cell type identification using both supervised and unsupervised methods
 - Run differential expression analysis while appropriately controlling the type I error
 - Conduct a complete analytical workflow in R using the Bioconductor SingleCellExperiment framework
-
-
 
 ### Resources and tools covered
 
@@ -131,19 +109,13 @@ By the end of the tutorial, participants will be able to:
 - SingleR
 - Count Splitting
 
-
-
 ### Prerequisites
 
 Familiarity with R and basic statistical concepts is recommended. Participants must bring their own laptop. The list of required R packages and libraries will be provided before the tutorial.
 
-
-
 ## Registration form
 
 [Register Here](https://cibb2026.teralab.ai/satellite-events/statistical-principles-and-practice-of-single-cell-data-analysis/form/)
-
-
 
 ## Programme
 

@@ -19,38 +19,30 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_elixir_italy.jpg" alt="logo_elixir_italy" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/Logo_Excelerate_EU-flag-acknowledgement.webp" alt="Logo_Excelerate_EU-flag-acknowledgement" loading="lazy" decoding="async" /></figure>
 
-<br>
 ELIXIR-EXCELERATE in collaboration with ELIXIR-IIB is pleased to announce a Train the Trainer (TtT) event.
-<br>
 
 ## Important dates
 <b>Course date:</b> 27-28 September, 2018
 
 We will accept a maximum of **20** participants. Priority will be given to candidates from Elixir-IIB and ELIXIR nodes. Notifications of acceptance will be sent shortly after the application, which will remain open until we reach 20 participants.
 
-
 ## Venue
 [Department of Biochemical Sciences "A. Rossi Fanelli"](http://dsb.uniroma1.it/) - Sapienza University of Rome<br>
 Viale Regina Elena, 332, 00185 Roma, IT
 
-
 ## Fee
 There is no course attendance fee. The participants will need to bear their travel, hotel (if any) and meal costs. Candidates from ELIXIR nodes might apply for an [ELIXIR Staff Exchange Programme Travel Grant](https://goo.gl/auzcnY) when they fill their application form.
-
 
 ## Instructors
 **Allegra Via** (Training Coordinator Elixir-IIB, IBPM-CNR)<br>
 **Patricia Palagi** (Training Coordinator Elixir-Switzerland, SIB)<br>
 
-
 ## Local organisers
 **Loredana Le Pera**, IBIOM-CNR, IBPM-CNR, Roma, IT<br>
 **Allegra Via**, IBPM-CNR, Roma, IT<br>
-
 
 ## Description
 The course is made up of four sessions, covering:
@@ -60,9 +52,7 @@ The course is made up of four sessions, covering:
 * Assessment and feedback in training and teaching
 * Lesson, course, and materials design
 
-
 ### [Application form](https://goo.gl/forms/aQSgdYwQydUnW6j22)
-<br>
 
 ### Target Audience
 Whoever is interested in becoming a teacher or a better one.
@@ -79,14 +69,12 @@ If you have questions like the following ones, this course may be very helpful t
 * What works in a classroom and what doesn't?
 * How can I become a better teacher?
 * Etc.
-<br>
 
 ### Learning Objectives:  
  * To get acquainted with Learning principles and how they apply to training
  * To be able to select and utilise training techniques that can be used to enhance learner engagement and participation
  * To learn how to use assessment and feedback in training
  * To learn about session, course, and materials design
-<br>
 
 ### Learning Outcomes:
  * Learners can name learning principles that a good teacher/instructor should have in mind
@@ -94,8 +82,6 @@ If you have questions like the following ones, this course may be very helpful t
  * Learners can design a training session and a course
  * Learners can develop assessment questionnaires
  * Learners can enumerate types of materials needed for each part of a training session or course
-
-
 
 # Programme
 

@@ -19,8 +19,4 @@ schemaType: Event
 bioschemas: false
 archived: true
 ---
-
 [ELIXIR Biohackathon 2022](https://www.biohackathon-europe.org/index.html)
-
-
-<br>

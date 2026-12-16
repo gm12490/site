@@ -31,27 +31,19 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ![Banner](/site/images/2025/Banner_loghi_scRNA.webp)
 ![logo_IBIOM](/site/images/2025/logo_IBIOM.png)
 ![logo_uniba](/site/images/2025/logo_uniba.png)
 
-
 ## Course Description
 
 This course offers a comprehensive introduction to single-cell RNA sequencing (scRNA-seq) data analysis using open-source tools, with a focus on the rCASC package [https://github.com/kendomaniac/rCASC](https://github.com/kendomaniac/rCASC). Participants will delve into experimental design principles, quality control for single-cell sequence outputs, and data reduction and clustering techniques to identify cell subpopulations. The course also offers an overview of the computational theory behind scRNA-seq tools, empowering participants to make informed decisions during analysis. Practical, hands-on sessions will allow attendees to work with real datasets and integrate results to extract meaningful biological insights.
-
-
-
 
 ## Important Dates
 
 - Deadline for applications: **20th January 2025**
 - Chosen participants will be notified by: 27th January 2025  
 - Course date: **10-12 February 2025**
-
-
-
 
 ### Venue
 
@@ -61,35 +53,24 @@ University of Bari Aldo Moro [google maps link](https://maps.app.goo.gl/jsjYKkhY
 Via Orabona 4
 70125 Bari, Italy
 
-
-
 ### Fee 
 
 The course includes a fee of **150 Euros for academic attendees** and **400 Euros for industry professionals**. Participants are expected to pay their own travel and accommodation costs (if any).
-
-
 
 ### Selection  
 
 A maximum of **20 candidates** will be selected on a **first-come- first-served basis**. Selected participants will be notified by **27th January 2025**.
 
-
-
 ### Instructors 
-
 
 - Raffaele Calogero, University of Turin, Italy  
 - Luca Alessandrì, University of Turin, Italy
-
-
 
 ### Helpers
 
 - Ernesto Picardi, University of Bari, Italy  
 - Adriano Fonzino, University of Bari, Italy  
 - Pietro D’Addabbo, University of Bari, Italy 
-
-
 
 ### Scientific/Organising committee
 
@@ -100,8 +81,6 @@ A maximum of **20 candidates** will be selected on a **first-come- first-served 
 - Francesca De Leo, CNR, Bari, Italy  
 - Graziano Pesole, University of Bari, Italy
 
-
-
 ### Organising secretary
   
 - Marilena D’Ambrosio, CNR, Bari, Italy  
@@ -109,19 +88,13 @@ A maximum of **20 candidates** will be selected on a **first-come- first-served 
 - Gianmarco Pascarella - CNR, Italy (ELIXIR-IT Training Platform)
 - Irene Artuso, ISS, Rome, Italy (ELIXIR-IT Training Platform)
 
-<br>
-
 ## Contact 
 
 For all kinds of queries, please contact the Local Organizers at: [elixir.it.iib@gmail.com](mailto:elixir.it.iib@gmail.com) 
 
-
-
 ### Target audience
 
 A maximum of 20 candidates will be selected. The workshop is suitable for life scientists who are new to single cell gene expression technology data analysis. It is open to PhD and Post-Doc research scientists, as well as team leaders and PIs. No prior knowledge of statistics or computing skills is required. However, a basic understanding of R programming is preferred. Prior knowledge of single-cell sequencing technologies is required. 
-
-
 
 ### Aims of the workshop 
 
@@ -129,13 +102,9 @@ A maximum of 20 candidates will be selected. The workshop is suitable for life s
 - Guide participants through quality control, data reduction, and clustering methods for scRNA-seq data.   
 - Provide hands-on experience to develop practical analysis skills and enable the extraction and interpretation of biological insights from scRNA-seq datasets.
 
-
-
 ### Resources and tools covered
 
 rCASC package for scRNA-seq analysis ([https://github.com/kendomaniac/rCASC](https://github.com/kendomaniac/rCASC))
-
-
 
 ### Learning Outcomes
 
@@ -148,19 +117,13 @@ By the end of this course, participants will be able to:
 * Annotate cell types  
 * Performe batch correction and experiment integration on scRNA-seq data.
 
-
-
 ### Course prerequisites
 
 Before starting the course, participants are requested to follow a brief and simple course on R, approximately 4 hours. The video lessons and lesson pdfs with exercises are available at [https://bit.ly/47XmDwx](https://bit.ly/47XmDwx) 
 
-
-
 ## Registration
 
 [Application Form](https://forms.gle/Aj9VaxdkBhwFEZnB8)
-
-
 
 ## Programme
 

@@ -35,8 +35,4 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 [Advanced Training Course in Bioinformatics](https://sites.google.com/uniroma1.it/cafbioinfo-eng/home?authuser=0)
-
-
-<br>

@@ -12,7 +12,7 @@ mode: onsite
 location:
   venue: Sapienza University of Rome
   city: Rome
-  postalCode: 00185
+  postalCode: '00185'
   country: Italy
   display: Sapienza University of Rome
 organizers:
@@ -44,9 +44,7 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ![Young InfoLife](/site/images/2026/InfoLife.jpeg)
-
 
 ## Course Description
 
@@ -58,33 +56,22 @@ This tutorial is designed to guide participants through a complete reverse-engin
 
 This is a satellite event organised by 21st International Conference on Computational Intelligence methods for Bioinformatics and Biostatistics (CIBB) [link](https://cibb2026.teralab.ai/)
 
-
-
-
 ## Important Dates
 
 - Tutorial date: **1 September 2026**
-
-
 
 ### Venue
 
 Sapienza University of Rome <br>
 Piazzale Aldo Moro 5, 00185 Rome, Italy <br>
 
-
-
 ### Fee
 
 No registration fee is required. Registration for the tutorial is separate from registration for CIBB 2026 and is not required to attend the main conference.
 
-
-
 ### Selection procedure
 
 Seats are limited.
-
-
 
 ### Instructors 
 
@@ -92,22 +79,16 @@ Seats are limited.
 - Grete Francesca Privitera, Università degli Studi di Catania
 - Roberto Pagliarini, Università degli Studi di Udine
 
-
-
 ### Organizers
 
 - Young InfoLife
 - CIBB 2026
-
-
 
 ### Target Audience
 
 - PhD students
 - Master's Students
 - Post-Doc research scientists
-
-
 
 ### Learning Outcomes
 
@@ -118,8 +99,6 @@ By the end of the tutorial, participants will be able to:
 - Apply computational methods for regulatory network inference, including correlation-based, mutual information-based, and regression-based approaches
 - Evaluate the quality of inferred networks using metrics such as precision, recall, AUROC, and AUPRC
 - Critically interpret the results and recognise the main limitations of reverse engineering from omics data
-
-
 
 ### Materials
 
@@ -134,19 +113,13 @@ The organizers will provide:
 
 Materials may be shared before the event to allow participants to review background concepts, set up their working environment, and become familiar with the task.
 
-
-
 ### Prerequisites
 
 No prior experience with gene regulatory networks is required. Familiarity with basic data analysis and scripting is recommended.
 
-
-
 ## Registration form
 
 [Register Here](https://cibb2026.teralab.ai/satellite-events/reverse-engineering-gene-regulatory-networks/form/)
-
-
 
 ## Programme
 

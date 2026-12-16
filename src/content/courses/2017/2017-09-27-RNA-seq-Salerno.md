@@ -19,18 +19,14 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_elixir_italy.jpg" alt="logo_elixir_italy" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_unisalerno.png" alt="Logo_unisalerno" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_genomix4life.png" alt="Logo_genomix4life" loading="lazy" decoding="async" /></figure>
-
-<br>
 
 **IMPORTANT DATES** for this Training course:
 
 - Deadline for applications: 11 Sep 2017
 - Course date: 27-29 Sep 2017
-<br>
 
 **VENUE:**
 Campus di Fisciano, University of Salerno, Via Giovanni Paolo II n. 132, 
@@ -43,7 +39,6 @@ Campus di Fisciano, University of Salerno, Via Giovanni Paolo II n. 132,
 
 SUGGESTED ACCOMMODATIONS:
 A limited number of rooms will be availables at the venue (costs 20 EUR/night). Please contact -->
-<br>
 
 **FEE:** 
 The fee will cover attendance to lectures and practicals, coffee breaks and lunches. The participants are expected to pay their own travel and accommodation costs:
@@ -51,14 +46,12 @@ The fee will cover attendance to lectures and practicals, coffee breaks and lunc
 - other candidates: **160 euros**
 
 A maximum of **25** candidates will be accepted. Selection will start on **July 20th** and those with an adequate profile will be accepted immediately. 
-<br>
 
 ### Instructors
 - [**Fabrizio Ferré**](https://www.unibo.it/sitoweb/fabrizio.ferre) - Dept. of Pharmacy and Biotechnology, University of Bologna, Italy.
 - **Loredana Le Pera** - Center for Life Nano Science@Sapienza, IIT, Roma, Italy.
 - [**Giorgio Giurato**](http://www.labmedmolge.unisa.it/italiano/teamit/giorgiogiurato) - Lab. of Molecular Medicine and Genomics and Genomix4Life srl, University of Salerno.
 - **Allegra Via** - ELIXIR-IIB Training Coordinator, IBPM-CNR, Italy. 
-<br>
 
 ### Organisers 
 - Anna Marabotti (ELIXIR-IIB Training Team and University of Salerno, Italy)
@@ -66,7 +59,6 @@ A maximum of **25** candidates will be accepted. Selection will start on **July 
 - Alessandro Weisz (Lab. of Molecular Medicine and Genomics, Department of Medicine, University of Salerno, Italy)
 - Loredana Le Pera (ELIXIR-IIB Training Team and CLNS@Sapienza, IIT, Italy) 
 - Allegra Via (ELIXIR-IIB Training Coordinator, IBPM-CNR, Italy)
-<br>
 
 ### Course Description
 Next-generation sequencing (NGS) of RNA libraries (RNA-Seq) has become increasingly common and it largely replaced microarray technology for gene expression profiling. The aim of this course is to get a deeper understanding of RNA-Seq experiments, providing a theoretical introduction to the data processing steps, together with practical sessions illustrating the use of the most popular data analysis tools. The classroom size is limited to **25** participants to optimize the learning and the interaction with the instructors. Starting from the raw sequenced data coming from different phenotypical samples (e.g disease vs healthy control samples), genes which are differentially expressed between the two conditions are determine. Some strategies are illustrated for detecting alternative splicing products, predicting novel isoforms and gene fusion events. Some methods for downstream analysis are described to give insight into how biological knowledge can be generated from RNA-Seq experiments. A lecture on single-cell RNA-Seq will provide an idea of how transcriptome data from individual cells is now emerging as a powerful tool, allowing the study of cell-to-cell gene expression heterogeneity in the same tissue. 
@@ -84,7 +76,6 @@ Students will gain an understanding of:
 
 ### Target audience
 This course is aimed at PhD students and young researchers in the life science and computational biology field who are planning to use RNA-seq data and are looking for the best practices to analyze these types of data. Basic knowledge of UNIX/Linux operative system and the BASH command line is desirable; however, on the first day of the course, a practical tutorial will provide an introduction about shell usage and common commands. To apply for the course please fill in the application form, which includes a questionnaire; participants will be selected according to their profile and to their answers to the questionnaire. 
-<br>
 
 ### Learning outcomes
 After this course participants should be able to:
@@ -104,10 +95,7 @@ After this course participants should be able to:
 ### Course prerequisites
 A basic understanding of molecular biology and transcriptomics is assumed. A basic knowledge of Linux (shell usage, common commands) and familiarity with elementary statistics are beneficial, but not essential. 
 
-
 ### [Application Form](https://goo.gl/forms/MCGI3C7HrLgNjFHy1) 
-
-
 
 ### Programme
  
@@ -263,8 +251,6 @@ Course materials available from the github repository:<br>
    <td colspan="3" height="50">  Final wrap-up and feedback </td>
 </tr>
 </table>
-
-<br>
 
 <h3>ELIXIR-IIB member institutions</h3>
 <ul>

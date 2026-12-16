@@ -19,12 +19,10 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/Logo_elixir_switzerland.png" alt="Logo_elixir_switzerland" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/Logo_SIB.jpg" alt="Logo_SIB" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_excelerate_whitebackground.png" alt="Logo_excelerate_whitebackground" loading="lazy" decoding="async" /></figure>
 
-<br>
 ELIXIR-CH in collaboration with ELIXIR-EXCELERATE and ELIXIR Italy are pleased to announce a Train the Trainer (TtT) event.
 
 ## Important dates
@@ -52,9 +50,7 @@ The course is made up of four sessions, covering:
 * [Assessment and feedback in training and teaching](https://github.com/TrainTheTrainer/EXCELERATE-TtT/blob/master/TtT_session_3.md)
 * [Lesson, course, and materials design](https://github.com/TrainTheTrainer/EXCELERATE-TtT/blob/master/TtT_session_4.md)
 
-<br>
 ### [Application form](https://goo.gl/forms/RMm1PgFffkpYyJX12)
-<br>
 
 ### Target Audience
 Whoever is interested in becoming a teacher or a better one.
@@ -84,8 +80,6 @@ If you have questions like the following ones, this course may be very helpful t
  * Learners can design a training session and a course
  * Learners can develop assessment questionnaires
  * Learners can enumerate types of materials needed for each part of a training session or course
-
-
 
 # Preliminary Programme
 

@@ -24,8 +24,4 @@ schemaType: Event
 bioschemas: true
 archived: true
 ---
-
 [ELIXIR IIB Dissemination-Outreach Webinar](https://www.cnr.it/it/evento/17404)
-
-
-<br>

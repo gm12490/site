@@ -19,11 +19,9 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/logo_iib.png" alt="logo_iib" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2019/Logo_tigem.png" alt="Logo_tigem" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/IGB-logo.jpg" alt="Logo_IGB_CNR" loading="lazy" decoding="async" /></figure>
-
 
 <!-- <a href="https://github.com/ELIXIR-IIB-training/POPGEN2018">Go to the course material on git</a>
 -->
@@ -34,7 +32,6 @@ This 3-day course aims to provide an overview of a complete Single-Cell RNA sequ
 -       A theoretical overview of all existing methods to perform Single-Cell RNA sequencing libraries with a focus on individual features and weaknesses;<br>
 -       A practical hands-on laboratory training to produce 10X Genomics 3’ Single-Cell RNA sequencing libraries;<br>
 -       A practical bioinformatics training that will provide guidelines and tools to process and analyze Single-Cell RNA sequencing libraries from raw sequences to visualization.<br>
-<br>
 
 ## Important Dates
 <b>Deadline for applications:</b> 16 March  2019 <br>
@@ -42,23 +39,18 @@ This 3-day course aims to provide an overview of a complete Single-Cell RNA sequ
 <b>Payment deadline:</b> 10 April 2019<br>
 <b>Course date:</b> 07-09 May 2019<br>
 
-
 ## Venue
 Telethon Institute of Genetics and Medicine (TIGEM)<br>
 Via dei Campi Flegrei, 34<br>
 80078 Pozzuoli (NA) - Italy<br>
 [www.tigem.it](http://www.tigem.it)
-<br>
 
 ## Registration fee: <br>
 ### Academic 350€ - Non-academic 500€ 
 Registration fee includes course material, coffee breaks, lunchs and dinner buffets, transfer from the partner hotels. A maximum of **25** candidates will be accepted in the course. Priority will be given to candidates from ELIXIR-IIB member institutions (see the list at the bottom) and ELIXIR nodes. Incomplete applications or applications for only parts of the course will not be accepted.<br>
-<br>
-
 
 ## Travel Grants
 Five travel grants of  EUR 200 will be available for candidates that will be accepted. If you are interested in applying for a travel grant please state it in the application form.
-<br>
 
 ## Accomodation
 We suggest the three options listed below for acccomodation. Transfer between hotels and the course venue will be available for free.
@@ -69,16 +61,10 @@ We suggest the three options listed below for acccomodation. Transfer between ho
 | Miramare       | www.miramareresidence.com   | TIGEMMAY19   | 66 EUR                         | 71 EUR                              |
 | Maison Toledo  | www.maisontoledopozzuoli.it | TIGEMMAY19   | 80 EUR                               | 80 EUR                              |
 
-
-
-
 ## Selection criteria
 The requirement for this course is knowledge of RNA-sequencing theory and practice. Participants will be selected based on a solid background in RNA sequencing. Applicants already working on a research project that involves single-cell sequencing will be given priority.
-<br>
-
 
 ## [Application form](https://goo.gl/forms/NutD8Lv3dp7sAbto1)
-<br>
 
 ## Speakers
 
@@ -91,23 +77,17 @@ The requirement for this course is knowledge of RNA-sequencing theory and practi
 **Annamaria Carissimo** - National Research Council, Naples, IT<br>
 **Gennaro Gambardella** - TIGEM, Pozzuoli (NA), IT <br>
 **Francesco Panariello** - TIGEM, Pozzuoli (NA), IT <br>
-<br>
 
 ## Abstract guidelines
 Participants will be required to submit an abstract (max 1500 characters). Abstracts should describe participants’ research projects. Applications without abstract will not be considered.
-<br>
-
 
 ## Organisers
 **Davide Cacchiarelli** (TIGEM & University of Naples “Federico II”, IT)<br>
 **Vincenza Colonna** (CNR-IGB, Naples, IT)<br>
 [**ELIXIR-IIB Training Platform**](https://elixir-iib-training.github.io/website/)
-<br>
-
 
 ## Contact
 Barbara Zimbardi and Marica Giovannini <course2019@tigem.it><br>
-<br>
 
 ## Link to course material 
 
@@ -247,11 +227,6 @@ Pdf of lectures can be found [here](https://elixir-iib-training.github.io/2019-0
    <td colspan="3">Dinner Buffet</td>
 </tr>
 </table>
-
-
-
-
-
 
 <h3>ELIXIR-IIB member institutions</h3>
 

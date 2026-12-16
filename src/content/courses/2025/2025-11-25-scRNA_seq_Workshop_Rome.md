@@ -30,26 +30,20 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ![Funding_Rome_technopole_logo](/site/images/2025/barra_loghi_rome_technopole_Bianco.jpg)
 
 ![ISS_Logo](/site/images/2025/Logo_ISS.png)   ![IIB_ELIXIR_LOGO](/site/images/2025/IIB_ELIXIR_col.png)
 
-
-
 ## Course Description
 
 This course offers a comprehensive introduction to single-cell RNA sequencing (scRNA-seq) data analysis using open-source tools, with a focus on the rCASC package [https://github.com/kendomaniac/rCASC](https://github.com/kendomaniac/rCASC). Participants will delve into experimental design principles, quality control of single-cell sequencing outputs, and data reduction and clustering techniques to identify cell subpopulations. The course also provides an overview of the computational theory behind scRNA-seq tools, empowering participants to make informed methodological decisions during analysis. Hands-on sessions will allow attendees to work with real datasets and integrate results to extract meaningful biological insights. 
-<br>
-This course is organised by Spoke 3 within the framework of the [“Rome Technopole Innovation Ecosystem” project](https://www.rometechnopole.it/).
-<br>
 
+This course is organised by Spoke 3 within the framework of the [“Rome Technopole Innovation Ecosystem” project](https://www.rometechnopole.it/).
 
 ## Important Dates
 
 - Deadline for applications: **20 Nov 2025**
 - Course date: **25-28 November 2025**
-<br>
 
 ### Venue
 
@@ -57,12 +51,9 @@ Sapienza Università di Roma, Dep. of "Chimica e Tecnologie del Farmaco", P.le A
 Aula D - Informatica - II Piano Edifico CU019 
 [google link](https://maps.app.goo.gl/v7jWDZNZygiK6pqP7)
 
-<br>
-
 ### Fee 
 
 The course is free of charge. Participants are expected to cover their own travel and accomodation expenses (if any).
-<br>
 
 ### Selection  
 
@@ -73,12 +64,10 @@ A maximum of **15 participants** will be selected on a first-come, first-served 
 - Raffaele Calogero, University of Turin, Italy  
 - Luca Alessandrì, University of Turin, Italy
 - Valentina Libri, Istituto Superiore di Sanità (ISS) - FAST, Rome, Italy
-<br>
 
 ## Helpers
 
 - Dario Cannella, University of Rome, Italy
-<br>
 
 ### Scientific/Organising committee
 
@@ -87,36 +76,29 @@ A maximum of **15 participants** will be selected on a first-come, first-served 
 - Allegra Via, Sapienza University of Rome, Italy (ELIXIR-IT Training Platform)
 - Rino Ragno, Sapienza University of Rome, Italy (ELIXIR-IT LTeC)
 - Giacinto Donvito, INFN, Bari, Italy (ELIXIR-IT Compute Platform)
-<br>
 
 ### Organising secretary
   
 - Gianmarco Pascarella - CNR, Italy (ELIXIR-IT Training Platform)
 - Irene Artuso, Istituto Superiore di Sanità (ISS), Rome, Italy (ELIXIR-IT Training Platform)
-<br>
 
 ## Contact 
 
 For any queries, please contact the Local Organisers at: [elixir.ita.training@gmail.com](mailto:elixir.ita.training@gmail.com) 
 
-<br>
-
 ### Target audience
 
 This course is aimed at life science researchers, students, principal investigators (PIs), and industry professionals interested in analysing single-cell RNA-seq data. No prior knowledge of statistics or advanced computing is required. However, **a basic understanding of R programming** and **bioinformatics concepts** is preferred. **Prior knowledge of single-cell sequencing technologies** is also required.
-<br>
 
 ### Aims of the workshop 
 
 - Introduce the principles and importance of designing effective scRNA-seq experiments.   
 - Guide participants through quality control, data reduction, and clustering methods for scRNA-seq data.   
 - Provide hands-on experience to develop practical analysis skills and extract meaningful biological insights from scRNA-seq data.
-<br>
 
 ### Resources and tools covered
 
 rCASC package for scRNA-seq analysis ([https://github.com/kendomaniac/rCASC](https://github.com/kendomaniac/rCASC))
-<br>
 
 ### Learning Outcomes
 
@@ -127,13 +109,11 @@ By the end of this course, participants will be able to:
 * Identify genes driving cluster formation.  
 * Annotate cell types  
 * Perform batch correction and experiment integration on scRNA-seq data.
-<br>
 
 ### Course prerequisites
 
 Before starting the course, participants are requested to complete a short introductory R programming module (~4 hours). The video lessons and PDFs with exercises are available at [https://bit.ly/47XmDwx](https://bit.ly/47XmDwx).
 Participants are also expected to bring their own laptop for the hands-on sessions.
-<br>
 
 ### Learning assessment
 
@@ -146,7 +126,6 @@ At the end of the event, participants who request it will receive a certificate 
 ## Registration
 
 ### [Application Form](https://forms.gle/rjqURTQumDNysC9p7)
-
 
 ## Preliminary Programme
 
@@ -276,6 +255,5 @@ At the end of the event, participants who request it will receive a certificate 
     <td height="50">Exercises</td>
   </tr>
 </table>
-
 
 ![Single-Cell_Omics_Logo](/site/images/2025/sco.png)![BITS_Logo](/site/images/2025/BITSLogo.jpg)![Infolife](/site/images/2025/Logo_infolife.jpg)

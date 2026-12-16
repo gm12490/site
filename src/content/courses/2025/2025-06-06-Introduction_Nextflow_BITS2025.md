@@ -41,10 +41,7 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ![Banner](/site/images/2024/Banner_CNR.webp)
-
-
 
 ## Course Description 
 
@@ -56,40 +53,28 @@ You will also be introduced to nf-core, a community effort to develop and mainta
 
 The second part of the course explores the more advanced features of the Nextflow language and runtime. You will learn how to use them to write efficient and scalable data-intensive workflows.
 
-
-
 ## Important Dates
 
 - Deadline for applications: **6th June 2025**. Priority will be given to BITS2025 registered participants that will apply by 26th May 2025.
 - Participants will be notified immediately for acceptance to the course, while places last
 - Course date: **10-11 June 2025**
 
-
-
 ### Venue
 
 University “Federico II” Naples,  [Facoltà di Biotecnologie](https://g.co/kgs/mGZAEVM). Via Tommaso De Amicis, 95, 80131 Napoli.
-
-
 
 ### Fee
 
 The course does not include a fee, but the participants are expected to pay their own travel and accommodation costs (if any).
 
-
-
 ### Selection procedure
 
 A maximum of 30 participants will be selected on a first-come - first-served basis. Selected participants will be notified immediately for acceptance to the course, while places last, and in any case no later than 6th June 2025.
-
-
 
 ### Instructors 
 
 - Júlia Mir Pedrol, Centre for Genomic Regulation (CRG), The Barcelona Institute of Science and Technology, Barcelona,  Spain
 - Jose Espinosa-Carrasco, Centre for Genomic Regulation (CRG), The Barcelona Institute of Science and Technology, Barcelona, Spain
-
-
 
 ### Organizers and Instructors
 
@@ -97,21 +82,15 @@ A maximum of 30 participants will be selected on a first-come - first-served bas
 - Margherita Mutarelli, Istituto di Scienze Applicate e Sistemi Intelligenti "Eduardo Caianiello" ISASI-CNR, Italy
 - Teresa Colombo, Institute of Molecular Biology and Pathology, IBPM-CNR, ELIXIR-IT Training Platform, Italy
 
-
-
 ## Contacts
 
 For all kinds of queries, please contact the organisers Anna Marabotti at: 
 [amarabotti@unisa.it](mailto:amarabotti@unisa.it) or Margherita Mutarelli at: [margherita.mutarelli@isasi.cnr.it](mailto:margherita.mutarelli@isasi.cnr.it) 
 
-
-
 ### Target Audience
 
 The workshop is open to anyone who wants to learn about the Nextflow programming language and wants to be able to build their own Nextflow pipelines.
 The second day (Advanced Nextflow) is for those who have attended the first day (Hello Nextflow) or who already have a good knowledge of Nextflow and can already build basic pipelines with it.
-
-
 
 ### Aims of the course
 
@@ -121,14 +100,10 @@ The second day (Advanced Nextflow) is for those who have attended the first day 
 - Learn the advanced features of Nextflow
 - Be able to write efficient and scalable, more complex, workflows
 
-
-
 ### Resources and tools covered
 
 - Nextflow
 - nf-core
-
-
 
 ### Learning Outcomes
 
@@ -136,8 +111,6 @@ By the end of this course, the participants will be able to:
 - Write their own Nextflow pipelines
 - Contribute to nf-core
 - Write efficient and scalable pipelines
-
-
 
 ### Prerequisites
 
@@ -152,13 +125,9 @@ For the second day of the course, participants are expected to:
 - All of the above
 - Have a good knowledge of Nextflow, or have attended the first day of the course.
 
-
-
 ## Registration
 
 [Application Form](https://forms.gle/EjAi9xGfHpCnb1WA8)
-
-
 
 ## Programme
 

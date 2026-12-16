@@ -12,7 +12,7 @@ mode: onsite
 location:
   venue: LID Laboratory, Fourth Floor, Statistics Building (CU002), Sapienza University of Rome
   city: Rome
-  postalCode: 00185
+  postalCode: '00185'
   country: Italy
   display: LID Laboratory, Fourth Floor, Statistics Building (CU002), Sapienza University of Rome
 organizers:
@@ -41,9 +41,7 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ![SIIAM](/site/images/2026/siiam.jpeg)
-
 
 ## Course Description
 
@@ -52,13 +50,9 @@ Due to its condensed format as an intensive hacking session, this event requires
 
 This is a satellite event organised by 21st International Conference on Computational Intelligence methods for Bioinformatics and Biostatistics (CIBB) [link](https://cibb2026.teralab.ai/)
 
-
-
 ## Important Dates
 
 - Lab date: **1 September 2026**
-
-
 
 ### Venue
 
@@ -66,13 +60,9 @@ LID Laboratory, Fourth Floor <br>
 Statistics Building (CU002), Sapienza University of Rome <br>
 Piazzale Aldo Moro 5, 00185 Rome, Italy <br>
 
-
-
 ### Selection procedure
 
 Seats are limited and attendance is managed through a waiting list. Submission of the expression-of-interest form does not guarantee admission, but applicants will be contacted when registration opens and practical instructions become available.
-
-
 
 ### Instructors 
 
@@ -81,20 +71,14 @@ Seats are limited and attendance is managed through a waiting list. Submission o
 - Enrico Armiento, Pediatric Resident, Bambino Gesù Hospital, Rome, Italy
 - Bamdad Kianmehr, Data Engineer and Research Collaborator, Department of Human Neurosciences, Sapienza University of Rome, Italy
 
-
-
 ### Organizers
 
 - SIIAM, Italian Society of Artificial Intelligence in Medicine
 - CIBB 2026
 
-
-
 ## Contacts
 
 For conference-related queries, please contact: [cibb2026@uniroma1.it](mailto:cibb2026@uniroma1.it)
-
-
 
 ### Learning Outcomes
 
@@ -106,25 +90,17 @@ By the end of the lab, participants will be able to:
 - Build, test, and debug a functional prototype with support from technical and clinical mentors
 - Present the developed prototype and communicate its intended healthcare application
 
-
-
 ### Resources and tools covered
 
 - [Labs Essential Toolkit](https://github.com/petsas/Labs-Essential-Toolkit)
-
-
 
 ### Prerequisites
 
 Participants must bring their own laptop.
 
-
-
 ## Registration form
 
 [Register Here](https://cibb2026.teralab.ai/satellite-events/health-ai-labs/form/)
-
-
 
 ## Programme
 

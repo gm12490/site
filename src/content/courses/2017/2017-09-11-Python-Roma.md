@@ -19,27 +19,21 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_elixir_italy.jpg" alt="logo_elixir_italy" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_rsg_italy.jpg" alt="logo_rsg_italy" loading="lazy" decoding="async" /></figure>
-
-<br>
 
 **IMPORTANT DATES** for this Training course:
 
 - Deadline for applications: 20 Aug 2017
 - Course date: 11-15 Sep 2017
-<br>
 
 **VENUE:**
 Sapienza University of Rome, Department of Biochemical Science A. Rossi Fanelli, p.le Aldo Moro 5, 00185 Roma, Italy.
-<br>
 
 **FEE:** 
 The course does not include a fee, but the participants are expected to pay their own travel, meals and hotel costs (if any).
 
 A maximum of **20** candidates will be selected based on their research profile. Notifications of acceptance will be sent shortly after the application until we reach 20 participants. Priority will be given to candidates from ELIXIR-IIB member institutions (see the list at the bottom) and ELIXIR nodes. 
-<br>
 
 ### Instructors
 - **Allegra Via** - ELIXIR-IIB Training Coordinator, IBPM-CNR, Italy
@@ -53,7 +47,6 @@ A maximum of **20** candidates will be selected based on their research profile.
 - Veronica Morea (IBPM-CNR, Rome, Italy)
 - Allegra Via (ELIXIR-IIB Training Coordinator, IBPM-CNR, Italy)
 - Loredana Le Pera (ELIXIR-IIB Training Team, CLNS@Sapienza, Italy)
-<br>
 
 ### Course Description
 Python is an object-oriented programming language that is ideal for biological data analysis. The course will start from zero knowledge, and will introduce the participants to all the basic concepts of Python such as calculating, organizing data, reading and writing files, program logic and writing larger programs. All the examples and practical sessions will focus on solving biological problems. 
@@ -69,7 +62,6 @@ The course will be highly interactive and the students will continuously put the
 
 ### Target audience
 End-users of bioinformatics databases and tools that aim at developing hands-on capabilities for biological data analysis, ie writing their own or adapting somebody else's Python scripts in an autonomous way.
-<br>
 
 ### Learning outcomes
 By the end of the course, the participants will have a good understanding of the Python basics and will have acquired the skills to manage any type of bioinformatics database record, to manipulate data files and tables, and to run applications from scripts.
@@ -77,10 +69,7 @@ By the end of the course, the participants will have a good understanding of the
 ### Course prerequisites
 Basic familiarity with bioinformatics data resources such as Uniprot/Swiss-Prot, Blast, ENSEMBL, PDB, etc. The course is directed to biologists with little or no programming experience and aims at making them capable to use Python to autonomously manage and analyse biological data.
 
-
 ### [Application Form](https://goo.gl/forms/TVfcESvpljDQm7Tl2) 
-
-
 
 ### Programme
 
@@ -264,8 +253,6 @@ Basic familiarity with bioinformatics data resources such as Uniprot/Swiss-Prot,
    <td colspan="3" height="50"> Hackathon presentations. Expectations, outcomes, feedback. Wrap up. </td>
 </tr>
 </table>
-
-<br>
 
 <h3>ELIXIR-IIB member institutions</h3>
 <ul>

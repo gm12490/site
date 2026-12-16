@@ -50,10 +50,7 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ![ISS_Logo](/site/images/2025/Logo_ISS.png)   ![IIB_ELIXIR_LOGO](/site/images/2025/IIB_ELIXIR_col.png)
-
-<br>
 
 ## Course Description
 
@@ -67,13 +64,11 @@ The School consists of 3 consequential modules:
 
 Machine Learning (ML) is increasingly central to scientific research and finds important applications in interpreting genomic characterization data of pathogens. The main objective of this third module is to use Python to apply various ML models to genomic data from a population of pathogenic *Escherichia coli* strains. Participants will be guided through the critical analysis of evaluation metrics to select the most appropriate algorithms for predictive problems related to strain circulation and clinical associations.
 
-
 ## Important Dates 
 
 - Deadline for applications: **8 April, 2026**
 - Chosen participants will be notified by: **10 April, 2026**
 - School date: **20-24 April, 2026** 
-
 
 ### Venue
 
@@ -81,12 +76,10 @@ National Institute of Health (ISS)<br>
 Viale Regina Elena, 299<br>
 00161 Rome, Italy
 
-
 ### Fee
 
 No registration fee is required for the course itself. However, selected participants will be required to pay the [SIDiLV](https://sidilv.org/) membership fee for the year 2026 (Full fee: 50 euros; Reduced fee for under 35s: 30 euros).<br>
 Participants are expected to cover their own travel and accommodation costs.
-
 
 ### Instructors 
 
@@ -96,25 +89,20 @@ Participants are expected to cover their own travel and accommodation costs.
 - **Damiano Parrone**, Sapienza University of Rome, Italy
 - **Allegra Via**, Sapienza University of Rome, Italy
 
-
 ## Registration 
 
 [Application Form](https://forms.gle/XVpyk4CMMJWdQQjx8)
-<br>
 
 A maximum of **20** candidates will be selected. Priority will be given to those who attended the **Intermediate Module in 2024**. Selection will be based on the order of registration and the prerequisites declared in the application form. 
 Notifications of acceptance will be sent by **10 April, 2026**.
-
 
 ### Prerequisites
 
 This Advanced Module is a follow-up to the previous modules of the School. It assumes solid intermediate Python programming skills and experience with genomic data analysis. The course is highly practical and based on exercises with real datasets; participants **must bring their own laptop**.
 
-
 ### Target audience
 
 Research scientists, veterinarians, and health professionals at any stage of their career who are applying (or planning to apply) Machine Learning to genomic data.
-
 
 ### Learning Outcomes
 
@@ -130,7 +118,6 @@ At the end of the course, participants will be able to:
 - Recognize and manage the main ML issues (overfitting, data leakage, class imbalance)
 - Critically interpret model results and contextualize them with respect to the biological problem of interest
 
-
 ### Organisers
 
 - [**SIDiLV**](https://sidilv.org/)
@@ -140,7 +127,6 @@ At the end of the course, participants will be able to:
 - **Loredana Le Pera** - ELIXIR Italy (Training Platform)/National Institute of Health (ISS), Italy
 - **Allegra Via** - ELIXIR Italy (Training Platform)/Sapienza Univ. of Rome, Italy
 
-
 ### Helpers
 
 - **Andrea Cacioppo**, National Institute of Health (ISS), Italy
@@ -148,18 +134,10 @@ At the end of the course, participants will be able to:
 - **Arnold Knijn**, Dep. of Food Safety, Nutrition and Veterinary Public Health, National Institute of Health (SANV - ISS), Italy
 - **Gianmarco Pascarella**, ELIXIR Italy (Training Platform)/CNR, Italy
 
-
 ## Contact
 For any type of inquiry, please feel free to contact [valeria.michelacci@iss.it](mailto:valeria.michelacci@iss.it)
 
-
-
-
-
 ## Programme
-
-<br>
-
 
 <table border="1" width="100%">
    <tr>

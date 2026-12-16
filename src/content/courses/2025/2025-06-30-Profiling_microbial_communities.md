@@ -46,12 +46,9 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ## Course Description 
 
 This training course focuses on the study of the microbiota using Next Generation Sequencing (NGS) techniques. The course will introduce DNA metabarcoding and shotgun metagenomics and illustrate the major computational tools for the analysis of metagenomic data. In addition, the course will provide an introduction to Machine Learning methods applied to the analysis of metagenomic data. The course will include both a theoretical introduction to the topics and practical sessions with real data.
-
-
 
 ## Important Dates
 
@@ -59,33 +56,23 @@ This training course focuses on the study of the microbiota using Next Generatio
 - Chosen participants will be notified by: **31st May 2025**
 - Course date: **30 June - 4 July 2025**
 
-
-
 ### Venue
 
 University of Bari “Aldo Moro” <br>
 Aula 4, [“Vecchi Istituti Biologici”](https://maps.app.goo.gl/8vMErM9DugHk55QGA), Campus Ernesto Quagliarello, via  Orabona 4, 70126, Bari. <br>
 The closest Campus entrance is on Via Giovanni Amendola 165/A
 
-
-
 ### Fee
 
 The course includes a fee of 250 Euros for academic attendees and 350 Euros for industry professionals, covering lunches and coffee breaks. Participants are expected to pay their own travel and accommodation costs (if any).
-
-
 
 ### Selection procedure
 
 A maximum of 25 candidates will be selected on a first-come first-served basis. Selected participants will be notified by 31st May 2025.
 
-
-
 ### Institutional speaker
 
 - Prof. Graziano Pesole,  Head of ELIXIR-IT, Italy
-
-
 
 ### Invited speakers
 
@@ -93,8 +80,6 @@ A maximum of 25 candidates will be selected on a first-come first-served basis. 
 - Eugenio Parente, University of Basilicata
 - Antonia Bruno, University of Milan Bicocca
 - Edoardo Pasolli, University of Naples
-
-
 
 ### Instructors 
 
@@ -105,8 +90,6 @@ A maximum of 25 candidates will be selected on a first-come first-served basis. 
 - Pierfrancesco Novielli, INFN-Bari, ELIXIR-IT, Italy
 - Sabina Tangaro, University of Bari “Aldo Moro”, ELIXIR-IT, Italy 
 
-
-
 ### Organizers 
 
 - Claudio Donati, Fondazione Edmund Mach, ELIXIR-IT, Italy
@@ -115,19 +98,13 @@ A maximum of 25 candidates will be selected on a first-come first-served basis. 
 - Veronica Morea, Institute of Molecular Biology and Pathology, IBPM-CNR, ELIXIR-IT Training Platform, Italy
 - Allegra Via, University of Rome “Sapienza, ”ELIXIR-IT Training Platform, Italy
 
-
-
 ## Contacts
 
 For all kinds of queries, please contact Claudio Donati at: [claudio.donati@fmach.it](mailto:claudio.donati@fmach.it), Bruno Fosso at: [bruno.fosso@uniba.it](mailto:bruno.fosso@uniba.it) or Monica Santamaria: at [monica.santamaria@uniba.it](mailto:monica.santamaria@uniba.it)
 
-
-
 ### Target Audience
 
 A maximum of **25 candidates** will be selected on a first-come- first-served basis. The workshop is open to all biological or biomedical PhD and Post-Doc research scientists. The course requires basic knowledge of Unix and the command line (bash shell). 
-
-
 
 ### Aims of the workshop
 
@@ -135,14 +112,10 @@ A maximum of **25 candidates** will be selected on a first-come- first-served ba
 - Guide participants through all steps of data analysis, from quality controls to data reduction and visualization
 - Provide hands-on experience to develop practical analysis skills and enable the extraction and interpretation of biological insights from metabarcoding and metagenomic data
 
-
-
 ### Resources and tools covered
 
 - MetaPhlAn, StrainPhLan, HUMANN, Kraken2, Bracken, Metabat2, kMetaShot
 - QIIME2, DADA2, BioMaS, ITSoneDB/ITSoneWB, GreenGenes2
-
-
 
 ### Learning Outcomes
 
@@ -153,19 +126,13 @@ By the end of this course, the participants will be able to:
 - Use machine learning approaches for microbiota data analysis.<br>
 In summary, the course provides a comprehensive overview of modern microbiota analysis techniques, from sample preparation to bioinformatics analysis and machine learning applications.
 
-
-
 ### Prerequisites
 
 Participants are expected to have basic understanding of the UNIX shell. 
 
-
-
 ## Registration
 
 [Application Form](https://forms.gle/KYxXZ5zVA92Y8oqU7)
-
-
 
 ## Programme
 

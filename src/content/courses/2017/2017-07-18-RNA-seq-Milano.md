@@ -19,11 +19,9 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_elixir_italy.jpg" alt="logo_elixir_italy" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_unimilano.jpg" alt="Logo_unimilano" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_dbs_milano.webp" alt="Logo_dbs_milano" loading="lazy" decoding="async" /></figure>
-
 
 **IMPORTANT DATES** for this Training course:
 
@@ -37,14 +35,12 @@ Computer Room (aula Calcolo) Department of Biosciences, University of Milan (Via
 The course does not include a fee but the participants are expected to pay their own travel, meals and hotel costs (if any).
 
 A maximum of **30** candidates will be accepted in the course. Selection will start on July 1st  based on the candidates’ profile. Priority will be given to PhD students of the University of Milan and to candidates coming from abroad. 
-<br>
 
 ### Instructors
 - [**Giulio Pavesi**](http://www.beaconlab.it) - Dept. of Biosciences, University of Milano
 - [**Fabrizio Ferré**](https://www.unibo.it/sitoweb/fabrizio.ferre) - Dept. of Pharmacy and Biotechnology, University of Bologna
 - [**Federico Zambelli**](http://www.beaconlab.it) - Dept. of Biosciences, University of Milano
 - [**Matteo Chiara**](http://www.beaconlab.it) - Dept. of Biosciences, University of Milano
-<br>
 
 ### Organisers
 - Giulio Pavesi (Dept. of Biosciences, University of Milano)
@@ -52,17 +48,12 @@ A maximum of **30** candidates will be accepted in the course. Selection will st
 - Matteo Chiara (Dept. of Biosciences, University of Milano)
 - Loredana Le Pera (ELIXIR-IIB Training Team)
 - Allegra Via (ELIXIR-IIB Training Coordinator, CNR, Italy)
-<br>
 
 ### Course Description
 The course will provide students with theoretical and practical knowledge on how to perform bioinformatic analyses of RNA-Seq data, mainly aimed at the identification of genes differentially expressed across different conditions. 
-<br>
-
-
 
 ### Target audience
 PhD Students or young researchers in molecular biology and/or genetics with little or no background in bioinformatics.
-<br>
 
 ### Learning outcomes
 After this course participants should be able to:
@@ -72,13 +63,10 @@ After this course participants should be able to:
 <li>understand the results obtained</li>
 </ul>
 
-
 ### Course prerequisites
 Basic background knowledge on genetics, molecular biology and transcriptomics.
 
-<br>
 ### [Application Form](https://goo.gl/forms/L2zHQVDTap055ZMz1) 
-<br>
 
 ### Programme
 
@@ -165,8 +153,6 @@ Basic background knowledge on genetics, molecular biology and transcriptomics.
 <td colspan="3" height="50">Wrap-up and feedback</td>
 </tr>
 </table>
-
-<br>
 
 <h3>ELIXIR-IIB member institutions</h3>
 <ul>

@@ -27,5 +27,4 @@ schemaType: Event
 bioschemas: true
 archived: true
 ---
-
 [Survivor’s skills: How to survice in the jungle of research (III) - Developing a career in research: things you should carefully consider](https://www.nanoinnovation2023.eu/home/index.php/programme/breakout-sessions)

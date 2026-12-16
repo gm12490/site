@@ -30,5 +30,4 @@ schemaType: Event
 bioschemas: true
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><a href="https://disvamasbic-symposium.bio-groups.com/" target="_blank" rel="noopener noreferrer"><img src="/site/images/2023/Masbic_symp-nobg.webp" alt="logo_MaSBiC_Symposium" loading="lazy" decoding="async" /></a></figure>

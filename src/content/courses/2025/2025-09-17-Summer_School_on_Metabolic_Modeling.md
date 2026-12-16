@@ -33,10 +33,7 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ![Banner](/site/images/2025/2025_Summer_School_on_Metabolic_Modeling.webp)
-
-
 
 ## Course Description 
 
@@ -47,15 +44,11 @@ will explore:
 - Kinetic and multiscale models of central metabolism
 - Applications of machine learning to metabolic systems 
 
-
-
 ## Important Dates
 
 - Deadline for applications: **25th August 2025**
 - Chosen participants will be notified by: **29th of August 2025**
 - Course date: **17-19 September 2025**
-
-
 
 ### Venue
 
@@ -63,27 +56,19 @@ Department of Biotechnologies and Biosciences of University of Milan <br>
 Piazza della Scienza 2, Milan, Building Bios (U3), room U3-08, ground floor.<br>
 [Google Maps](https://maps.app.goo.gl/VtdEid2yde6mwE9M7)
 
-
-
 ### Fee
 
 The course does not include a fee.
 
-
-
 ### Selection procedure
 
 A maximum of 40 candidates will be selected. Selected participants will be notified by the 29th of August 2025. Participants will be selected based on the motivation and interest to attend the course, as indicated in their application form.
-
-
 
 ### Invited Speakers
 
 - Lilia Alberghina, University of Milano-Bicocca, Italy 
 - Claudio Angione, Teesside University, UK
 - Bas Teusink, Vrije Universiteit Amsterdam, Netherlands
-
-
 
 ### Instructors 
 
@@ -92,8 +77,6 @@ A maximum of 40 candidates will be selected. Selected participants will be notif
 - Annalisa Occhipinti, Teesside University, UK
 - Pasquale Palumbo, University of Milano-Bicocca, Italy 
 - Marco Vanoni, University of Milano-Bicocca, Italy 
-
-
 
 ### Organizers 
 
@@ -104,13 +87,9 @@ A maximum of 40 candidates will be selected. Selected participants will be notif
 - Valentina Pasquale, University of Milano-Bicocca, Italy 
 - Marco Vanoni, University of Milano-Bicocca, Italy 
 
-
-
 ## Contacts
 
 For any inquiries, feel free to contact the organizers at the following email address: [metabolicschool@gmail.com](mailto:metabolicschool@gmail.com)
-
-
 
 ### Target Audience
 
@@ -118,19 +97,13 @@ The school is designed for PhD students, postdocs and researchers interested in 
 the theoretical foundations and practical tools for modeling metabolism across biological
 scales.
 
-
-
 ### Requirements
 
 It is recommended the participants have a portable computer for hands-on and tutorial session. 
 
-
-
 ## Registration
 
 [Application Form](https://forms.gle/ce84r4C2t1rF4Tpy9)
-
-
 
 ## Programme
 

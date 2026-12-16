@@ -19,8 +19,4 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 [ELIXIR IIB Winter School](http://www.biocomp.unibo.it/~school2022/)
-
-
-<br>

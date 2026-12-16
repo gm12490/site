@@ -109,6 +109,12 @@ for (const file of htmlFiles) {
     errors.push(`Raw Liquid tag leaked in ${rel}`);
   }
 
+  // Check unparsed Markdown links inside rendered HTML (ignoring script/style/pre/code)
+  const stripped = html.replace(/<(script|style|pre|code)\b[^>]*>[\s\S]*?<\/\1>/gi, '');
+  if (/\[[^\]]+\]\(https?:\/\/[^)]+\)/.test(stripped)) {
+    errors.push(`Unparsed Markdown link leaked in ${rel}`);
+  }
+
   // Check JSON-LD blocks
   const ldMatches = [...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)];
   for (const m of ldMatches) {

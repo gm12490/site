@@ -19,8 +19,4 @@ schemaType: Event
 bioschemas: false
 archived: true
 ---
-
 [ELIXIR-IT Workshop](https://elixir-europe.org/events/elixir-it-workshop)
-
-
-<br>

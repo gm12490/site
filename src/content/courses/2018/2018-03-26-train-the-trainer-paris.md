@@ -19,7 +19,6 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <table border="0" width="600">
   <tr>
   <td><a href="https://www.elixir-europe.org/about-us/who-we-are/nodes/france"><img src="/site/images/2018/Logo_elixir_france.png" height="80" width="100" loading="lazy" decoding="async" /></a></td>
@@ -27,7 +26,7 @@ archived: true
   <td><a href="https://www.sib.swiss/"><img src="/site/images/2018/Logo_SIB.jpg" height="90" width="120" loading="lazy" decoding="async" /></a></td>
   </tr>
 </table>
-<br>
+
 ELIXIR-FR in collaboration with ELIXIR-IT and Swiss Institute of Bionformatics (SIB) are pleased to announce a Train the Trainer (TtT) event.
 
 ## Important dates
@@ -57,9 +56,7 @@ The course is made up of four sessions, covering:
 * [Assessment and feedback in training and teaching](https://github.com/TrainTheTrainer/EXCELERATE-TtT/blob/master/TtT_session_3.md)
 * [Lesson, course, and materials design](https://github.com/TrainTheTrainer/EXCELERATE-TtT/blob/master/TtT_session_4.md)
 
-<br>
 ### [Application form](https://goo.gl/WNJRoC)
-<br>
 
 ### Target Audience
 Whoever is interested in becoming a teacher or a better one.
@@ -89,8 +86,6 @@ If you have questions like the following ones, this course may be very helpful t
  * Learners can design a training session and a course
  * Learners can develop assessment questionnaires
  * Learners can enumerate types of materials needed for each part of a training session or course
-
-
 
 # Preliminary Programme
 

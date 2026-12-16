@@ -19,8 +19,4 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 [Winter School](http://www.biocomp.unibo.it/~school2021/)
-
-
-<br>

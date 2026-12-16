@@ -19,12 +19,8 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/Logo_BITS_2018_Torino.png" alt="Logo_BITS_2018_Torino" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/logo_iib.png" alt="logo_iib" loading="lazy" decoding="async" /></figure>
-
-
-<br>
 
 This workshop is a satellite event held jointly with the BITS Annual Meeting 2018.<br>
 The workshop webpage with all the information can be found at:
@@ -32,6 +28,6 @@ The workshop webpage with all the information can be found at:
 Places on the workshop are limited to **24**.<br> 
 You can submit an application by filling out [this form](https://goo.gl/forms/HIxHDGIWPq9TcJYl2). 
 The application will open on <b>1st May</b> and those with an adequate profile will be accepted on a first-come first-served basis, until we reach 24 participants.<br>  
-<br>
+
 For any further information, please contact Marco Beccuti:
 <beccuti@di.unito.it>

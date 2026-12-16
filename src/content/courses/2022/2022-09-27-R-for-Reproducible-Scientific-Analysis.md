@@ -41,9 +41,7 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><a href="https://elixir-iib-training.github.io/2022-09-27-SWC-R-online/" target="_blank" rel="noopener noreferrer"><img src="/site/images/2018/Logo_SWC_Elixir.png" alt="Logo_SWC_Elixir" loading="lazy" decoding="async" /></a></figure>
 
-<br>
 The course webpage with all the information and the link to submit your application can be found at:<br>
 [R for Reproducible Scientific Analysis,  27-30 Sep 2022.](https://elixir-iib-training.github.io/2022-09-27-SWC-R-online/)

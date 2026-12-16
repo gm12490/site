@@ -19,7 +19,6 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/logo_iib.png" alt="logo_iib" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2019/Logo_CNR_IBPM.jpeg" alt="Logo_CNR_IBPM" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2019/Logo_unito.png" alt="Logo_unito" loading="lazy" decoding="async" /></figure>
@@ -44,12 +43,10 @@ archived: true
 </tr>
 </table>
 
-
 ### Important Dates 
 - Deadline for applications: **17-05-2019**
 - Course selection will be done on a first-come first-served basis and chosen participants will be immediately notified
 - Course date: **13-14 June 2019**
-
 
 ### Venue
 University of Turin<br>
@@ -58,19 +55,15 @@ Via Nizza, 52<br>
 10126 Torino, Italy<br>
 [https://www.mbc.unito.it/it](https://www.mbc.unito.it/it)
 
-
 ### Fee 
 The course includes a fee of **60 Euros**, covering 4 coffee breaks and 2 lunches. Participants are expected to pay their own travel and accommodation costs (if any).
-
 
 ### Selection
 A maximum of **15** candidates will be selected based on their need for the course and their prerequisites as emerging from the [**Application form - Registration**](https://goo.gl/forms/xl9YwsPl1wjuHLdi2). Priority will be given to candidates from ELIXIR-IIB member institutions (see the list at the bottom) and ELIXIR nodes.
 
-
 ### Laptop
 Participants will be requested to bring their own laptop; in case of need we can provide a computer to participants.
 The mandatory requirements for the laptop are the presence of an ethernet plug/adapter and VNC client installation.
-
 
 ### Instructors
 - [**Marco Beccuti**](https://elixir-iib-training.github.io/website/instructors/marco_beccuti.html) - Dep. of Molecular Biotechnology and Health Sciences, University of Torino, IT
@@ -78,7 +71,6 @@ The mandatory requirements for the laptop are the presence of an ethernet plug/a
 
 ### Helpers
 - [**Raffaele A. Calogero**](https://elixir-iib-training.github.io/website/instructors/raffaele_calogero.html) - Dep. of Molecular Biotechnology and Health Sciences, University of Torino, IT
-<br>
 
 ### Organisers
 - **Raffaele Calogero** - Dep. of Molecular Biotechnology and Health Sciences, University of Torino, IT 
@@ -86,11 +78,9 @@ The mandatory requirements for the laptop are the presence of an ethernet plug/a
 - **Marco Beccuti** - Dep. of Molecular Biotechnology and Health Sciences, University of Torino, IT
 - **Loredana Le Pera** - ELIXIR-IIB Training Coordinator Deputy, IBIOM/IBPM-CNR, IT
 - **Allegra Via** - ELIXIR-IIB Training Coordinator, IBPM-CNR, IT
-<br>
 
 ### Contact
 For all kinds of queries, please contact the ELIXIR-IIB Training Team at:  <elixir.ita.training@gmail.com> or the local organiser **Raffaele Calogero** at: <raffaele.calogero@unito.it>, tel: +39 0116706454, cel: +39 3333827080.<br>
-
 
 <table border="0">
 <tr>
@@ -110,16 +100,11 @@ Recently it is becoming a promising approach to computational biology research r
 - Enhancing transparency within the community;
 - Granting open access computational knowledge to the community.
 
-
-
 ### Target audience
 This course is aimed at providing to bioinformaticians and computer scientists the basic information to assemble docker images and use them.
-<br>
-
 
 ### Course prerequisites
 The participants will need to have basic shell scripting knowledge and basic experience in a scripting language, e.g. R,  Python, or others.
-
 
 ### Learning objectives
 By the end of this course, the participants will learn:
@@ -128,20 +113,13 @@ By the end of this course, the participants will learn:
 - to use Docker engine features necessary for running containerized applications;
 - how to use the Docker File and Docker Hub to create a Docker image;
 - the various networking mechanisms available in Docker.
-<br>
 
 ### Learning outcomes
 By the end of this course, the participants will be able to:
 - embed their own analysis pipelines in a Docker container using the docker file paradigm;
 - use a Docker engine to execute containerized applications.
 
-
-
-
 ### [Application Form - Registration](https://goo.gl/forms/xl9YwsPl1wjuHLdi2)
-
-
-
 
 ### Preliminary programme
 
@@ -282,7 +260,6 @@ By the end of this course, the participants will be able to:
    <td height="50">Deploy services on a cluster using docker swarm.</td>
 </tr>
 </table>
-
 
 <h3>ELIXIR-IIB member institutes</h3>
 <ol>

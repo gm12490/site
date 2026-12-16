@@ -19,13 +19,11 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/logo_iib.png" alt="logo_iib" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_excelerate_whitebackground.png" alt="Logo_excelerate_whitebackground" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/IGB-logo.jpg" alt="IGB-logo" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_genomix4life.png" alt="Logo_genomix4life" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/Logo_INFN.png" alt="Logo_INFN" loading="lazy" decoding="async" /></figure>
-
 
 <a href="https://github.com/ELIXIR-IIB-training/POPGEN2018">Go to the course material on git</a>
 
@@ -55,9 +53,7 @@ via Pietro Castellino 111 <br>
 Registration fee includes course material, coffee breaks and lunches. A maximum of **28** candidates will be accepted in the course. Priority will be given to candidates from ELIXIR-IIB member institutions (see the list at the bottom) and ELIXIR nodes. Incomplete applications or applications for only parts of the course will not be accepted.<br>
 Abstract (max 200 words) for poster presentation must be submitted through the application form.
 
-
 ## [Application form](https://goo.gl/forms/dDQLyAB4cX1iRNMb2)
-<br> 
 
 ## Speakers 
 <table border="1">
@@ -65,7 +61,7 @@ Abstract (max 200 words) for poster presentation must be submitted through the a
    <td width="210" height="200"> 
       <a href="http://www.eva.mpg.de/genetics/genetic-diversity-and-selection/overview.html">Aida Andrés</a> <br>
       UCL Genetics Institute,<br>London,<br>UK
-      <br>
+
       
     </td>
      <td width="210">  
@@ -122,7 +118,6 @@ Abstract (max 200 words) for poster presentation must be submitted through the a
     </td>
     </tr>
 </table>
-<br>
 
 ## Programme
 
@@ -430,7 +425,6 @@ Abstract (max 200 words) for poster presentation must be submitted through the a
    <td>Practical demonstrations (estimated 45' within practicals). Individual exercises on species divergence. Coffee will be available during the practicals.</td>
 </tr>
   </table>
-<br>
 
 ## Transport 
 #### HOW TO REACH NAPOLI
@@ -450,7 +444,6 @@ Taxi - Ask for “tariffa predeterminata” (fixed fare) if you are going to one
 #### HOW TO REACH THE BIBLIOTECA AT CNR
 
 The CNR is right outside the exit Montedonzelli of the metro Linea1. Check this website for more details. Once at the CNR reception you will find indications for the course. To enter the building it is mandatory to sign a registry of presence at the reception. You will be asked to sign when you enter for the first time in the morning and when you leave in the evening. This is a security requirement.
-
 
 ## Organisers 
 
@@ -477,19 +470,16 @@ The CNR is right outside the exit Montedonzelli of the metro Linea1. Check this 
     </td>
    </tr>   
   </table>
-<br>
 
 ## IT Technical support
 <b>Giacinto Donvito (INFN - Istituto Nazionale di Fisica Nucleare, Bari)</b><br>
 Claudia Rallo (CNR - Istituto di genetica delle popolazioni, Napoli)<br>
 Mario Aversano (CNR - Istituto di genetica delle popolazioni, Napoli)<br>
 Pasquale Elefante (CNR - Istituto di genetica delle popolazioni, Napoli)<br>
-<br>
 
 ## Contact
 Email: <elixir.popgen.2018@gmail.com> <br>
 Phone: +39 0816 132 254
-
 
 ## Pompei - Ercolano
 
@@ -498,7 +488,6 @@ Phone: +39 0816 132 254
      <td><img src="/site/images/2018/pompei1.jpg" alt="yay" height="300" loading="lazy" decoding="async" /></td>
      </tr>
 </table>
-<br>
 
 [Pompei](https://en.wikipedia.org/wiki/Pompeii) and [Ercolano](https://en.wikipedia.org/wiki/Ercolano) are two famous archaeological sites that lie in the shadow of [mount Vesuvius](https://en.wikipedia.org/wiki/Mount_Vesuvius), the active volcano that dominates the area.
 
@@ -507,7 +496,6 @@ They were destroyed by pyroclastic flows during the massive eruption of Vesuvius
 Go to the central train station at Piazza Garibaldi. You'll find the Circumvesuviana (the train system that connects the Napoli and the towns and cities in the region around Vesuvius) on the lower level of the station. Buy tickets (about 3 euro each way) and take the Circumvesuviana to Pompei _Scavi_. Note that other regional trains go to the modern city of Pompei but you will need to walk about 25 minutes from that station to the archaeological site while the station Pompei Scavi is just a few minutes from the entrance to the park. A single cafeteria serves the site, so you may want to bring snacks. It can be hot and there is virtually no shade, so dress accordingly. Pompei is a vast ruin, and a walk through most of it should take at least three hours.
 
 Ercolano lies on the same train line as Pompei, but is closer to Napoli. To get there, leave the Circumvesuviana at Ercolano Scavi, and walk down the hill towards the sea for about ten minutes. Ercolano is much smaller than Pompei, but what it lacks in size it makes up in the quality of its preservation. It is possible to visit both sites in one day, but you will probably want to start early.
-
 
 <h3>ELIXIR-IIB member institutions</h3>
 

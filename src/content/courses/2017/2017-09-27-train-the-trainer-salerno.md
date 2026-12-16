@@ -19,7 +19,6 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <table border="0" width="600">
   <tr>
     <td><a href="http://elixir-italy.org"><img src="/site/images/2017/logo_elixir_italy.jpg" height="110" loading="lazy" decoding="async" /></a></td>
@@ -27,9 +26,6 @@ archived: true
     <td><a href="http://web.unisa.it/ateneo"><img src="/site/images/2017/Logo_unisalerno.png" height="100" loading="lazy" decoding="async" /></a></td>
   </tr>
 </table>
-
-<br>
-
 
 # ELIXIR-EXCELERATE Train the Trainer
 

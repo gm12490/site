@@ -19,47 +19,32 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_elixir_italy.jpg" alt="logo_elixir_italy" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/Logo_CINECA.jpg" alt="Logo_CINECA" loading="lazy" decoding="async" /></figure>
 
-<br>
-
-
 **IMPORTANT DATES** for this Training course:
-
 
 - Deadline for applications: 20 Dec 2017    <font color="red"> [Full] </font>
 - Course date: 16-17 Jan 2018
-<br>
-
 
 **VENUE:**
 CINECA, Via dei Tizii 6b, 00185 Roma, Italy. 
-<br>
-
 
 **FEE:** 
 The course does not include a fee, but the participants are expected to pay their own travel, meals and hotel costs (if any).
 
-
 A maximum of **20** candidates will be selected based on their need for the course as emerging from the application form. Notifications of acceptance will be sent shortly after the application until we reach 20 participants. Priority will be given to candidates from ELIXIR-IIB member institutions (see the list at the bottom) and ELIXIR nodes. 
 
 **Cancellation policy:** Attendance is limited to 20 participants. We expect many more applications. Accepted participants commit to attend the course for its whole duration. Failure to attend training sessions is disruptive. Moreover, it blocks other candidates from participating. Therefore a cancellation policy is in place so that only written requests presented two weeks in advance relatively to the course starting date are accepted.
-<br>
-
 
 ### Instructors and Organisers
 - **Allegra Via** - ELIXIR-IIB Training Coordinator, IBPM-CNR, IT
 - **Loredana Le Pera** - ELIXIR-IIB Training Team, IBIOM-CNR, IT
 - **Tiziana Castrignanò** -  SCAI Department, CINECA, Roma, IT
-<br>
-
 
 ### Helpers
 - **Tiziano Flati** - ELIXIR-IIB IBIOM-CNR and SCAI Department, CINECA, Roma, IT
 - **Silvia Gioiosa** - ELIXIR-IIB IBIOM-CNR and SCAI Department, CINECA, Roma, IT
-
 
 ### Course Description
 An unprecedented amount of biomedical data have been produced and stored in the last years. Managing such biological big data is often not affordable without high-performance computing architectures, needed to analyze and process large-scale datasets.
@@ -67,11 +52,8 @@ Running high-throughput (HTP) bioinformatics data pipelines on supercomputing ma
 In this two-day course, we will introduce  the Linux shell and, on day one, we will show how to navigate and work with files and directories, how to combine commands to do new things, how to perform the same actions on many different files, how to filter and selectively extract data from tables, and how to find objects in files. Moreover, we will show how to connect to a remote supercomputer and how to utilise a supercomputing environment to analyse big amount of biological data,  run simple shell scripts and bioinformatics pipelines.
 Day 2 will be wholly practical. Participants are invited to let us know in advance which are  the typical file format(s) they have to deal with (e.g. fastq, table, etc), the typical processes they need to perform on them (e.g. filtering, ordering, etc.) and the typical programs they need to run (e.g. bwa, hisat2, etc.) so that we can prepare tailored practicals. Participants are also welcome to come to the course with one or more files they wish to work with, provided they do not exceed a given size. 
 
-
 ### Target audience
 This course is aimed at scientists at any stage of their career who work with **big data** files and/or **large numbers** of files, and need to process and analyse their data on local or remote **supercomputing** machines, but lack the **Linux shell command line** and **scripting skills** necessary to perform such tasks.
-<br>
-
 
 ### Learning objectives
 Learn Linux commands to navigate and work with files and directories<br>
@@ -82,7 +64,6 @@ Learn how to sort columns in tables<br>
 Learn how to connect to a supercomputer<br>
 Learn how to transfer files to and from a supercomputer<br>
 Learn how to run simple programs on a supercomputer<br>
-
 
 ### Learning outcomes
 By the end of this course, learners will be independently able to:
@@ -95,15 +76,10 @@ By the end of this course, learners will be independently able to:
 - Run single programs on a supercomputer
 - Combine bioinformatics applications into pipelines on a supercomputer
 
-
 ### Course prerequisites
 The course is directed to biologists with little or no experience in Linux shell scripting and aims at making them capable to use Linux commands autonomously to manage data files and run pipeline programs on supercomputers. 
 
-
-
 ### [Application Form](https://goo.gl/forms/0n5x8XL4hWTWrjbs2)  <font color="red">[FULL]</font>
-
-
 
 ### Preliminary programme
 
@@ -169,10 +145,6 @@ The course is directed to biologists with little or no experience in Linux shell
    <td colspan="3" height="50"><h>Pick programs you want to run and write a Linux shell script to run them in sequence (pipeline)</h></td>
 </tr>
 </table>
-
-
-<br>
-
 
 <h3>ELIXIR-IIB member institutions</h3>
 <ul>

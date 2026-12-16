@@ -19,13 +19,9 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_elixir_italy.jpg" alt="logo_elixir_italy" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_uni_padova.png" alt="logo_uni_padova" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_rsg_italy.jpg" alt="logo_rsg_italy" loading="lazy" decoding="async" /></figure>
-
-
-<br>
 
 **IMPORTANT DATES** for this Training course:
 

@@ -41,12 +41,9 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ## Course Description 
 
 This training course focuses on the study of the microbiota using Next Generation Sequencing (NGS) techniques. The course will introduce DNA metabarcoding and shotgun metagenomics and illustrate the major computational tools for the analysis of metagenomic data. In addition, the course will provide an introduction to Machine Learning methods applied to the analysis of metagenomic data. The course will include both a theoretical introduction to the topics and practical sessions with real data.
-
-
 
 ## Important Dates
 
@@ -54,47 +51,33 @@ This training course focuses on the study of the microbiota using Next Generatio
 - Chosen participants will be notified by: **8th June 2026** 
 - Course date: **29 June - 3 July 2026** 
 
-
-
 ### Venue
 
 University of Bari “Aldo Moro” <br>
 Aula 4, “Vecchi Istituti Biologici”, Campus Ernesto Quagliarello, via Orabona 4, 70126, Bari. [google maps](https://maps.app.goo.gl/zZ5t4r4KHoGC6aoD7)<br>
 The closest Campus entrance is on Via Giovanni Amendola 165/A <br>
 
-
-
 ### Fee
 
 The course includes a fee of 250 Euros for academic attendees and 350 Euros for industry professionals, covering lunches and coffee breaks. Participants are expected to pay their own travel and accommodation costs (if any). 
-
-
 
 ### Selection procedure
 
 A maximum of 25 candidates will be selected on a first-come first-served basis. Selected participants will be notified by 31st May 2026. 
 
-
-
 ### Institutional speaker
 
 - Prof. Graziano Pesole, Head of ELIXIR-IT, Italy 
-
-
 
 ### Invited speakers
 
 - Eugenio Parente (University of Basilicata, Potenza, Italy) 
 - Mina Hojat Ansari (University of Freiburg, Georges-Koehler-Allee 079, 79110 Freiburg, Germany) 
 
-
-
 ### Instructors 
 
 - Elisabetta Notario, Institute of Biomembranes, Bioenergetics and Molecular Biotechnologies, IBIOM-CNR, ELIXIR-IT, Italy 
 - Pierfrancesco Novielli, INFN-Bari, ELIXIR-IT, Italy 
-
-
 
 ### Organizers 
 
@@ -103,19 +86,13 @@ A maximum of 25 candidates will be selected on a first-come first-served basis. 
 - Bruno Fosso, University of Bari “Aldo Moro”, ELIXIR-IT, Italy 
 - Monica Santamaria, University of Bari “Aldo Moro”, ELIXIR-IT, Italy 
 
-
-
 ## Contacts
 
 For all kinds of queries, please contact Claudio Donati at: [claudio.donati@fmach.it](mailto:claudio.donati@fmach.it), Bruno Fosso at: [bruno.fosso@uniba.it](mailto:bruno.fosso@uniba.it) or Monica Santamaria at: [monica.santamaria@uniba.it](mailto:monica.santamaria@uniba.it)
 
-
-
 ### Target Audience
 
 A maximum of **25 candidates** will be selected on a first-come-first-served basis. The workshop is open to all biological or biomedical PhD and Post-Doc research scientists. The course requires basic knowledge of Unix and the command line (bash shell). 
-
-
 
 ### Aims of the Course
 
@@ -123,14 +100,10 @@ A maximum of **25 candidates** will be selected on a first-come-first-served bas
 - Guide participants through all steps of data analysis, from quality controls to data reduction and visualization 
 - Provide hands-on experience to develop practical analysis skills and enable the extraction and interpretation of biological insights from metabarcoding and metagenomic data 
 
-
-
 ### Resources and tools covered
 
 - MetaPhlAn, StrainPhLan, HUMANN, Kraken2, Bracken, Metabat2, kMetaShot
 - QIIME2, DADA2, BioMaS, ITSoneDB/ITSoneWB, GreenGenes2 
-
-
 
 ### Learning Outcomes
 
@@ -142,19 +115,13 @@ By the end of this course, the participants will be able to:
 
 In summary, the course provides a comprehensive overview of modern microbiota analysis techniques, from sample preparation to bioinformatics analysis and machine learning applications. 
 
-
-
 ### Prerequisites
 
 Participants are expected to have basic understanding of the UNIX shell and an active Google Account. 
 
-
-
 ## Registration form
 
 [Application Form](https://forms.gle/dsgaZQ6B7zFY4VmQ9)
-
-
 
 ## Programme 
 

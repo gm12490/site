@@ -19,11 +19,8 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:108px"><img src="/site/images/2022/banner_metabolomics2022.webp" alt="banner_metabolomics2022" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:108px"><img src="/site/images/2022/logo_SIB.jpeg" alt="logo_SIB" loading="lazy" decoding="async" /></figure>
-
-<br>
 
 ## Important Dates 
 - Deadline for applications: **Registration closed**
@@ -42,11 +39,10 @@ Via Amendola 122/O <br>
 * PhD students: EUR 70 
 * Undergraduate students: EUR 60 
 * Industry: EUR 120 
-<br>
+
 If you wish to attend the social dinner on Thursday 28th April, you should add 30 euros to the fee.
-<br>
+
 This workshop is limited to 50 in-person participants on a first-come-first-serve basis.
-<br>
 
 ### Registration is now closed
 
@@ -62,7 +58,6 @@ The registration will be finalized after sending the copy of the payment receipt
 Email subject: Fee NAME SURNAME
 
 **The email should be sent by 27-03-2022 24h00 CET**
-<br>
 
 **Important**: The Tumor Biochemistry Group of the Italian Society of Biochemistry and Molecular Biology (SIB) (https://www.biochimica.it/) will grant a € 70,00 fellowship to two undergraduate or PhD student participants who either are or wish to become members of SIB. The fellowships will be granted to two presenting authors selected among those who will submit an abstract by **April 4th, 2022 following the guidelines reported in TARGET AUDIENCE**. <br>
 
@@ -76,7 +71,6 @@ Email subject: Fee NAME SURNAME
 - **Leonardo Tenori** - University of Florence, Italy
 - **Anna Maria Timperio** - University of Tuscia, Viterbo, Italy
 - **Stefania Savoi** - University of Turin, Italy
-<br>
 
 ### Organisers
 - **Sergio Giannattasio** - National Research Council – IBIOM, Bari, Italy
@@ -85,11 +79,9 @@ Email subject: Fee NAME SURNAME
 - **Francesca De Leo** - ELIXIR-IT, National Research Council – IBIOM, Bari, Italy
 - **Loredana Le Pera** - ELIXIR-IT, Istituto Superiore di Sanità - FAST, Roma, Italy 
 - **Allegra Via** - ELIXIR-IT, National Research Council - IBPM, Rome, Italy
-<br>
 
 ### Contact
 For all kinds of queries, please contact us at <elixir.metabolomics2022@gmail.com> 
-<br>
 
 ### Course Description
 Metabolomics is an emerging field of the Life Sciences arena and has widespread applications across the medical, clinical and biological sciences, both in academic and industrial settings. Metabolomics aims to measure the complement of metabolites (the intermediates and final products of metabolism) in living organisms and the environment. The total set of metabolites in a biological system is known as the metabolome and represents the downstream effect of an organism’s genome and its interaction with the environment.
@@ -101,7 +93,7 @@ This workshop is aimed to introduce metabolomics and describe the current challe
 
 ### Prerequisites
 Basic knowledge of biology and/or biochemistry. <br>
-<br>
+
 *Due to COVID-19 emergency it is mandatory to provide the EU Digital Covid Certificate or other equivalent certification showing one of the following conditions:*
 - *having completed the prescribed provided cycle vaccination against SARS-CoV-2* <br>
 OR      
@@ -112,4 +104,3 @@ Research scientists who are using or planning to use metabolomics analysis in th
 Participants are invited to present a use case by submitting to: <br> **< elixir.metabolomics2022@gmail.com >** <br>
 (**email subject**: Abstract NAME SURNAME) <br>
 an abstract (max 150 words; **deadline April 4th, 2022**) containing a short description of their research topic and the metabolomics issue/approach they wish to discuss with the speakers. The Organizing Committee will select ten abstracts for a flash presentation (3 min, 2 slides) and discussion during the roundtable on Friday, 29th April 2022 afternoon <br>
-<br>

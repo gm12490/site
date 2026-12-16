@@ -12,7 +12,7 @@ mode: onsite
 location:
   venue: Sapienza University of Rome, Piazzale Aldo Moro 5
   city: Rome
-  postalCode: 00185
+  postalCode: '00185'
   country: Italy
   display: Sapienza University of Rome, Piazzale Aldo Moro 5
 organizers:
@@ -42,7 +42,6 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ## Course Description
 The use of Next-Generation Sequencing (NGS) has exponentially increased in the last two decades, both in the field of research and diagnostics. This technology allows obtaining millions of sequences ('reads') in a single experiment, making it possible to reconstruct complete genomes of pathogens relevant to public health in just a few hours.
 By that motivation, the *[Società Italiana di Diagnostica di Laboratorio Veterinaria (SIDiLV)](https://sidilv.org/)* and the *[Italian Infrastructure of Bioinformatics (IIB/ELIXIR Italy)](https://elixir-italy.org/about/)* organised the **School of Python for genomics** at the *[Italian National Institute of Health (ISS)](https://www.iss.it/en/web/guest/home)*.<br> 
@@ -63,33 +62,24 @@ This module aims to achieve the following objectives:
 
 The course involves the development of a Python pipeline capable of processing raw data obtained from Illumina and/or Ion Torrent NGS.
 
-
-
-
-
 ## Important Dates 
 - Deadline for applications: **9 January, 2024**
 - School date: **30 January - 2 February, 2024** 
-
 
 ### Venue
 Sapienza University of Rome<br>
 P.le Aldo Moro, 5<br>
 00195 Rome, Italy
 
-
 ### Fee
 No registration fee is required, but those who are selected will be expected to pay the [SIDiLV](https://sidilv.org/) membership fee for the year 2024 afterward (Full membership fee: 50 euros; Reduced membership fee for individuals under 35 years of age: 30 euros).<br>
 Participants are expected to pay their travel, meals, and hotel costs (if any).
 
-
 ## Registration 
 [Application Form](https://forms.gle/BUme7erea4nSyeBSA)
-<br>
 
 A maximum of **16** candidates will be selected based on a first-come, first-served basis, and the pre-requisites requested for attending the course, as emerging from the application form. 
 Notifications of acceptance will be sent by *January 10th*. 
-
 
 ### Instructors 
 
@@ -99,22 +89,16 @@ Notifications of acceptance will be sent by *January 10th*.
 - **Valeria Michelacci**, Dep. of Food Safety, Nutrition and Veterinary Public Health, National Institute of Health (SANV - ISS), Italy
 - **Allegra Via**, Sapienza University of Rome, Italy
 
-
-
 ### Helpers
 - **Gianluca Frustagli** - Core Facilities Technical-Scientific Service, National Institute of Health (FAST - ISS), Italy
 - **Chiara Pacelli** - Institute for Biomedical Technologies of National Research Council (CNR-ITB), Italy
 - **Irene Ruspantini** - Core Facilities Technical-Scientific Service, National Institute of Health (FAST - ISS), Italy
 
-
-
 ### Prerequisites
 This Intermediate Module is designed as a follow-up to the [Basic Module of the School of Python](https://elixir-iib-training.github.io/site/2022-11-22-School_Python_genomics_Basic_module), hence it assumes a basic understanding of programming and prior programming experience in Python as prerequisites. This Module will primarily focus on practical applications rather than theoretical concepts.
 
-
 ### Target audience
 Research scientists at any stage of their career who are using (or planning to use) genomic data in their research activities are welcome to attend the workshop. <br> 
-
 
 ### Learning Outcomes
 At the end of the course, the student will be able to:
@@ -122,7 +106,6 @@ At the end of the course, the student will be able to:
 - develop a complete pipeline for genomic analysis (starting from raw data to obtain final results).
 
 In general, after completing the entire module, the student will have a greater awareness of both the use of Python and the impact that genomic analysis can have in a professional and social context.
-
 
 ### Organisers
 - [**SIDiLV**](https://sidilv.org/)
@@ -132,11 +115,8 @@ In general, after completing the entire module, the student will have a greater 
 - **Loredana Le Pera** - ELIXIR Italy (Training Platform)/National Institute of Health (ISS), Italy
 - **Allegra Via** - ELIXIR Italy (Training Platform)/Sapienza Univ. of Rome, Italy
 
-
 ## Contact
 For all kinds of queries, contact us at [elixir.ita.training@gmail.com](mailto:elixir.ita.training@gmail.com)
-
-
 
 ## Programme
 
@@ -298,11 +278,5 @@ For all kinds of queries, contact us at [elixir.ita.training@gmail.com](mailto:e
    <td colspan="1">Conclusion and Feedback questionnaire</td>
 </tr>
 </table>
-<br>
 
-
-
-
-
-<br>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/logo_iib.png" alt="Logo_IIB" loading="lazy" decoding="async" /></figure><figure class="content-figure" style="max-width:96px"><img src="/site/images/2022/Logo_SIDILV.png" alt="Logo_SIDILV" loading="lazy" decoding="async" /></figure>

@@ -28,8 +28,4 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 [Advanced Training Course in Bioinformatics](https://sites.google.com/uniroma1.it/altaformazione-bioinformatica/home)
-
-
-<br>

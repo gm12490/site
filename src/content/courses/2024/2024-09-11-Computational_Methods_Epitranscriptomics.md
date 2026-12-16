@@ -48,11 +48,7 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ![epitrascriptomics_bari](/site/images/2024/epitrascriptomics_bari.webp)
-
-
-<br>
 
 ## Course Description
 
@@ -62,14 +58,10 @@ This training course will provide a foundation on the experimental planning, ana
 
 You can find here the complete [program](https://docs.google.com/document/d/1dxu3OFrOvllSAV36AZqIyslyePhazyST/edit). 
 
-<br>
-
 ## Important Dates
 
 Deadline for applications: **22 July 2024** <br>
 Course date: **11-13 September 2024** <br>
-
-<br>
 
 ### Venue
 
@@ -80,24 +72,16 @@ Via Orabona 4<br>
 70125 Bari, Italy<br>
 [We are here](https://maps.app.goo.gl/VV2TKGsEBWaTTCqX9)
 
-<br>
-
 ### Fee
 
 The course fee is 100 euros, covering access to computing infrastructure (for the 3-day course) training material, lunches, and coffee breaks.
-
-<br>
 
 ### Selection
 A maximum of **30** candidates will be accepted. Course selection will be done according to the needs of the course as emerging from the application [form](https://docs.google.com/forms/d/e/1FAIpQLSco6bmrpJPmFrIeQxjuAIsyWQgXF2WjO6nPyvL1zOkNwPupNA/viewform). Priority will be given to candidates from ELIXIR-IT member institutions (see the [list](https://elixir-italy.org/about/)), ELIXIR nodes as well as candidates involved in the following PNRR programs: CN3-RNA, CN1-HPC, AgetIt, and Mnesys. 
 Acceptance and payment instructions will be notified soon after the application deadline.
 
-<br>
-
 ## Application Form
 [Application Form - Registration](https://docs.google.com/forms/d/e/1FAIpQLSco6bmrpJPmFrIeQxjuAIsyWQgXF2WjO6nPyvL1zOkNwPupNA/viewform)
-
-<br>
 
 ### Organisers
 - Ernesto Picardi, University of Bari, Italy
@@ -105,8 +89,6 @@ Acceptance and payment instructions will be notified soon after the application 
 - Francesco Nicassio, Istituto Italiano di Tecnologia (IIT), Milano - Italy
 - Anna Marabotti, University of Salerno, Italy
 - Graziano Pesole, University of Bari, Italy
-
-<br>
 
 ### Instructors 
 
@@ -118,26 +100,16 @@ Acceptance and payment instructions will be notified soon after the application 
 - Camilla Ugolini, Istituto Italiano di Tecnologia (IIT), Milano - Italy
 - Logan Mulroney, Istituto Italiano di Tecnologia (IIT), Milano - Italy
 
-
-<br>
-
 ### Helpers
 - Chiara Bruno (CNR, IT)
 - Marilena D’Ambrosio (CNR, IT)
 - Pietro D’Addabbo (UNIBA, IT)
 
-
-<br>
-
 ## Contact
 Should you have any questions, do not hesitate to contact the course Local Organizers ([elixirit.tp.bari@gmail.com](mailto:elixirit.tp.bari@gmail.com)).
 
-<br>
-
 ### Target audience
 The theoretical lectures are intended for early/mid-career stage researchers with a solid understanding of molecular biology and RNA sequencing, but no prior experience with Nanopore sequencing is required. To follow and independently carry out the practical exercises participants will need basic bioinformatics skills and a certain degree of familiarity using command-line tools in a *nix environment* (e.g. Linux or MacOS). 
-
-<br>
 
 ### Learning Outcomes
 By the end of this course, the participants will be able to:
@@ -147,9 +119,5 @@ By the end of this course, the participants will be able to:
 - use bioinformatics tools to pre-process RNAseq data
 - use command-line tools (REDItools) for calling, annotating (REDIportal), and filtering RNA variants
 
-<br>
-
 ### Laptop
 Participants are kindly requested to bring their laptops. In case of need, organizers will provide participants with a computer.
-
-<br>

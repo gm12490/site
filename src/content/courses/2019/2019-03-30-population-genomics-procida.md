@@ -19,10 +19,7 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2019/Logo_PopGen_course.webp" alt="Logo_PopGen_course" loading="lazy" decoding="async" /></figure>
 
-<br>
 The course webpage with all the information and the link to submit your application can be found at:<br>
 [EMBO Practical Course on "Population Genomics&#58; background and tools", Procida, 30 Mar-06 Apr 2019.](https://meetings.embo.org/event/19-population-genomics)
-<br>

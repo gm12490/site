@@ -29,12 +29,9 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 ## Course Description 
 
 This course is part of the [ELIXIR Train the Trainer programme](https://elixir-europe.org/platforms/training/train-the-trainer). TtT courses aim to give new instructors and teachers tools and tips for providing an enriching learning experience to trainees, irrespective of topic, and to include best-practice guidance on course and training material development.
-
-
 
 ## Important Dates
 
@@ -42,26 +39,18 @@ This course is part of the [ELIXIR Train the Trainer programme](https://elixir-e
 - Chosen participants will be notified by: **25th November 2025**
 - Course date: **3-4 December 2025**
 
-
-
 ### Venue
 
 University of Campania “L. Vanvitelli”, Via Luciano Armanni, 5, 80138 Napoli [**(link to the map)**](https://maps.app.goo.gl/eYRZ1kRACo1sU2Cb9)
-
-
 
 ### Fee 
 
 The course does not include a fee, but the participants are expected to pay their own travel and accommodation costs.
 
-
-
 ### Selection  
 
 A maximum of 20 candidates will be selected on a first-come- first-served basis. A maximum of 7 places is reserved to participants to the conference BBCC2025: [https://www.bbcc-meetings.it/bbcc2025/bbcc2025-program-and-venue](https://www.bbcc-meetings.it/bbcc2025/bbcc2025-program-and-venue).
 Selected participants will be notified by **25th November 2025**.
-
-
 
 ### Instructors 
 
@@ -69,32 +58,22 @@ Selected participants will be notified by **25th November 2025**.
 - Luciana Peixoto, ELIXIR-PT
 - Allegra Via, ELIXIR-IT
 
-
-
 ### Organising 
   
 - Angelo Facchiano - Research Director at CNR-ISA, ELIXIR-IT, Italy
 - Anna Marabotti – Associate Professor at DCB, University of Salerno, ELIXIR-IT, Italy
 - Allegra Via, ELIXIR-IT
 
-
-
 ### Helpers
 - Loredana Le Pera - Istituto Superiore di Sanità and ELIXIR-IT
-
-
 
 ## Contact 
 
 For all kinds of queries, please contact the organiser Anna Marabotti at:[amarabotti@unisa.it](mailto:amarabotti@unisa.it) or instructor Allegra Via at [allegra.via@uniroma1.it](mailto:allegra.via@uniroma1.it).
 
-
-
 ### Target audience
 
 The workshop is open to all trainers and educators in higher education.
-
-
 
 ### Aims of the workshop 
 
@@ -102,8 +81,6 @@ The workshop is open to all trainers and educators in higher education.
 - 	To be able to select and utilise training techniques that can be used to enhance learner engagement and participation
 - To learn how to use assessment and feedback in training
 - To learn about session, course, and materials design
-
-
 
 ### Learning Outcomes
 
@@ -115,18 +92,12 @@ By the end of this course learners can:
 - explain the primary role of learning outcomes
 - distinguish different types of assessment & their role in supporting learner progression towards learning outcome
 
-
-
 ### Course prerequisites
 Open to anyone involved in teaching or training and interested in improving their instructional skills and course effectiveness
-
-
 
 ## Registration
 
 [Application Form - Registration](https://forms.gle/o5WZQLXeH3f7BBxx8)
-
-
 
 ## Programme
 

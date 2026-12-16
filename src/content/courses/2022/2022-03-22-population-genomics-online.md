@@ -20,10 +20,7 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><a href="https://meetings.embo.org/event/22-pop-genomics" target="_blank" rel="noopener noreferrer"><img src="/site/images/2019/Logo_PopGen_course.webp" alt="Logo_PopGen_course" loading="lazy" decoding="async" /></a></figure>
 
-<br>
 The course webpage with all the information and the link to submit your application can be found at:<br>
 [EMBO Practical Course on "Population Genomics&#58; Background and tools", online, 22-30 Mar 2022.](https://meetings.embo.org/event/22-pop-genomics)
-<br>

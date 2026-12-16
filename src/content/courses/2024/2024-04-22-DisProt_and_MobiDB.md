@@ -37,35 +37,25 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
-<br>
-
 ![Banner](/site/images/2024/Banner_CNR.webp)
-
-<br>
 
 ### Course Description
 The BioComputing UP group – University of Padova, in collaboration with ELIXIR-IT, is excited to present a specialized training course on Intrinsically Disordered Proteins (IDP). This course is designed to facilitate the dissemination of two major resources about the disordered protein, [DisProt](https://disprot.org/) and [MobiDB](https://mobidb.bio.unipd.it/), both part of ELIXIR infrastructure, within the scientific community. Through this course, participants will gain fundamental insights into IDP data interpretation, the correlation with specific biological mechanisms and diseases while learning about the essential guidelines for becoming active contributors to the extensive network of DisProt curators.
-
 
 ## Important Dates 
 - Deadline for applications: **15th April 2024**
 - Chosen participants will be notified by: **19th April 2024**
 - Course date: **22th April 2024**
 
-
 ### Venue
 The selected participants will receive a Zoom link to connect to the course.
-
 
 ### Fee
 This course is free of charge.
 
-
 ### Selection procedure
 A maximum of **30 participants** will be selected on a first-come- first-served basis. <br>
 Selected participants will be notified by **19th April 2024**.
-
 
 ### Instructors 
 
@@ -73,32 +63,25 @@ Selected participants will be notified by **19th April 2024**.
 - **Federica Quaglia**, University of Padova, ELIXIR-IT, Italy
 - **Victoria Nugnes**, University of Padova, ELIXIR-IT, Italy
 
-
-
 ### Organisers
 **[BioComputing UP group](https://protein.bio.unipd.it/)** - University of Padova, ELIXIR-IT, Italy
-
 
 ## Contact
 For all kinds of queries, please contact the organisers Maria Cristina Aspromonte or Federica Quaglia at:<br>
 [mariacristina.aspromonte@unipd.it](mailto:mariacristina.aspromonte@unipd.it) <br>
 [federica.quaglia8@gmail.com](mailto:federica.quaglia8@gmail.com)
 
-
 ### Target audience
 The workshop is open to all biological or biomedical PhD and Post-Doc research scientists, as well as team leaders and PIs.  
-
 
 ### Aims of the workshop 
 - Dissemination of IDP resources (DisProt, MobiDB)
 - To promote awareness of the importance of IDPs and databases containing IDP data. 
 - To highlight the significance of curation in DisProt and to facilitate the discovery and establishment of new collaborations.
 
-
 ### Resources and tools covered
 - DisProt [https://disprot.org/](https://disprot.org/)
 - MobiDB [https://mobidb.bio.unipd.it/](https://mobidb.bio.unipd.it/)
-
 
 ### Learning Outcomes
 By the end of this course, the participants will be able to:
@@ -106,16 +89,12 @@ By the end of this course, the participants will be able to:
 - Understand the importance of curation.
 - Have the basics of how to curate a disordered protein or a disordered region in DisProt.
 
-
 ### Course prerequisites
 You don't need to have any previous knowledge of the resources that will be presented at the course.
 Some knowledge of biology and proteins is required for this course. It is recommended to familiarize yourself with intrinsically disordered proteins before attending the course by reviewing the materials shared by the organizers. 
 
-
 ## Registration 
 [Application Form](https://forms.gle/zcByvnMXuMV1Tqi79)
-
-
 
 ## Programme
 <table border="1" width="600">
@@ -154,4 +133,3 @@ Some knowledge of biology and proteins is required for this course. It is recomm
    <td height="50">Conclusions</td>
 </tr>
 </table>
-<br>

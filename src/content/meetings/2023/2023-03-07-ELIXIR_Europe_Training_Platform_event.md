@@ -19,8 +19,4 @@ schemaType: Event
 bioschemas: false
 archived: true
 ---
-
 [ELIXIR Training Platform F2F Hybrid Meeting](https://elixir-europe.org/events/elixir-training-platform-f2f-hybrid-meeting)
-
-
-<br>

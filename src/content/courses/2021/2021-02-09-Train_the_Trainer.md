@@ -19,8 +19,4 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 [ELIXIR Training Course](https://web.vscht.cz/~spiwokv/trt/)
-
-
-<br>

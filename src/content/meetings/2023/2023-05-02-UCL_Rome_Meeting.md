@@ -12,7 +12,7 @@ mode: onsite
 location:
   venue: National Research Council (CNR), Piazzale Aldo Moro 7
   city: Rome
-  postalCode: 00185
+  postalCode: '00185'
   country: Italy
   display: National Research Council (CNR), Piazzale Aldo Moro 7
 organizers:
@@ -30,5 +30,4 @@ schemaType: Event
 bioschemas: true
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:360px"><img src="/site/images/2023/UCL-Rome_Meeting_2023.webp" alt="Bridging2023" loading="lazy" decoding="async" /></figure>

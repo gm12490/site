@@ -32,28 +32,19 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2024/train_the_trainer-Marseille.webp" alt="train_the_trainer-Marseille2024" loading="lazy" decoding="async" /><figcaption>Train the trainer Marseille</figcaption></figure>
-
-<br>
 
 ## Course Description
 
 The programme objective is to give instructors tools and tips for providing an enriching learning experience to trainees, irrespective of topic, and to include best-practice guidance on course and training material development.
 
-<br>
-
 ## Important Dates
 
 **01-02 July 2024** 
 
-<br>
-
 ### Venue
 
 CNRS - Délégation Provence et corse <br> 31 Chemin Joseph Aiguier <br> 13009 Marseille.
-
-<br>
 
 ### Fee
 
@@ -64,39 +55,27 @@ Non-academic staff : €100
 
 Registration closes on **22 April**.
 
-<br>
-
 ## Registration form
 Link : [https://framaforms.org/elixir-train-the-trainer-course-france-marseille-1710498833](https://framaforms.org/elixir-train-the-trainer-course-france-marseille-1710498833)
-
-<br>
 
 ### Organisers
 - Lucie Khamvongsa-Charbonnier, Institut Français de Bioinformatique, CNRS
 - Olivier Sand, Institut Français de Bioinformatique, CNRS
 - Andreas Zanzoni, Inserm TAGC U0190, Aix-Marseille University
 
-<br>
-
 ### Instructors 
 
 - Patricia Palagi, ELIXIR-CH Training Coordinator, SIB
 - Allegra Via, ELIXIR-IT Training Coordinator, IBPM-CNR
 
-<br>
-
 ## Contact
 For all kinds of queries, please write to [Train-the-trainer-contact@groupes.france-bioinformatique.fr](mailto:train-the-trainer-contact@groupes.france-bioinformatique.fr).
-
-<br>
 
 ### COURSE CORE TOPICS (Sessions)
 1. Principles of learning and how they apply to training;
 2. Training techniques for enhancing learner engagement and participation,
 3. Design of engaging sessions, materials and courses;
 4. Assessment and feedback in training.
-
-<br>
 
 ### Learning Outcomes
 By the end of Session 1, participants will be able to:
@@ -111,7 +90,6 @@ By the end of Session 1, participants will be able to:
 - Assess your teaching outlook/practices in relation to what you’ve learned.
 - Design learning experiences that align with learning outcomes.
 
-
 By the end of Session 2, participants will be able to:
 
 - Design a mini-training:
@@ -124,7 +102,6 @@ By the end of Session 2, participants will be able to:
 - Create a plan from lesson to session
 - Create a plan from session to full course
 
-
 By the end of Session 3, participants will be able to:
 
 - Describe what makes training effective.
@@ -132,7 +109,6 @@ By the end of Session 3, participants will be able to:
 - Identify strategies that facilitate active, interactive, and collaborative learning.
 - List factors of motivation and demotivation.
 - Evaluate what instructors can do to motivate and avoid demotivating learners.
-
 
 By the end of Session 4, participants will be able to
 

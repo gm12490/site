@@ -49,16 +49,11 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:96px"><img src="/site/images/2025/BannerMetabolomicsWorkshop.jpg" alt="BannerMetabolomicsWorkshop" loading="lazy" decoding="async" /></figure>
-
-
 
 ## School Description
 
 The school program focuses on the study of metabolomics and its applications through five days. It includes lectures in Italian led by highly experienced faculty members and provides opportunities for discussion and knowledge-sharing between participants and instructors, fostering collaborations and idea exchange.
-
-
 
 ## Important Dates
 
@@ -68,13 +63,9 @@ The school program focuses on the study of metabolomics and its applications thr
 - Abstract submission deadline: **April 18, 2025**.
 Submitting an abstract on a specific case study to present is recommended but not mandatory.
 
-
-
 ### Venue
 
 Villa Fenaroli Palace Hotel, Via Giuseppe Mazzini, 14, 25086 Rezzato BS [google maps link](https://maps.app.goo.gl/r7m4eFqfjttQD2Uh7)
-
-
 
 ### Fee
 
@@ -82,8 +73,6 @@ Villa Fenaroli Palace Hotel, Via Giuseppe Mazzini, 14, 25086 Rezzato BS [google 
 The fee includes:
 - Course participation, Accommodation with breakfast, lunches and dinners, coffee breaks, social dinner on the last evening and a round-trip shuttle service from Milan-Centrale station (schedule to be defined)
 Participants must cover their own travel expenses.
-
-
 
 ### Instructors 
 
@@ -97,8 +86,6 @@ Participants must cover their own travel expenses.
 - Pierluigi Caboni, University of Cagliari, Cagliari
 - Roberto M. Pellegrino, University of Perugia, Perugia
 
-
-
 ### Organizers
 
 - Daniela Gaglio, National Research Council – IBSBC Milan
@@ -111,19 +98,13 @@ Participants must cover their own travel expenses.
 - Pierluigi Caboni, University of Cagliari, Cagliari
 - Allegra Via, University of Rome “Sapienza, ”ELIXIR-IT Training Platform, Italy
 
-
-
 ## Contacts
 
 For any questions regarding the program or organization, please contact the organizers at the following email address: [metabolomics.milan@ibsbc.cnr.it](mailto:metabolomics.milan@ibsbc.cnr.it).
 
-
-
 ### Target Audience
 
 The Metabolomics Academy is designed for: Undergraduate and PhD students new to metabolomics and researchers and R&D professionals looking to deepen their knowledge through discussion with experts in the field.
-
-
 
 ### Objectives
 
@@ -133,23 +114,15 @@ Understand untargeted, targeted, and labeling approaches. Develop statistical an
 Use metabolomics data to explore biochemistry and metabolism. 
 Receive guidance on designing personalized metabolomics experiments (covering areas such as primary and secondary metabolism, lipidomics, food composition, natural products, exposome, and volatilome) based on a case study of interest.
 
-
-
 ### Prerequisites
 
 Participants should have basic knowledge of biology and/or biochemistry.
-
-
 
 ## Registration
 
 [Application Form](https://docs.google.com/forms/d/e/1FAIpQLSdvfu1UyRHqS5V0t7A69-08a1FD33y86JyHrrQYJ7DUoO0VCA/viewform?usp=sharing)
 
-
-
 ## Programme
-
-
 
 <table border="1" width="800">
   <tr>

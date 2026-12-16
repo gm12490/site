@@ -30,10 +30,7 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><a href="https://www.rometechnopole.it/news/il-ruolo-della-intelligenza-artificiale-nellimaging-diagnostico/" target="_blank" rel="noopener noreferrer"><img src="/site/images/2024/AI_imaging.webp" alt="AI_imaging" loading="lazy" decoding="async" /></a></figure>
 
-<br>
 The course webpage with all the information and the link to submit your application can be found at:<br>
 [AI and Diagnostic Imaging](https://www.rometechnopole.it/news/il-ruolo-della-intelligenza-artificiale-nellimaging-diagnostico/)
-<br>

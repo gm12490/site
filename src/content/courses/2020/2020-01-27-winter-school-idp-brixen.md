@@ -19,23 +19,17 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:96px"><img src="/site/images/2020/Logo_IDPfun.png" alt="Logo_IDPfun" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:96px"><img src="/site/images/2017/logo_uni_padova.png" alt="logo_uni_padova" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:96px"><img src="/site/images/2018/logo_iib.png" alt="logo_iib" loading="lazy" decoding="async" /></figure>
 
-
-<br>
-
 ELIXIR-IIB (ELIXIR Italy) is pleased to announce the upcoming Winter School “Disorder in Disorders: Pathogenic mechanisms of Intrinsically Disordered Proteins”,
 organised by MSCA-RISE IDPfun.
-
 
 ### Important dates
 Course date: <b>27-31 January, 2020 </b> <br>
 Deadline for applications:  15 Jan 2020 <br>
 Deadline for trainee grant applications: 15 Nov 2019 <br>
-
 
 ### Venue
 Università degli Studi di Padova -  Casa della Gioventù,<br>
@@ -44,13 +38,11 @@ Via Rio Bianco,12<br>
 
 The venue can be easily reached by train, travelling on the international railway line between Verona and Innsbruck/Munich. The closest airports are Innsbruck, Verona, Munich, Venice and Milan (with increasing distance).
 
-
 ### Fee
 300€ - Early bird till **15 Dec 2019 <font color='red'>[NEW]</font>**<br>
 400€ - Late registration till 15 Jan 2020<br>
 Registration fee includes course material, coffee breaks, lunches and dinners for five days.<br>
 A limited number of fellowships will be available covering registration fee and hostel accommodation. Participants will be selected based on their background in protein bioinformatics and a motivation statement.<br>
-
 
 ### Description 
 Intrinsically Disordered Proteins (IDPs) are a highly abundant class of proteins that lack stable tertiary and/or secondary structures under physiological conditions. Numerous IDPs are associated with human diseases, including cancer, cardiovascular disease, amyloidoses, neurodegenerative diseases, and diabetes. Overall, intriguing interconnections among intrinsic disorder, cell signaling, and human diseases suggest that protein conformational diseases may result not only from protein misfolding, but also from misidentification, missignaling, and unnatural or nonnative folding.
@@ -58,12 +50,9 @@ Intrinsically Disordered Proteins (IDPs) are a highly abundant class of proteins
 The winter school will alternate lectures to practicals. During lectures, experts of the field will provide students an overview of IDP biological mechanisms that develop pathogenic phenotypes. They will explore the concepts of folding, unfolding and misfolding, highlighting their differences and similarities. Practical exercises aim at transferring to students basic skills for the study of IDPs and will revolve around the use of bioinformatic tools to solve complex problems.
 
 The school includes a half-day workshop on [ELIXIR interoperability](https://elixir-europe.org/platforms/interoperability) services and support for the [IDP Community](https://elixir-europe.org/communities/intrinsically-disordered-proteins).<br>
-<br>
 
 **Full details at [disprotcentral.org/idpschool20](http://disprotcentral.org/idpschool20).**<br>
 A **flyer** of the event is available here for [download](http://disprotcentral.org/assets/docs/Flyer-Brixen20.pdf).<br>
-<br>
-
 
 ### Organisers
 **L. Paladin** - University of Padua<br>
@@ -71,7 +60,6 @@ A **flyer** of the event is available here for [download](http://disprotcentral.
 **M. Carraro** - University of Padua<br>
 **I. Mičetić** - University of Padua, ELIXIR-IIB (Local Organiser)<br>
 **D. Battistella** - University of Padua<br>
-
 
 ### Contact
 For all kinds of queries, please contact us at <idpfun@ngp-net.bio.unipd.it>.

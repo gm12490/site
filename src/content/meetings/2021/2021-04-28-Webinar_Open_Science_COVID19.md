@@ -31,6 +31,4 @@ schemaType: Event
 bioschemas: true
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><a href="https://www.cnr.it/it/evento/17209" target="_blank" rel="noopener noreferrer"><img src="/site/images/2021/banner_covidataportal.jpg" alt="COVID-19_Webinair" loading="lazy" decoding="async" /></a></figure>
-<br>

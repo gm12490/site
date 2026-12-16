@@ -41,8 +41,4 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 [The Carpentries](https://carpentriesitalia.github.io/2021-03-19-italia-online/)
-
-
-<br>

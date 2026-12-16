@@ -19,8 +19,4 @@ schemaType: Event
 bioschemas: false
 archived: true
 ---
-
 [Biohackathon 2021](https://www.biohackathon-europe.org/index.html)
-
-
-<br>

@@ -26,5 +26,4 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><a href="https://www.ejprarediseases.org/event/international-summer-school-on-rare-disease-registries-and-fairification-of-data-2/" target="_blank" rel="noopener noreferrer"><img src="/site/images/2023/logo_2023_RDTC.jpg" alt="2023_RDTC" loading="lazy" decoding="async" /></a></figure>

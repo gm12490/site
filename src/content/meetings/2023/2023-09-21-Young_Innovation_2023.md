@@ -27,5 +27,4 @@ schemaType: Event
 bioschemas: true
 archived: true
 ---
-
 [https://www.nanoinnovation2023.eu/home/index.php/programme/breakout-sessions](https://www.nanoinnovation2023.eu/home/index.php/programme/breakout-sessions)

@@ -19,13 +19,10 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_elixir_italy.jpg" alt="logo_elixir_italy" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_uni_torvergata.png" alt="Logo_uni_torvergata" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_excelerate_whitebackground.png" alt="Logo_excelerate_whitebackground" loading="lazy" decoding="async" /></figure>
 
-
-<br>
 The curation workshop on molecular and causal interactions is organized by the University of Rome Tor Vergata under the ELIXIR Italy training program and the ELIXIR-EXCELERATE project.
 
 ### Date
@@ -51,7 +48,6 @@ In this workshop we aim at achieving the following:
 ### Organisers
 - Luana Licata (ELIXIR-IIB Training Team and University of Rome Tor Vergata, Italy) - <luana.licata@gmail.com>
 - Allegra Via (ELIXIR-IIB Training Coordinator, IBPM-CNR, Italy)
-<br>
 
 ### Practical info
 **Arriving by plane**<br>
@@ -79,7 +75,6 @@ Where: Ristorante Maccheroni ([http://www.ristorantemaccheroni.com/](http://www.
 Address: Piazza delle Coppelle, 44, Rome<br>
 Map: [https://goo.gl/maps/T3Ca7XwLQ142](https://goo.gl/maps/T3Ca7XwLQ142)<br>
 
-
 ### Participants
 1. Gianni Cesareni [Professor and Team leader of Molecular genetics group, University of Rome Tor Vergata]
 2. Luisa Castagnoli [Professor and Team leader of Molecular genetics group, University of Rome Tor Vergata] 
@@ -101,7 +96,6 @@ Map: [https://goo.gl/maps/T3Ca7XwLQ142](https://goo.gl/maps/T3Ca7XwLQ142)<br>
 18. Silvio Tosatto [Professor and Team Leader of BioComputingUP lab, University of Padua]
 19. Damiano Piovesan [Research fellow, Scientific database curator for Disprot and MobiDB, BioComputingUP lab, University of Padua]
 20. Colin Logie [Professor, Faculty of Science, Radboud Institute for Molecular Life Science]
-
 
 ### Preliminary Programme
 
@@ -395,5 +389,3 @@ IMEx Consortium: overview of activities of the Molecular Interaction group </td>
 <td colspan="4"> <b>Dinner on your own, restaurant recommendation</b> </td>
 </tr>
 </table>
-
-<br>

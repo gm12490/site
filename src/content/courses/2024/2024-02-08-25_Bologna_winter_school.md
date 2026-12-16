@@ -19,8 +19,4 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 [25th Bologna Winter School](https://www.biocomp.unibo.it/~school2024/)
-
-
-<br>

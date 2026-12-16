@@ -40,10 +40,7 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/Logo_SWC_Elixir.png" alt="Logo_SWC_Elixir" loading="lazy" decoding="async" /></figure>
 
-
-<br>
 The course webpage with all the information and the link to submit your application can be found at:<br>
 [Software Carpentry Workshop,  14-17 Jul 2020.](https://loredanalepera.github.io/2020-07-14-SWC-online/)

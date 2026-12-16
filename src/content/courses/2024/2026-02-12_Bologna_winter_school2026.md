@@ -19,10 +19,6 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 ![BO_Winter2026](/site/images/2024/BO_Winter2026.webp)
 
 More information can be found on the [27th Bologna Winter School](https://www.biocomp.unibo.it/~school2026/) webpage.
-
-
-<br>

@@ -19,35 +19,25 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:96px"><a href="https://elixir-iib-training.github.io/site/" target="_blank" rel="noopener noreferrer"><img src="/site/images/2018/logo_iib.png" alt="logo_iib" loading="lazy" decoding="async" /></a></figure>
 <figure class="content-figure" style="max-width:96px"><a href="https://www.icdi.it/it/" target="_blank" rel="noopener noreferrer"><img src="/site/images/2022/Logo_ICDI.png" alt="Logo_ICDI" loading="lazy" decoding="async" /></a></figure>
 <figure class="content-figure" style="max-width:96px"><a href="https://www.eosc-pillar.eu/" target="_blank" rel="noopener noreferrer"><img src="/site/images/2022/Logo_EOSC_pillar.png" alt="Logo_EOSC_pillar" loading="lazy" decoding="async" /></a></figure>
 <figure class="content-figure" style="max-width:96px"><a href="https://elixir-europe.org/about-us/who-we-are/nodes/netherlands" target="_blank" rel="noopener noreferrer"><img src="/site/images/2022/Logo_ELIXIR_Netherlands.jpeg" alt="Logo_ELIXIR_Netherlands" loading="lazy" decoding="async" /></a></figure>
 <figure class="content-figure" style="max-width:96px"><a href="https://www.eosc-life.eu/" target="_blank" rel="noopener noreferrer"><img src="/site/images/2022/Logo_EOSC_Life.png" alt="Logo_EOSC_Life" loading="lazy" decoding="async" /></a></figure>
 
-<br>
-
 ### Important Dates 
 - Deadline for applications: **20-02-2022**
 - Course date: **2-4-7-9-11 March, 2022** at **14.30 - 17.30** 
 
-
-
 ### Venue
 On-line<br>
-<br>
-
 
 ### Selection
 The course does not include any fee. <br>
 A maximum of **25** candidates will be selected based on their need for the course as emerging from the application form. Priority will be given to candidates from ELIXIR-IT member institutions (see the list at the bottom).
-<br>
 
 #### Cancellation policy 
 Attendance is limited to 25 participants. We expect many more applications. Accepted candidates commit to attend the course for its whole duration. Failure to attend training sessions is disruptive; moreover, it blocks other candidates from participating. Therefore a cancellation policy is in place so that only written requests presented one week in advance relatively to the course starting date are accepted.
-
-
 
 ### Instructors/Speakers
 - **Claudio Carta** - ELIXIR-IT, Istituto Superiore di Sanità - Roma, Italy
@@ -57,8 +47,6 @@ Attendance is limited to 25 participants. We expect many more applications. Acce
 - **Gina Pavone** - ICDI, National Research Council - ISTI, Pisa, Italy
 - **Federica Quaglia** - ELIXIR-IT, National Research Council - IBIOM, Bari, Italy
 
-
-
 ### Organisers
 - **Emma Lazzeri** - ICDI, GARR, Roma, Italy
 - **Loredana Le Pera** - ELIXIR-IT, Istituto Superiore di Sanità - FAST, Roma, Italy 
@@ -67,12 +55,8 @@ Attendance is limited to 25 participants. We expect many more applications. Acce
 - **Allegra Via** - ELIXIR-IT, National Research Council - IBPM, Roma, Italy
 - **Marco Carraro** - ELIXIR-IT, University of Padua, Italy
 
-
-
 ### Contact
 For all kinds of queries, please contact us at <elixir.ita.training@gmail.com> 
-
-
 
 ### Course Description
 The course on FAIR Data Stewardship in Life Science has been organised by ELIXIR Italy, EOSC-Pillar Project, the ICDI Competence Centre, and EOSC-Life, in collaboration with ELIXIR Netherlands.
@@ -80,15 +64,11 @@ The course on FAIR Data Stewardship in Life Science has been organised by ELIXIR
 The course is focused on FAIR data management and stewardship. It provides the skills, tools, and standards required to embed Open Science in the research workflow, covering many aspects, such as: Open Science in Horizon Europe, Open Access in publishing, Research Data Management (RDM), FAIR principles, Open Data, and Data Management Plan. 
 The course has been structured in 5 on-line training modules, each one built on frontal lessons and several interactions (detailed program will be available in the next future).
 
-
-
 ### Target audience
 This course is in **Italian language** (with only one session in English by invited speakers from the Netherlands) aimed at life-science researchers, technicians, data stewards, and data managers, especially if they are involved in projects that require planning and writing a Data Management Plan. 
 
-
     
 ### [Application Form](https://forms.gle/zjeNZaa7DLBCEwd59)
-
 
 ### Draft Programme
 
@@ -165,7 +145,6 @@ Introduction to Biocuration: manually curated resources, good practices and use 
 	</td>
 </tr>
 </table>
-
 
 <h3>ELIXIR-IT member institutions</h3>
 <ol>

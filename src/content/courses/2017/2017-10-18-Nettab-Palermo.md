@@ -19,14 +19,11 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_elixir_italy.jpg" alt="logo_elixir_italy" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_nettab.jpg" alt="Logo_nettab" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_ICAR.jpg" alt="Logo_ICAR" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_uni_torvergata.png" alt="Logo_uni_torvergata" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_institut_curie.png" alt="Logo_institut_curie" loading="lazy" decoding="async" /></figure>
-
-<br>
 
 **IMPORTANT DATES**
 - Course date: 18-19 October 2017
@@ -36,7 +33,7 @@ archived: true
 
 A maximum of **25** candidates will be accepted in the course. Priority will be given to NETTAB workshop participants on a first-come/first-served policy. For the participants ONLY to the tutorials, those with an adequate profile will be accepted immediately, especially if they come from other countries (to allow them to find reasonably cheap flight tickets).
  
-<br>
+
 **PLEASE REGISTER [HERE](http://www.igst.it/nettab/2017/programme/tutorials/)**
 
  
@@ -49,14 +46,12 @@ Istituto di Calcolo e Reti ad Alte Prestazioni (ICAR-CNR) of the Italian Nationa
 - **Luana Licata** - Bioinformatics and Computational Biology Unit - Molecular Genetics Laboratory - Dept. of Molecular Biology, University of Rome Tor Vergata, Italy.
 - **Alberto Calderone** - Bioinformatics and Computational Biology Unit - Molecular Genetics Laboratory - Dept. of Molecular Biology, University of Rome Tor Vergata, Italy.
 - **Inna Kuperstein** - Computational Systems Biology of Cancer group, Institut Curie, Paris, France.
-<br>
 
 ### Organisers
 - Luana Licata (ELIXIR-IIB Training Team and University of Rome Tor Vergata, Italy)
 - Alberto Calderone (University of Rome Tor Vergata, Italy)
 - Inna Kuperstein (Institut Curie, Paris, France)
 - Allegra Via (ELIXIR-IIB Training Coordinator, IBPM-CNR, Italy)
-<br>
 
 ### Course Description
 Participants in the course will be introduced to protein-protein interactions, biochemical reactions and causal interactions field. During the course the participants will be exposed to the literature curation principles and methods. In addition, there will be a session dedicated to common standards and ontologies adopted to describe data retrieved from the literature in a formalized manner. A large number of molecular interaction resources and methodologies to analyze them will be introduced during hand-on sessions.
@@ -65,11 +60,9 @@ Participants will get a general understanding of network construction, data anal
 
 The opening and closing lectures will be open and free to everyone but require application. 
 Practical sessions are limited to **25** participants.
-<br>
 
 ### Target audience
 PhD students, postDoc and PIs in Life Sciences, Biomedicine and Bioinformatics with little or no knowledge of network biology tools, who are interested in learning how to apply such tools in their research.
-<br>
 
 ### Learning objectives/outcomes
 Participants will gain an understanding of:
@@ -85,7 +78,6 @@ They will also learn:
 <li>how to perform pathways enrichment</li>
 <li>applications in bio-medical research</li>
 </ul>
-<br>
 
 ### Course prerequisites
 Knowledge of the following concepts: proteins, protein-protein interactions, pathways, ignaling data. Basic computer skills
@@ -233,8 +225,6 @@ Knowledge of the following concepts: proteins, protein-protein interactions, pat
 <td colspan="3">Wrap-up and feedback</td>
 </tr>
 </table>
-
-<br>
 
 <h3>ELIXIR-IIB member institutions</h3>
 

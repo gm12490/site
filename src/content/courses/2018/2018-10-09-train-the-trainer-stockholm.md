@@ -19,40 +19,31 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/Logo_Excelerate_EU-flag-acknowledgement.webp" alt="Logo_Excelerate_EU-flag-acknowledgement" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/Logo_elixir_sweden.png" alt="Logo_elixir_sweden" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_elixir_italy.jpg" alt="logo_elixir_italy" loading="lazy" decoding="async" /></figure>
 
-
-<br>
 ELIXIR-EXCELERATE, in collaboration with ELIXIR Sweden and ELIXIR-IIB, is pleased to announce a Train the Trainer (TtT) event.
-<br>
 
 ## Important dates
 <b>Course date:</b> 9-11 October, 2018
 
 We will accept a maximum of **20** participants. Priority will be given to candidates from ELIXIR Sweden and other ELIXIR nodes. Notifications of acceptance will be sent shortly after the application, which will remain open until we reach 20 participants.
 
-
 ## Venue
 Science for Life Laboratory, Tomtebodavägen 23A, 17165 Solna, Sweden
 
-
 ## Fee
 There is no course attendance fee. The participants will need to bear their travel, hotel (if any) and meal costs. Candidates from ELIXIR nodes might apply for an [ELIXIR Staff Exchange Programme Travel Grant](https://goo.gl/auzcnY) when they fill their application form.
-
 
 ## Instructors
 **Allegra Via** (Training Coordinator ELIXIR-IIB, IBPM-CNR)<br>
 Jessica Lindvall (Training Coordinator ELIXIR-SE, NBIS)<br>
 
-
 ## Organisers
 **Jessica Lindvall**, NBIS (National Bioinformatics Infrastructure Sweden), Elixir-SE [Local Organiser]<br>
 **Loredana Le Pera**, ELIXIR Italy<br>
 **Allegra Via**, ELIXIR Italy<br>
-
 
 ## Description
 The course is made up of four sessions, covering:
@@ -62,9 +53,7 @@ The course is made up of four sessions, covering:
 * Assessment and feedback in training and teaching
 * Lesson, course, and materials design
 
-
 ### [Application form](https://goo.gl/forms/0vEyOWfOnEWyJqzk1)
-<br>
 
 ### Target Audience
 Whoever is interested in becoming a teacher or a better one.
@@ -81,14 +70,12 @@ If you have questions like the following ones, this course may be very helpful t
 * What works in a classroom and what doesn't?
 * How can I become a better teacher?
 * Etc.
-<br>
 
 ### Learning Objectives:  
  * To get acquainted with Learning principles and how they apply to training
  * To be able to select and utilise training techniques that can be used to enhance learner engagement and participation
  * To learn how to use assessment and feedback in training
  * To learn about session, course, and materials design
-<br>
 
 ### Learning Outcomes:
  * Learners can name learning principles that a good teacher/instructor should have in mind
@@ -96,8 +83,6 @@ If you have questions like the following ones, this course may be very helpful t
  * Learners can design a training session and a course
  * Learners can develop assessment questionnaires
  * Learners can enumerate types of materials needed for each part of a training session or course
-
-
 
 # Programme
 <table border="1">

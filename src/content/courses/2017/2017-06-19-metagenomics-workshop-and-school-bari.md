@@ -19,15 +19,12 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 For any tweet use <font color="#FF9633"><b>#BariSchool2017</b></font> <br> 
 
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/logo_elixir_italy.jpg" alt="logo_elixir_italy" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_ibiom.jpeg" alt="Logo_ibiom" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_dsb_cnr.jpg" alt="Logo_dsb_cnr" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_illumina.jpg" alt="Logo_illumina" loading="lazy" decoding="async" /></figure>
-
-
 
 ELIXIR-IIB is glad to announce a week-long Workshop & Summer School events in Advanced Computational Metagenomics.<br> 
 
@@ -50,7 +47,6 @@ Full details and the pre-registration form are provided below
  - Workshop: 19-20 June, 2017
  - School: 21-23 June, 2017 
 
-
 **DEADLINE FOR APPLICATION**:
 
 - **Workshop**: 
@@ -63,7 +59,6 @@ Full details and the pre-registration form are provided below
  
  
 **If you want to secure a room at the Una Hotel Regina, we recommend you to either make a hotel reservation or register to the School by May the 5th.**
-
 
 Abstract submission for oral and poster presentation at the workshop
 
@@ -98,14 +93,11 @@ Abstract submission for oral and poster presentation at the workshop
 </tr>
 </table>
 
-<br>
-
 ### Workshop and Summer School [Registration Form](http://iscrizioni.meeting-planner.it/cmsweb/Login.asp?IDcommessa=01/17/0041&Lang=EN)
 
 The workshop registration fee includes: attendance to scientific sessions, a printed copy of the book of abstracts, coffee-breaks and lunches. A **Social dinner is planned on June 19th** (20.00 - 22.00) and the fee is 30€ for participants (all categories and deadlines) and 45€ for any accompanying person. Accompanying people may pay on-site. 
 
 The Summer school registration fee includes: attendance to the training, course material, coffee breaks, lunches and dinners for 3 days.
-
 
 We have a deal with the Una Hotel Regina until May the 10th: 
 - Double room for two people: 105 euros (52.50 per person) including breakfast
@@ -142,8 +134,6 @@ Please note that refunds will only be processed by bank transfer after the works
 - Gabriel Valiente (Technical University of Catalonia, SP)
 - Nills Peder Willassen (The Arctic University of Norway, NO)
 
-<br>
-
 <h2>Workshop on Computational Metagenomics: Methods, Standards and Experimental Procedures</h2>
 <h3>19-20 June, 2017 - University of Bari "Aldo Moro", Bari, Italy</h3>
 
@@ -163,7 +153,6 @@ Please note that refunds will only be processed by bank transfer after the works
 - Nicola Segata (University of Trento, IT) 
 - Gabriel Valiente (Technical University of Catalonia, SP)
 - Nills Peder Willassen (The Arctic University of Norway, NO) 
-
 
 <table border="1">
 <tr>
@@ -303,8 +292,6 @@ Margherita di Savoia (Italy) by Amplicon Based Next Generation Sequencing Analys
 </tr>
 </table>
 
-<br>
-
 <h2>Summer School in Advanced Computational Metagenomics</h2>
 <h3>21-23 June, 2017 - Una Hotel Regina, Noicattaro, Bari, Italy</h3>
 
@@ -340,7 +327,6 @@ No prior knowledge of metagenomic sequences analysis or specific programming ski
 - Gabriel Valiente (Technical University of Catalonia, SP)
 - Duccio Cavalieri & Giovanni Bacci (University of Florence, IT)
 - Matteo Chiara (University of Milan, IT)
-
 
 <table border="1">
 <tr>
@@ -435,8 +421,6 @@ No prior knowledge of metagenomic sequences analysis or specific programming ski
    <td colspan="2">Bus Transfer to Bari Central Station</td>
 </tr>
 </table>
-
-<br>
 
 <h3>ELIXIR-IIB member institutions</h3>
 

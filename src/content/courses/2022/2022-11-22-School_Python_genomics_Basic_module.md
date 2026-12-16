@@ -43,35 +43,27 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2022/elixir_banner_22novembre_blu.webp" alt="elixir_banner_22novembre_blu" loading="lazy" decoding="async" /></figure>
-
-
 
 ## Important Dates 
 - Deadline for applications: **6 November, 2022**
 - School date: **22-25 November, 2022** 
-
 
 ### Venue
 Italian National Institute of Health (ISS)<br>
 Viale Regina Elena 299<br>
 00161 Rome, Italy
 
-
 ### Fee
 No registration fee is required, but participation is reserved for members of the Italian Society of the Veterinary Laboratory Diagnosticians (SIDiLV). To become a member, please click on the link below:<br> 
 [https://sidilv.org/registrazione/](https://sidilv.org/registrazione/)<br>
 *Participants are expected to pay their own travel, meal and hotel costs (if any). Due to Covid-related restrictions, no coffee breaks can be served at the course venue or adjacent rooms.*
 
-
 ### Registration 
 
 # [Application Form](https://forms.gle/49WjKDFmLBJAbXW56)
-<br>
 
 A maximum of **16** candidates will be selected based on a first-come, first-served basis and their need for the course as emerging from the application form. Notifications of acceptance will be sent by *November the 10th*. 
-
 
 ### Instructors
 - **Luca De Sabato** - Dep. of Food Safety, Nutrition and Veterinary Public Health, National Institute of Health (SANV - ISS), Italy
@@ -80,12 +72,10 @@ A maximum of **16** candidates will be selected based on a first-come, first-ser
 - **Massimiliano Orsini** - Istituto Zooprofilattico Sperimentale delle Venezie, Italy
 - **Allegra Via** - Sapienza University of Rome, Italy
 
-
 ### Helpers
 - **Gianluca Frustagli** - Core Facilities Technical-Scientific Service, National Institute of Health (FAST - ISS), Italy
 - **Chiara Pacelli** - Dep. of Biochemical Sciences, Sapienza University of Rome, Italy
 - **Irene Ruspantini** - Core Facilities Technical-Scientific Service, National Institute of Health (FAST - ISS), Italy
-
 
 ### Course Description
 With the rapid advancement of next-generation sequencing (NGS) technologies, genomic data has become one of the most widely analysed biological data. A variety of tools are available for different types of analyses; however, genomics research necessarily requires skills to create "ad hoc" scripts/software to deepen and extend the analysis.
@@ -99,17 +89,13 @@ The School consists of 3 consequential modules:<br>
 
 This *Basic module: Introduction to Python programming* starts from no programming knowledge and aims to provide learners the basics of the Python programming language, by applying them to assigned problems in the field of genomics. The course will be highly interactive and the students will continuously put theory into practice while learning. Learners will be also introduced to fundamental skills needed for working with their computers through a command-line interface (using the Linux shell).
 
-
 ### Prerequisites
 No programming experience is required.
-
 
 ### Target audience
 Research scientists at any stage of their career who are using or planning to use genomics data in their research activities are welcome to attend the workshop. <br> 
 
-
 <!-- ### Learning Outcomes -->
-
 
 ### Draft Program
 <table border="1" width="700">
@@ -215,12 +201,10 @@ Research scientists at any stage of their career who are using or planning to us
 </tr>
 </table>
 
-
 ### Organisers
 - **Stefano Morabito** - SIDiLV/ELIXIR Italy/National Institute of Health (SANV - ISS), Italy 
 - **Allegra Via** - ELIXIR Italy (Training Platform)/Sapienza Univ. of Rome
 - **Loredana Le Pera** - ELIXIR Italy (Training Platform)/National Institute of Health (FAST - ISS), Italy
-
 
 ### Contact
 For all kinds of queries, please contact us at <elixir.ita.training@gmail.com> 

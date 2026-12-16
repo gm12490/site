@@ -19,17 +19,13 @@ schemaType: Course
 bioschemas: false
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2017/Logo_nettab.jpg" alt="Logo_nettab2018" loading="lazy" decoding="async" /></figure>
 <figure class="content-figure" style="max-width:180px"><img src="/site/images/2018/logo_iib.png" alt="logo_iib" loading="lazy" decoding="async" /></figure>
-
-<br>
 
 **FOCUS NEWS:**<br>
 - Submission of abstracts for LATE posters: **October 7**<br>
 - Early registration: **September 28** <br>
 - Registration is open. See the **[registration page](http://www.igst.it/nettab/2018/registration/)**.
-<br>
 
 **The FAIR Guiding Principles** for scientific data management and stewardship, published in 2016, has sparked worldwide interest across the biology community: from grassroots to policymakers, and from data providers to publishers.
 

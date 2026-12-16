@@ -29,5 +29,4 @@ schemaType: Course
 bioschemas: true
 archived: true
 ---
-
 <figure class="content-figure" style="max-width:180px"><a href="https://bioinfo.medils.hr/" target="_blank" rel="noopener noreferrer"><img src="/site/images/2023/logo_2023_bioinfo_medils.webp" alt="logo_2023_bioinfo_medils" loading="lazy" decoding="async" /></a></figure>

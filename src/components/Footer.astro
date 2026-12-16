@@ -62,7 +62,7 @@ import { formatLastUpdated, LAST_UPDATED_ISO, withBase } from '../lib/env';
     <div class="footer-logos" aria-label="Supporting institutions and projects">
       {FOOTER_LOGOS.map((logo) => (
         <a href={logo.href} target="_blank" rel="noopener noreferrer" class="footer-logo-link">
-          <img src={withBase(logo.src)} alt={logo.alt} loading="lazy" />
+          <img src={withBase(logo.src)} alt={logo.alt} decoding="async" />
         </a>
       ))}
     </div>
