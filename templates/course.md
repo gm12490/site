@@ -1,9 +1,14 @@
 ---
+# --- BASIC INFO ---
 title: "Full Title of the Training Course"
 urlSlug: "2027-05-20-Short_Course_Name"
 category: "course"
 eventType: "ELIXIR-IT Training Course"
 year: 2027
+
+# --- BIOSCHEMAS / ELIXIR TeSS METADATA (emitted as JSON-LD in production) ---
+schemaType: "Course" # "Course" or "Event"
+bioschemas: true
 summary: "One concise sentence describing what participants will learn (max 200 characters)."
 startDate: "2027-05-20"
 endDate: "2027-05-22"
@@ -18,7 +23,7 @@ organizers:
   - "Partner University / Institute"
 instructors:
   - "Instructor Name"
-topics:
+topics: # EDAM ontology topics (edamontology.org/browser)
   - "Bioinformatics"
   - "Computational biology"
 learningOutcomes:
@@ -29,8 +34,8 @@ targetAudience:
   - "Postdocs"
 language: "en-GB" # "en-GB" | "it-IT"
 registrationUrl: "https://example.org/register"
-schemaType: "Course"
-bioschemas: true
+
+# --- STATUS ---
 statusOverride: "open" # optional: "open" | "upcoming" | "closed" | "cancelled"
 archived: false
 ---

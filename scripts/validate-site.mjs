@@ -55,9 +55,22 @@ if (!fs.existsSync(robotsPath)) {
   }
 }
 
-// 3. Check scripts/ not published
+// 3. Check scripts/ not published & _data/events.yml preserved for elixir-italy.org
 if (fs.existsSync(path.join(DIST, 'scripts'))) {
   errors.push('dist/scripts/ must not be published!');
+}
+
+const eventsYmlPath = path.resolve('_data/events.yml');
+if (!fs.existsSync(eventsYmlPath)) {
+  errors.push('Missing _data/events.yml (required by the main elixir-italy.org aggregator!).');
+} else {
+  const evText = fs.readFileSync(eventsYmlPath, 'utf8');
+  const ids = [...evText.matchAll(/^\s*eventID:\s*(\S+)/gm)].map((m) => m[1]);
+  const seenIds = new Set();
+  for (const id of ids) {
+    if (seenIds.has(id)) errors.push(`Duplicate eventID ${id} in _data/events.yml`);
+    seenIds.add(id);
+  }
 }
 
 // 4. Check URL parity against scripts/url_inventory.csv

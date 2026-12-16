@@ -14,6 +14,7 @@ Treat it with care: **never push directly to `ELIXIR-IIB-training/site` `main`**
 - `src/content.config.ts` — Zod schemas for `courses` and `meetings` (single source of truth).
 - `src/content/courses/YYYY/*.md` — Training courses.
 - `src/content/meetings/YYYY/*.md` — Meetings and workshops.
+- `_data/events.yml` — **DO NOT DELETE OR RENUMBER!** Read directly from GitHub by the main `elixir-italy.org` website; every new unique `eventID` (`YYYYNNN`) triggers syndication to the main ELIXIR-IT portal. Astro ignores `_data/`, so it lives here untouched for backwards compatibility.
 - `src/data/site.ts` — Site metadata, navigation, years list, feature flags (`showTrainers`, `showCollaborators`, `showNews`), Google Forms URL.
 - `src/data/team.json` — ELIXIR-IT Training Team shown on `/people`.
 - `src/data/trainers.json`, `collaborators.json`, `news.json` — Hidden/future directories.
